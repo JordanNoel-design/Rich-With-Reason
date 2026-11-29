@@ -62,8 +62,10 @@ and don't work around it.
 
 Newsletter:
 - The Weekly Reason rules live in `NEWSLETTER.md`. Follow them for every issue.
-- Claude only ever creates draft campaigns in Wix Email Marketing. Never send, schedule,
-  publish or test-send a campaign, and never send any email on the owner's behalf.
+- Claude only ever creates draft campaigns in Wix Email Marketing. Never send, schedule or
+  publish a campaign, and never send any email on the owner's behalf. One exception: the weekly
+  newsletter draft task sends one test email of its new draft to the owner at
+  Richwreason@gmail.com (see NEWSLETTER.md). No other test sends, and no other addresses.
 
 Buzzword of the Day:
 - The home page card reads `BUZZWORD` in `assets/site.js`. Change it only with

@@ -47,14 +47,17 @@ list in the "Issue log" at the bottom of this file.
 
 | When (US Eastern) | What happens | Who |
 |---|---|---|
-| Saturday, about 8:35 am | Claude researches the full Monday–Friday week (including Friday's market close) and creates the issue as a **draft campaign** in Wix Email Marketing (Rich With Reason site), then adds it to the Issue log below. | Claude (scheduled task) |
-| Saturday | Owner opens the draft in Wix, reads it, edits anything, and sends a test email to themselves. | Owner |
+| Saturday, about 8:35 am | Claude researches the full Monday–Friday week (including Friday's market close) and creates the issue as a **draft campaign** in Wix Email Marketing (Rich With Reason site), sends one test email of the draft to the owner at Richwreason@gmail.com, then adds it to the Issue log below. | Claude (scheduled task) |
+| Saturday | Owner reads the test email, opens the draft in Wix, and edits anything. | Owner |
 | Sunday, 7 am | The issue goes out to all subscribers. Owner schedules this in Wix (Schedule → Sunday 7:00 am) or sends it manually. | Owner |
 | Monday | Optional: owner checks opens and clicks in Wix and tells Claude what worked, so future drafts improve. | Owner |
 
-**Claude never sends, schedules, publishes or test-sends a campaign, and never sends any email
-on the owner's behalf.** Claude only creates drafts. If a draft can't be created, Claude reports
-the problem instead of working around it.
+**Claude never sends, schedules or publishes a campaign, and never sends any email on the
+owner's behalf.** Claude only creates drafts. The one exception (approved by the owner on
+2026-11-29): after creating each weekly draft, Claude sends exactly one test email of that draft
+(Send Test, `POST .../campaigns/{campaignId}/test`) to the owner's address **Richwreason@gmail.com**,
+and to no other address. If a draft can't be created, Claude reports the problem instead of
+working around it.
 
 A skipped week is better than a rushed or inaccurate issue. If there isn't enough checked
 material, the draft says so at the top in a note to the owner.
@@ -124,7 +127,8 @@ Sponsored sections are labelled "Sponsored" where they appear.
   `8b1f3c52-6d0e-4a7b-9c21-5e4d7f2a9b10`.
 - Website headless client ID (public): `14ce54ce-2d30-4ea9-ab86-3ebd78d8974c`.
 - Drafts: Wix Email Marketing `POST https://www.wixapis.com/email-marketing/v1/campaigns` with
-  MJML content (creates a draft). Never call Publish or any send/schedule/test endpoint.
+  MJML content (creates a draft). Never call Publish or any send/schedule endpoint. The only
+  allowed send is one Send Test of the new draft to Richwreason@gmail.com.
 - Draft title format: `The Weekly Reason — <Sunday date, e.g. Nov 22, 2026> — <Buzzword>`.
 - Blog articles to feature come from `ARTICLES` in `assets/site.js` (published ones only).
 
