@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-11-28",
-  "term": "Black Friday",
-  "def": "The Friday after Thanksgiving, when U.S. retailers offer big discounts to kick off the holiday shopping season. It is one of the busiest shopping days of the year, both in stores and online.",
-  "why": "Adobe data cited by Reuters showed U.S. shoppers spent $9.7 billion online on Black Friday through 6:30 p.m. ET, up 12.8% from last year.",
+  "date": "2026-11-29",
+  "term": "Jobs report",
+  "def": "The government's monthly count of how many jobs U.S. employers added or cut, plus the unemployment rate. Investors and the Fed watch it closely as a health check on the economy.",
+  "why": "Reuters says the November jobs report, due Dec. 4, is a key test for a sliding stock market and for interest rates ahead of the Fed's Dec. 8-9 meeting.",
   "source": {
     "name": "Reuters",
-    "url": "https://wkzo.com/2026/11/27/us-black-friday-online-sales-to-cross-13-billion-adobe-says/"
+    "url": "https://www.marketscreener.com/news/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests-ce7851d9dc8af321"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/trending/what-the-latest-jobs-report-means-for-your-wallet/",
+  "linkText": "Related: What the latest jobs report means for your wallet"
 };
 /* BUZZWORD:END */
 
