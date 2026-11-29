@@ -64,7 +64,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'risk-off' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -80,6 +80,71 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-risk-off-mean": {
+    cat:"investing",
+    title:"What does 'risk-off' mean?",
+    dek:"AI stocks sold off, the Fed is leaning toward another hike, and 'risk-off' is the phrase on every market report. Here's what it means, how a risk-off move works, why safe havens have stumbled, and what it means for your money.",
+    date:"Nov 29, 2026", read:"5 min read",
+    seo:"What Does Risk-Off Mean? Risk-On vs. Risk-Off Explained",
+    faq:[["What does risk-off mean?","Risk-off describes a market mood in which nervous investors sell riskier assets, such as stocks and junk bonds, and move money into assets seen as safer, like U.S. Treasury bonds."],["What is the difference between risk-on and risk-off?","Risk-on is when investors feel confident and buy riskier assets in search of bigger gains. Risk-off is the reverse: fear leads them to sell those assets and look for safety."],["What are risk-off assets?","Traditional safe havens include U.S. Treasury bonds, the U.S. dollar, the Japanese yen, gold and steady sectors like utilities. They don't always hold up: Reuters reported in November 2026 that gold sank with stocks in late October."],["What should I do in a risk-off market?","Long-term investors usually don't need to react to the mood. The SEC's Investor.gov points to diversification and matching investments to your time horizon, and an emergency fund helps you avoid selling during a drop."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li><strong>Risk-off</strong> is the market mood when investors get nervous, sell riskier assets like stocks and junk bonds, and move money into ones seen as safer.</li>
+<li>It's in the news because AI stocks sold off hard in November while the Fed signaled more rate hikes, and this time some of the usual safe havens fell too.</li>
+<li>For long-term investors, risk-off stretches are normal. A diversified plan matched to when you need the money matters more than reacting to the mood.</li>
+</ul></div>
+
+<p>If "risk-off" was all over your market news this month, there's a reason. On November 16, as a tech selloff resumed, technology was the worst-performing part of the S&amp;P 500 and only consumer staples and utilities finished higher, <a href="https://www.newsquawk.com/headlines/us-market-wrap---16th-november-2026-risk-off-trade-as-tech-rout-resumes-supporting-havens-" target="_blank" rel="noopener">Newsquawk reported</a> under the headline "Risk off trade as tech rout resumes." Here's what the phrase means and what it means for you.</p>
+
+<h2>What does risk-off mean?</h2>
+<p>Risk-off is shorthand for a fearful market mood. When investors get worried about the economy, inflation or a hot trade going wrong, they "tend to sell risky assets in a hurry and buy assets seen as safe havens," as a <a href="https://www.bloombergquint.com/quicktakes/why-risk-on-and-risk-off-are-how-the-markets-roll-quicktake" target="_blank" rel="noopener">Bloomberg explainer</a> puts it.</p>
+<p>Its opposite is <strong>risk-on</strong>, when investors feel confident and bid up riskier assets in search of bigger gains.</p>
+
+<h2>Risk-on vs. risk-off: what's the difference?</h2>
+<ul>
+<li><strong>Risk-on assets</strong> usually include stocks (especially fast-growing tech companies), lower-rated "junk" bonds, emerging-market currencies and industrial metals like copper.</li>
+<li><strong>Risk-off assets</strong>, or safe havens, traditionally include U.S. Treasury bonds, the U.S. dollar, the Japanese yen, gold and steady sectors like utilities.</li>
+</ul>
+<p>Markets swing between the two moods all the time. A single bad week doesn't mean the long-term trend has changed.</p>
+
+<h2>How a risk-off move works</h2>
+<p>A risk-off day tends to leave fingerprints across markets:</p>
+<ul>
+<li><strong>Stocks fall</strong>, led by the most speculative ones, while "defensive" sectors that sell everyday necessities hold up better.</li>
+<li><strong>Bond prices rise, yields fall.</strong> Buyers crowd into Treasuries, and when bond prices go up, their yields go down. On November 16, the 10-year Treasury yield slipped to 5.117%, <a href="https://www.newsquawk.com/headlines/us-market-wrap---16th-november-2026-risk-off-trade-as-tech-rout-resumes-supporting-havens-" target="_blank" rel="noopener">according to Newsquawk</a>.</li>
+<li><strong>Credit spreads widen.</strong> Investors demand more extra yield to lend to riskier companies. The ICE BofA U.S. High Yield spread, which measures that gap over Treasuries, stood at 3.77 percentage points on November 26, up from 3.63 on November 23, <a href="https://fred.stlouisfed.org/graph/?g=fVbi" target="_blank" rel="noopener">FRED data show</a>.</li>
+<li><strong>The "fear gauge" jumps.</strong> The <a href="/investing/what-does-vix-mean/">VIX</a> tracks how much turbulence options traders expect, and it usually rises when the mood turns.</li>
+</ul>
+
+<h2>Why this risk-off stretch looks different</h2>
+<p>The textbook says bonds and gold cushion falling stocks. Lately, that hasn't always worked. "In April 2025, fears about US tariffs sparked an equity selloff, but Treasuries did not provide their usual cushion," <a href="https://www.investing.com/news/economy-news/for-investors-a-truly-safe-haven-is-hard-to-find-5028414" target="_blank" rel="noopener">Reuters reported</a> on November 16. Gold, it added, "sank with stocks in late October."</p>
+<p>The reason is inflation. "If there's a risk-off mood, Treasuries are attractive," FHN Financial's Will Compernolle told Reuters. "But if there's inflation or geopolitical risk, very few things are safe." Standard Chartered's Steve Englander put it more bluntly: "You're running out of safe-haven fingers to count on."</p>
+<p>Inflation is exactly what the Federal Reserve is fighting. It raised its benchmark rate to a range of 3.75% to 4% in <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm" target="_blank" rel="noopener">September</a>, then held in <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm" target="_blank" rel="noopener">October</a>, saying "inflation remains elevated." Its next meeting is December 8-9, per the <a href="https://federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Fed's calendar</a>. Higher rates can weigh on stocks and bonds at the same time, which is why havens have been harder to find. Here's <a href="/trending/what-happens-when-the-fed-raises-interest-rates/">what happens when the Fed raises interest rates</a>.</p>
+
+<h2>What's driving the nerves?</h2>
+<p>Artificial intelligence is at the center. In its <a href="https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf" target="_blank" rel="noopener">November 2026 Financial Stability Report</a>, the Fed said the market contacts it surveyed most frequently cited risks from "artificial intelligence (AI), risk asset correction, higher long-term rates, cyberattacks, and fiscal debt sustainability." The same report noted that stock prices relative to earnings "stayed well above" their historical median, which leaves less room for error if the AI story disappoints.</p>
+
+<h2>What does risk-off mean for your money?</h2>
+<ul>
+<li><strong>Match your money to your timeline.</strong> The SEC's Investor.gov says investors with a longer time horizon "may feel comfortable taking on riskier or more volatile investments," while those with a shorter one may prefer less volatile choices. Money you'll need soon belongs in savings, not stocks.</li>
+<li><strong>Diversify rather than chase havens.</strong> Investor.gov describes diversification as "the practice of spreading money among different investments to reduce risk." A simple <a href="/investing/how-to-build-a-three-fund-portfolio/">three-fund portfolio</a> spreads money across U.S. stocks, international stocks and bonds.</li>
+<li><strong>Keep a cash cushion.</strong> An <a href="/personal-finance/how-much-should-be-in-your-emergency-fund/">emergency fund</a> means you won't have to sell investments during a downturn to cover a surprise bill.</li>
+<li><strong>Don't sell on a headline.</strong> Read up on <a href="/trending/what-is-a-stock-market-correction-and-should-you-worry/">what a stock market correction is</a> before making a move you can't undo.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Safe haven:</strong> an asset investors expect to hold its value when markets fall.</li>
+<li><strong>Flight to quality:</strong> a rush out of risky investments into the safest ones, often Treasuries.</li>
+<li><strong>Credit spread:</strong> the extra yield a riskier borrower pays compared with the U.S. government.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>Risk-off is the market's version of hunkering down: selling what feels risky and buying what feels safe. This month's version has been tougher than usual because inflation and rising rates have weakened some traditional havens. You don't need to trade the mood. A diversified mix, an emergency fund and a plan tied to when you'll need the money are built for weeks like this.</p>
+
+<p class="art-note">Market figures cited are from Newsquawk, FRED, the Federal Reserve and Reuters as of November 26, 2026, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+`},
   "what-does-ai-bubble-mean": {
     cat:"investing",
     title:"What does 'AI bubble' mean?",
@@ -3492,6 +3557,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-risk-off-mean": ["what-does-vix-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","emergency"],
   "what-does-ai-bubble-mean": ["what-does-circular-financing-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","compound"],
   "how-much-does-thanksgiving-cost-in-2026": ["what-does-buy-now-pay-later-mean","sinking-funds-the-stress-free-way-to-save","the-50-30-20-budget-explained-with-examples","emergency"],
   "nvidia-brings-back-jensen-huang-what-it-means-for-investors": ["what-does-circular-financing-mean","how-to-build-a-three-fund-portfolio","dollar-cost-averaging-explained","compound"],
@@ -3801,6 +3867,7 @@ const TOOL_PAGES = {
    to be under the free Unsplash License (free for commercial use, no permission needed).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-risk-off-mean": { id: "photo-1633059050703-0f1b50828402", alt: "Stone columns and a flag on the corner of a Federal Reserve bank building" },
   "what-does-ai-bubble-mean": { id: "photo-1541261376025-872d4f4dd733", alt: "Soap bubbles floating against a dark background" },
   "how-much-does-thanksgiving-cost-in-2026": { id: "photo-1605926637412-b0cd5a3e3543", alt: "Plate of cooked Thanksgiving food" },
   "nvidia-brings-back-jensen-huang-what-it-means-for-investors": { id: "photo-1431540015161-0bf868a2d407", alt: "Empty boardroom with an oval wooden table and chairs" },
