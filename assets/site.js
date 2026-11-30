@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-11-29",
-  "term": "Jobs report",
-  "def": "The government's monthly count of how many jobs U.S. employers added or cut, plus the unemployment rate. Investors and the Fed watch it closely as a health check on the economy.",
-  "why": "Reuters says the November jobs report, due Dec. 4, is a key test for a sliding stock market and for interest rates ahead of the Fed's Dec. 8-9 meeting.",
+  "date": "2026-11-30",
+  "term": "Cyber Monday",
+  "def": "The Monday after Thanksgiving, when online stores run big sales to keep holiday shopping going after Black Friday. It is usually the biggest online shopping day of the holiday season.",
+  "why": "Adobe forecasts U.S. shoppers will spend $15.1 billion online on Cyber Monday, Nov. 30, up 6.2% from last year, keeping it the season's biggest online shopping day.",
   "source": {
-    "name": "Reuters",
-    "url": "https://www.marketscreener.com/news/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests-ce7851d9dc8af321"
+    "name": "Adobe",
+    "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
   },
-  "link": "/trending/what-the-latest-jobs-report-means-for-your-wallet/",
-  "linkText": "Related: What the latest jobs report means for your wallet"
+  "link": "/trending/",
+  "linkText": "More trending money news"
 };
 /* BUZZWORD:END */
 
