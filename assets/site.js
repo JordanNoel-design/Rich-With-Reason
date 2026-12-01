@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-11-30",
-  "term": "Cyber Monday",
-  "def": "The Monday after Thanksgiving, when online stores run big sales to keep holiday shopping going after Black Friday. It is usually the biggest online shopping day of the holiday season.",
-  "why": "Adobe forecasts U.S. shoppers will spend $15.1 billion online on Cyber Monday, Nov. 30, up 6.2% from last year, keeping it the season's biggest online shopping day.",
+  "date": "2026-12-01",
+  "term": "Dollar index",
+  "def": "A single number that tracks the U.S. dollar's value against six major currencies, led by the euro and also including the Japanese yen and British pound. When it rises, the dollar is getting stronger.",
+  "why": "The dollar index rose to about 104 on Nov. 30, near a 20-month high and on track for a November gain of more than 2%, as traders bet on a Fed rate hike on Dec. 9.",
   "source": {
-    "name": "Adobe",
-    "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-014426914.html"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
