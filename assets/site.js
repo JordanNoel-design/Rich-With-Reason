@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-01",
-  "term": "Dollar index",
-  "def": "A single number that tracks the U.S. dollar's value against six major currencies, led by the euro and also including the Japanese yen and British pound. When it rises, the dollar is getting stronger.",
-  "why": "The dollar index rose to about 104 on Nov. 30, near a 20-month high and on track for a November gain of more than 2%, as traders bet on a Fed rate hike on Dec. 9.",
+  "date": "2026-12-02",
+  "term": "Santa Claus rally",
+  "def": "A Santa Claus rally is a rise in stock prices over the last five trading days of the year and the first two trading days of the new year. It's a seasonal pattern investors watch for, not a guarantee.",
+  "why": "After a bruising November for stocks, especially tech, Reuters says investors are heading into December asking whether a so-called Santa rally may follow.",
   "source": {
-    "name": "Reuters via Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-014426914.html"
+    "name": "Reuters (via Investing.com)",
+    "url": "https://www.investing.com/news/economy-news/morning-bid-santa-rally-coming-to-town-5057467"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
