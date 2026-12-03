@@ -64,7 +64,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["Warren Buffett dies at 96: what it means for investors","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -2815,6 +2815,52 @@ const ARTICLES = {
 
 <p class="art-note">VIX readings change every trading day; figures cited are as of November 20, 2026, from Cboe, FRED, SIFMA, FINRA and news reports. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
+  "warren-buffett-dies-at-96-what-it-means-for-investors": {
+    cat:"investing",
+    title:"Warren Buffett dies at 96: what it means for investors",
+    dek:"Warren Buffett died on December 1 at 96. Here's who runs Berkshire Hathaway now, what happens to his fortune and his shares, how his record stacked up against the market, and the advice he left for everyday investors.",
+    date:"Dec 3, 2026", read:"5 min read",
+    seo:"Warren Buffett Dies at 96: What Happens to Berkshire Now?",
+    faq:[["Who runs Berkshire Hathaway now that Warren Buffett has died?", "Greg Abel has been Berkshire Hathaway's president and CEO since January 1, 2026. Buffett's son Howard Buffett is chairman of the board, after Warren Buffett retired as chairman in September 2026."], ["What happens to Warren Buffett's money?", "In his 2010 Giving Pledge letter, Buffett wrote that more than 99% of his wealth would go to philanthropy during his lifetime or at death. In November 2026 he said all his Berkshire shares will be donated to four family foundations."], ["Did Warren Buffett beat the S&P 500?", "Yes. Berkshire's 2024 shareholder letter shows its market value per share grew 19.9% a year from 1965 through 2024, compared with 10.4% a year for the S&P 500 with dividends."], ["What was Warren Buffett's advice for regular investors?", "He told non-professional investors not to try to pick winners. For his wife's trust, he advised putting 10% in short-term government bonds and 90% in a very low-cost S&P 500 index fund."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li><strong>Warren Buffett died on December 1 at age 96</strong>, Berkshire Hathaway announced. He had already handed over the company: Greg Abel became CEO on January 1, 2026, and Buffett's son Howard is now chairman.</li>
+<li>Buffett has said all his remaining Berkshire shares will go to four family foundations. His 2010 Giving Pledge says more than 99% of his wealth will go to philanthropy.</li>
+<li>His most useful legacy for everyday investors is his simplest advice: own a low-cost S&P 500 index fund, keep fees low and don't panic.</li>
+</ul></div>
+
+<p>Warren Buffett, the investor known as the "Oracle of Omaha," died on December 1, 2026. <a href="https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus" target="_blank" rel="noopener">Berkshire Hathaway announced</a> that he "passed away peacefully" at 96. If you're wondering what happens to his company and his fortune, and what his death means for your own money, here's a plain-English guide.</p>
+
+<h2>Who runs Berkshire Hathaway now?</h2>
+<p>Buffett planned his exit carefully. In May 2025, Berkshire's board <a href="https://www.sec.gov/Archives/edgar/data/1067983/000119312525115695/d28310dex991.htm" target="_blank" rel="noopener">voted unanimously</a> to make Greg Abel president and CEO effective January 1, 2026. Buffett stayed on as chairman until September 2026, when he retired from that role. His son Howard Buffett is now chairman of the board, according to <a href="https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus" target="_blank" rel="noopener">Berkshire's announcement</a>.</p>
+<p>In other words, the company didn't change hands this week. The people running it have been in place for most of the year.</p>
+
+<h2>What happens to Warren Buffett's money?</h2>
+<p>Almost all of it goes to charity. In his <a href="https://givingpledge.org/pledge/warren-buffett/" target="_blank" rel="noopener">2010 Giving Pledge letter</a>, Buffett wrote: "More than 99% of my wealth will go to philanthropy during my lifetime or at death."</p>
+<p>Most of that wealth is Berkshire stock. On November 16, two weeks before he died, Berkshire <a href="https://www.berkshirehathaway.com/news/nov1626.pdf" target="_blank" rel="noopener">reported</a> that Buffett converted 6,150 Class A shares into 9,225,000 Class B shares and gave them to four family foundations. That left him with 182,140 Class A shares. In the same release, he said, "All my Berkshire shares will be donated to the four foundations, with the goal of growing the grants each year." Abel's tribute says Buffett entrusted his Berkshire holdings to his children, Susie, Howard and Peter.</p>
+
+<h2>What happens to Berkshire Hathaway stock now?</h2>
+<p>Berkshire's Class B shares slipped in premarket trading the morning after the news, <a href="https://www.forbes.com/sites/siladityaray/2026/12/02/berkshire-hathaway-shares-fall-in-premarket-after-warren-buffetts-death/" target="_blank" rel="noopener">Forbes reported</a>. Short-term moves like that tell you little. What matters for the stock over time is how Berkshire's businesses perform under Abel, not one day's headlines.</p>
+<p>If you own Berkshire shares, it's worth remembering that the leadership change was announced more than a year and a half ago. If you're thinking about buying because of the news, the usual rule applies: no single stock should make or break your plan.</p>
+
+<h2>Did Buffett really beat the market?</h2>
+<p>By a wide margin. According to Berkshire's <a href="https://www.berkshirehathaway.com/letters/2024ltr.pdf" target="_blank" rel="noopener">2024 shareholder letter</a>, Berkshire's market value per share grew at a compounded 19.9% a year from 1965 through 2024. The S&P 500, with dividends included, grew 10.4% a year over the same stretch. Over that whole period, that added up to an overall gain of 5,502,284% for Berkshire versus 39,054% for the S&P 500.</p>
+<p>That record is the reason so many people listened to him. It's also why his advice for regular investors is so striking: he didn't tell them to try to copy it.</p>
+
+<h2>Warren Buffett's best advice for everyday investors</h2>
+<ul>
+<li><strong>Buy the whole market, cheaply.</strong> In his <a href="https://www.berkshirehathaway.com/letters/2013ltr.pdf" target="_blank" rel="noopener">2013 letter</a>, Buffett said the goal of non-professionals "should not be to pick winners" but to own "a cross-section of businesses that in aggregate are bound to do well." His instructions for his wife's trust: "Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund." A simple <a href="/investing/how-to-build-a-three-fund-portfolio/">three-fund portfolio</a> follows the same idea.</li>
+<li><strong>Watch fees closely.</strong> In 2007, Buffett bet that an S&P 500 index fund would beat a group of hedge-fund portfolios over ten years. His <a href="https://www.berkshirehathaway.com/letters/2017ltr.pdf" target="_blank" rel="noopener">2017 letter</a> reports that the index fund gained 8.5% a year, while the five funds-of-funds' average annual gains ranged from 0.3% to 6.5%. His takeaway: "Performance comes, performance goes. Fees never falter." Here's <a href="/investing/what-is-an-expense-ratio-and-why-it-matters/">how to check a fund's expense ratio</a>.</li>
+<li><strong>Stay calm when others don't.</strong> Back in his <a href="https://www.berkshirehathaway.com/letters/1986.html" target="_blank" rel="noopener">1986 letter</a>, Buffett wrote that Berkshire tries "to be fearful when others are greedy and to be greedy only when others are fearful." For most people, that simply means not selling in a panic.</li>
+<li><strong>Keep it simple.</strong> In the 2017 letter, he advised investors to "stick with big, 'easy' decisions and eschew activity." Steady contributions, like <a href="/investing/dollar-cost-averaging-explained/">dollar-cost averaging</a>, put that into practice.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>Warren Buffett beat the S&P 500 by a wide margin over six decades, then pledged nearly all of his fortune to charity. Berkshire's leadership was already in place before his death, so the company itself didn't change hands this week. For your own money, the best way to honor his legacy is the advice he gave regular investors for decades: buy broad, low-cost index funds, keep fees down and hold steady through the noise.</p>
+
+<p class="art-note">Figures cited are from Berkshire Hathaway's announcements, SEC filing and shareholder letters, and news reports as of December 3, 2026. Past performance doesn't guarantee future results. Investing involves risk, including possible loss of principal. This post is for education only and is not investment advice.</p>
+`},
   "what-does-circular-financing-mean": {
     cat:"investing",
     title:"What does 'circular financing' mean?",
@@ -3496,6 +3542,7 @@ const RELATED = {
   "how-much-does-thanksgiving-cost-in-2026": ["what-does-buy-now-pay-later-mean","sinking-funds-the-stress-free-way-to-save","the-50-30-20-budget-explained-with-examples","emergency"],
   "nvidia-brings-back-jensen-huang-what-it-means-for-investors": ["what-does-circular-financing-mean","how-to-build-a-three-fund-portfolio","dollar-cost-averaging-explained","compound"],
   "what-does-vix-mean": ["what-is-a-stock-market-correction-and-should-you-worry","dollar-cost-averaging-explained","how-much-should-be-in-your-emergency-fund","emergency"],
+  "warren-buffett-dies-at-96-what-it-means-for-investors": ["how-to-build-a-three-fund-portfolio","what-is-an-expense-ratio-and-why-it-matters","dollar-cost-averaging-explained","compound"],
   "what-does-circular-financing-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","emergency"],
   "what-is-a-stock-market-correction-and-should-you-worry": ["what-happens-when-the-fed-raises-interest-rates","how-to-build-a-three-fund-portfolio","dollar-cost-averaging-explained","emergency"],
   "how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price": ["index-funds-vs-etfs-whats-the-difference","how-to-build-a-three-fund-portfolio","dollar-cost-averaging-explained","compound"],
@@ -3805,6 +3852,7 @@ const PHOTOS = {
   "how-much-does-thanksgiving-cost-in-2026": { id: "photo-1605926637412-b0cd5a3e3543", alt: "Plate of cooked Thanksgiving food" },
   "nvidia-brings-back-jensen-huang-what-it-means-for-investors": { id: "photo-1431540015161-0bf868a2d407", alt: "Empty boardroom with an oval wooden table and chairs" },
   "what-does-vix-mean": { id: "photo-1634097538301-5d5f8b09eb84", alt: "Phone showing a stock chart on a red background" },
+  "warren-buffett-dies-at-96-what-it-means-for-investors": { id: "photo-1690902931404-161eab201d95", alt: "Omaha, Nebraska city skyline seen across a park lake" },
   "what-does-circular-financing-mean": { id: "photo-1758549885423-819fd86e04f0", alt: "Close-up of a computer processor chip on a circuit board" },
   "what-is-a-stock-market-correction-and-should-you-worry": { id: "photo-1744782211816-c5224434614f", alt: "Stock charts displayed on multiple screens" },
   "what-does-buy-now-pay-later-mean": { id: "photo-1758524943857-de2839355a93", alt: "Man shopping online with a phone and a credit card" },
