@@ -64,7 +64,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'terminal rate' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -2815,6 +2815,64 @@ const ARTICLES = {
 
 <p class="art-note">VIX readings change every trading day; figures cited are as of November 20, 2026, from Cboe, FRED, SIFMA, FINRA and news reports. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
+  "what-does-terminal-rate-mean": {
+    cat:"investing",
+    title:"What does 'terminal rate' mean?",
+    dek:"The Fed is expected to raise rates again on December 9, and the big question is where the hikes stop. That stopping point is the terminal rate. Here's what it means, how it works and what it means for your money.",
+    date:"Dec 3, 2026", read:"5 min read",
+    seo:"What Is the Fed's Terminal Rate? Peak Interest Rates Explained",
+    faq:[["What is the terminal rate?", "The terminal rate is the highest level the Federal Reserve's federal funds rate reaches before a series of rate hikes stops. It is the peak of a tightening cycle, and nobody knows it for sure in advance."], ["What is the Fed's terminal rate expected to be?", "As of December 2, 2026, all 93 economists in a Reuters poll expected the Fed to raise its target range to 4.00% to 4.25% on December 9, and 52 of them expected at least one more hike after that. In September, the median Fed official projected a rate of 4.1% at the end of 2026 and 2027."], ["What is the difference between the terminal rate and the neutral rate?", "The terminal rate is where a hiking cycle tops out. The neutral rate is the level that neither speeds up nor slows down the economy; the Fed's closest published estimate, its median longer-run projection, was 3.2% in September 2026."], ["What was the terminal rate in 2023?", "The Fed's last hiking cycle peaked at a target range of 5.25% to 5.50% on July 26, 2023. It held there until September 18, 2024, when it cut by half a point."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li>The <strong>terminal rate</strong> is the highest level the Federal Reserve's key interest rate reaches before a run of rate hikes stops. Think of it as the top of the staircase.</li>
+<li>It's in the news because all 93 economists in a Reuters poll published December 2 expect the Fed to raise rates on December 9, and 44 of 55 who answered a follow-up question said the bigger risk is that the terminal rate ends up higher than they expect.</li>
+<li>For your wallet, the peak matters more than any single hike. It shapes how high credit card, loan and savings rates climb and how long they stay there.</li>
+</ul></div>
+
+<p>The Fed meets next week, and the question on Wall Street isn't really whether it will raise rates again. It's where the raising stops. That stopping point has a name: the terminal rate. Here's what it means, how it works and what it means for your money.</p>
+
+<h2>What is the terminal rate?</h2>
+<p>The terminal rate is the peak of the federal funds rate in a tightening cycle, the stretch when the Fed raises rates step by step to cool inflation. The federal funds rate is the rate banks charge each other for overnight loans, and the Fed sets a target range for it at its meetings. Once the Fed decides rates are high enough, it stops hiking. Wherever the rate sits at that point is the terminal rate.</p>
+<p>Nobody knows it in advance, not even the Fed, so you'll mostly hear about the "expected" terminal rate: the best guess at where hikes will end.</p>
+
+<h2>How the terminal rate works</h2>
+<ul>
+<li><strong>The Fed hikes in steps.</strong> Moves are often a quarter of a percentage point (0.25%, or 25 basis points) at a time.</li>
+<li><strong>Everyone guesses the end point.</strong> Traders bet on future Fed moves, economists publish forecasts, and Fed officials publish their own projections four times a year.</li>
+<li><strong>Long-term rates follow the expected path.</strong> The <a href="https://www.federalreserve.gov/monetarypolicy/monetary-policy-what-are-its-goals-how-does-it-work.htm" target="_blank" rel="noopener">Fed explains</a> that rates on longer-term loans, like fixed-rate mortgages, depend on expectations of how policy and the economy will evolve over the life of the loan, "not just to the current level of the federal funds rate." So when the expected peak rises, those rates can rise before the Fed acts.</li>
+</ul>
+
+<h2>What is the Fed's terminal rate expected to be?</h2>
+<p>The Fed <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm" target="_blank" rel="noopener">raised its target range by a quarter point</a> to 3.75% to 4.00% on September 16, 2026, and <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm" target="_blank" rel="noopener">held it there on October 28</a>, saying "inflation remains elevated." Two officials dissented, preferring a hike.</p>
+<p>In a <a href="https://www.kitco.com/news/off-the-wire/2026-12-02/fed-raise-interest-rates-month-and-again-early-next-year-0" target="_blank" rel="noopener">Reuters poll published December 2</a>, all 93 economists expected the Fed to raise its range to 4.00% to 4.25% on December 9. Fifty-two of them expected at least one more hike after that, most by the end of March. A month earlier, a similar share had expected December to be the last.</p>
+<p>The Fed's own <a href="https://federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm" target="_blank" rel="noopener">September projections</a> put the median rate at 4.1% at the end of 2026 and 4.1% at the end of 2027, then lower in 2028 and 2029. A new set comes out with the December decision.</p>
+
+<h2>Terminal rate vs. neutral rate: what's the difference?</h2>
+<p>The terminal rate is where a hiking cycle tops out. The neutral rate is the level that neither speeds up nor slows down the economy. The closest thing the Fed publishes is its "longer run" projection, the rate officials expect the economy to settle at over time with no new shocks. In September, the median <a href="https://federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm" target="_blank" rel="noopener">longer-run projection</a> was 3.2%. When the terminal rate sits well above neutral, the Fed is deliberately putting the brakes on the economy to bring inflation down.</p>
+
+<h2>What was the terminal rate in the last hiking cycle?</h2>
+<p>The Fed began its last big hiking cycle on <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm" target="_blank" rel="noopener">March 16, 2022</a>, raising its range from near zero to 0.25% to 0.50%. It made its final hike on <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm" target="_blank" rel="noopener">July 26, 2023</a>, to 5.25% to 5.50%. That range was the terminal rate. In all, the policy rate rose by 5 1/4 percentage points, the <a href="https://www.federalreserve.gov/faqs/what-does-the-federal-reserve-mean-when-it-says-monetary-policy-remains-accommodative.htm" target="_blank" rel="noopener">Fed notes</a>. The Fed didn't cut until <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm" target="_blank" rel="noopener">September 18, 2024</a>, when it lowered the range by half a point to 4.75% to 5.00%.</p>
+
+<h2>How does the terminal rate affect you?</h2>
+<ul>
+<li><strong>Credit cards and variable-rate loans.</strong> The Fed says rate changes are "rapidly reflected" in floating-rate loans and many personal credit lines. Most credit card rates are built from the prime rate plus a margin, <a href="https://www.consumerfinance.gov/archive/blog/credit-card-interest-rate-margins-at-all-time-high/" target="_blank" rel="noopener">the CFPB explains</a>. A higher peak means higher card rates for longer, so paying down balances now pays off. Our guide to the <a href="/banking-credit/debt-snowball-vs-avalanche-which-wins/">debt snowball vs. avalanche</a> can help you pick a plan.</li>
+<li><strong>Savings.</strong> Savers usually benefit while rates stay high. Compare <a href="/banking-credit/high-yield-savings-vs-money-market-accounts/">high-yield savings vs. money market accounts</a>.</li>
+<li><strong>Mortgages and big purchases.</strong> Fixed rates react to the expected path, not just today's hike, so news about a higher peak can move them quickly.</li>
+<li><strong>Investments.</strong> Stocks and bonds often swing when the expected peak changes. Stick to a long-term plan, and read <a href="/trending/what-happens-when-the-fed-raises-interest-rates/">what happens when the Fed raises interest rates</a>.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Basis point:</strong> one-hundredth of a percentage point. A quarter-point hike is 25 basis points.</li>
+<li><strong>Dot plot:</strong> the Fed's chart showing where each official expects rates to be at the end of each year.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>The terminal rate is the top of the Fed's staircase. Economists expect the next step on December 9 and are debating how many follow. You can't control the peak, but you can control your exposure: pay down variable-rate debt, keep your cash earning a competitive rate, and stick to your long-term investing plan.</p>
+
+<p class="art-note">Figures cited are from the Federal Reserve, the CFPB and a Reuters poll as of December 3, 2026, and will change. Rate forecasts are estimates, not guarantees. This post is for education only and is not investment advice.</p>
+`},
   "what-does-circular-financing-mean": {
     cat:"investing",
     title:"What does 'circular financing' mean?",
@@ -3496,6 +3554,7 @@ const RELATED = {
   "how-much-does-thanksgiving-cost-in-2026": ["what-does-buy-now-pay-later-mean","sinking-funds-the-stress-free-way-to-save","the-50-30-20-budget-explained-with-examples","emergency"],
   "nvidia-brings-back-jensen-huang-what-it-means-for-investors": ["what-does-circular-financing-mean","how-to-build-a-three-fund-portfolio","dollar-cost-averaging-explained","compound"],
   "what-does-vix-mean": ["what-is-a-stock-market-correction-and-should-you-worry","dollar-cost-averaging-explained","how-much-should-be-in-your-emergency-fund","emergency"],
+  "what-does-terminal-rate-mean": ["what-happens-when-the-fed-raises-interest-rates","debt-snowball-vs-avalanche-which-wins","high-yield-savings-vs-money-market-accounts","debt"],
   "what-does-circular-financing-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","emergency"],
   "what-is-a-stock-market-correction-and-should-you-worry": ["what-happens-when-the-fed-raises-interest-rates","how-to-build-a-three-fund-portfolio","dollar-cost-averaging-explained","emergency"],
   "how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price": ["index-funds-vs-etfs-whats-the-difference","how-to-build-a-three-fund-portfolio","dollar-cost-averaging-explained","compound"],
@@ -3805,6 +3864,7 @@ const PHOTOS = {
   "how-much-does-thanksgiving-cost-in-2026": { id: "photo-1605926637412-b0cd5a3e3543", alt: "Plate of cooked Thanksgiving food" },
   "nvidia-brings-back-jensen-huang-what-it-means-for-investors": { id: "photo-1431540015161-0bf868a2d407", alt: "Empty boardroom with an oval wooden table and chairs" },
   "what-does-vix-mean": { id: "photo-1634097538301-5d5f8b09eb84", alt: "Phone showing a stock chart on a red background" },
+  "what-does-terminal-rate-mean": { id: "photo-1633059050703-0f1b50828402", alt: "Stone building with tall columns at the Federal Reserve Bank of Chicago" },
   "what-does-circular-financing-mean": { id: "photo-1758549885423-819fd86e04f0", alt: "Close-up of a computer processor chip on a circuit board" },
   "what-is-a-stock-market-correction-and-should-you-worry": { id: "photo-1744782211816-c5224434614f", alt: "Stock charts displayed on multiple screens" },
   "what-does-buy-now-pay-later-mean": { id: "photo-1758524943857-de2839355a93", alt: "Man shopping online with a phone and a credit card" },
