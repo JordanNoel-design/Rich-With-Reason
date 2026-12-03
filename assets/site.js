@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-02",
-  "term": "Santa Claus rally",
-  "def": "A Santa Claus rally is a rise in stock prices over the last five trading days of the year and the first two trading days of the new year. It's a seasonal pattern investors watch for, not a guarantee.",
-  "why": "After a bruising November for stocks, especially tech, Reuters says investors are heading into December asking whether a so-called Santa rally may follow.",
+  "date": "2026-12-03",
+  "term": "Sector rotation",
+  "def": "Sector rotation is when investors move money out of one group of stocks, like tech, and into another, like utilities or health care, hoping to be in the areas they expect to do best next.",
+  "why": "On Dec. 2 the Dow rose 0.63% while the tech-heavy Nasdaq fell 0.45% as investors shifted from high-valuation tech stocks toward defensive sectors like utilities.",
   "source": {
-    "name": "Reuters (via Investing.com)",
-    "url": "https://www.investing.com/news/economy-news/morning-bid-santa-rally-coming-to-town-5057467"
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/investing/what-does-ai-bubble-mean/",
+  "linkText": "Related: What does AI bubble mean?"
 };
 /* BUZZWORD:END */
 
