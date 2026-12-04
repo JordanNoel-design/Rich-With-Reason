@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-03",
-  "term": "Sector rotation",
-  "def": "Sector rotation is when investors move money out of one group of stocks, like tech, and into another, like utilities or health care, hoping to be in the areas they expect to do best next.",
-  "why": "On Dec. 2 the Dow rose 0.63% while the tech-heavy Nasdaq fell 0.45% as investors shifted from high-valuation tech stocks toward defensive sectors like utilities.",
+  "date": "2026-12-04",
+  "term": "Liquidation",
+  "def": "A liquidation is when a broker or trading platform sells a trader's position on its own because the trader bet with borrowed money and prices moved against them, so there isn't enough cash left to cover the loan.",
+  "why": "On Dec. 3, at least $2 billion in crypto derivative positions were liquidated over 24 hours as bitcoin fell about 15% to around $51,000, per CoinGlass data.",
   "source": {
-    "name": "The Motley Fool",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+    "name": "The Block",
+    "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
   },
-  "link": "/investing/what-does-ai-bubble-mean/",
-  "linkText": "Related: What does AI bubble mean?"
+  "link": "/trending/",
+  "linkText": "More trending money news"
 };
 /* BUZZWORD:END */
 
