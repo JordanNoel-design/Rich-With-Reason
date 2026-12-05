@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-04",
-  "term": "Liquidation",
-  "def": "A liquidation is when a broker or trading platform sells a trader's position on its own because the trader bet with borrowed money and prices moved against them, so there isn't enough cash left to cover the loan.",
-  "why": "On Dec. 3, at least $2 billion in crypto derivative positions were liquidated over 24 hours as bitcoin fell about 15% to around $51,000, per CoinGlass data.",
+  "date": "2026-12-05",
+  "term": "Material weakness",
+  "def": "A material weakness is a serious gap in a company's internal checks on its financial reporting, big enough that there's a real chance a major error in its financial statements won't be caught and fixed in time.",
+  "why": "On Friday Nvidia said it found material weaknesses in its financial-reporting controls and could not file its quarterly report on time; its shares fell 7.81% that day.",
   "source": {
-    "name": "The Block",
-    "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/investing/nvidia-brings-back-jensen-huang-what-it-means-for-investors/",
+  "linkText": "Related: Nvidia brings back Jensen Huang"
 };
 /* BUZZWORD:END */
 
