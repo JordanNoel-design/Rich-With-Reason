@@ -64,7 +64,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -2861,6 +2861,67 @@ const ARTICLES = {
 
 <p class="art-note">Figures cited are from Berkshire Hathaway's announcements, SEC filing and shareholder letters, and news reports as of December 3, 2026. Past performance doesn't guarantee future results. Investing involves risk, including possible loss of principal. This post is for education only and is not investment advice.</p>
 `},
+  "what-does-post-quantum-cryptography-mean": {
+    cat:"investing",
+    title:"What does 'post-quantum cryptography' mean?",
+    dek:"Bitcoin tumbled this week after the NSA told national security systems to speed up their move to 'post-quantum cryptography.' Here's what the term means, why quantum computers worry security experts, and what it means for your money.",
+    date:"Dec 4, 2026", read:"6 min read",
+    seo:"What Is Post-Quantum Cryptography? Why It Shook Bitcoin",
+    faq:[["What is post-quantum cryptography?","Post-quantum cryptography is a set of encryption methods built on math problems that are meant to be hard for both regular computers and future quantum computers to solve. NIST finalized its first three post-quantum standards on August 13, 2024."],["When will quantum computers break encryption?","No one knows. NIST says experts' estimates range from a few years to a few decades, which is why it urges organizations to start switching to post-quantum standards now."],["What is 'harvest now, decrypt later'?","It's when attackers collect encrypted data today and store it, hoping to unlock it once quantum computers are powerful enough. The NSA said on December 2, 2026, that adversaries are already collecting encrypted information for this purpose."],["Can quantum computers break Bitcoin?","No practical attack on Bitcoin's cryptography has been publicly shown. But Bitcoin relies on elliptic curve digital signatures (ECDSA), which NIST lists as vulnerable to a large enough quantum computer, so it will eventually need an upgrade."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li><strong>Post-quantum cryptography</strong> is encryption designed to stay secure even against powerful quantum computers that don't exist yet.</li>
+<li>It's in the news because on December 2, the NSA advised national security systems to make an immediate transition to it, and bitcoin fell as much as 14% the next day.</li>
+<li>Officials say there's no immediate, widespread threat to today's encryption. The fix is a long upgrade, mostly handled by banks, tech companies and governments.</li>
+</ul></div>
+
+<p>Encryption is what keeps your bank login, card payments and crypto wallet safe. This week, the people who guard that encryption sounded an alarm, and markets noticed. Here's what "post-quantum cryptography" means and why it matters for your money.</p>
+
+<h2>What is post-quantum cryptography?</h2>
+<p>Much of today's online security relies on "public-key" math that ordinary computers would need an impossibly long time to crack. A large enough quantum computer could solve some of those problems far faster. Post-quantum cryptography, or PQC, replaces that math with problems meant to be hard for both conventional and quantum computers, <a href="https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography" target="_blank" rel="noopener">NIST explains</a>.</p>
+<p>Don't confuse it with "quantum cryptography." That uses the physics of quantum mechanics itself to protect data. Post-quantum cryptography is ordinary software math that runs on the devices you already have.</p>
+
+<h2>How the threat and the fix work</h2>
+<ul>
+<li><strong>The weak spot.</strong> NIST's <a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" target="_blank" rel="noopener">transition plan</a> lists widely used methods such as RSA and ECDSA as "quantum-vulnerable." Bitcoin's signatures use ECDSA, which researchers have shown <a href="https://arxiv.org/pdf/1711.04235" target="_blank" rel="noopener">could be broken by a big enough quantum computer</a>.</li>
+<li><strong>The new standards.</strong> On August 13, 2024, NIST <a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards" target="_blank" rel="noopener">finalized its first three post-quantum standards</a>: ML-KEM for general encryption and ML-DSA and SLH-DSA for digital signatures.</li>
+<li><strong>The deadline.</strong> NIST plans to deprecate quantum-vulnerable algorithms after 2030 and disallow them under its standards after 2035.</li>
+</ul>
+
+<h2>What is "harvest now, decrypt later"?</h2>
+<p>This is why experts want to move now, before quantum computers are ready. Attackers can copy encrypted data today and store it, betting they can unlock it later. In its <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener">December 2 release</a>, the NSA warned: "Adversaries are already collecting encrypted information to decrypt once the capabilities become available."</p>
+
+<h2>Why it's in the news this week</h2>
+<p>On December 1, Anthropic published research showing an unreleased version of its Claude model found a new way to tackle some of the math behind two widely adopted lattice-based post-quantum standards, <a href="https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades" target="_blank" rel="noopener">Fortune reported</a>. A 21-member review panel called the attack's scale "galactic," requiring large-scale quantum computers, according to <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener">MIT Technology Review</a>. The two standards are ML-KEM and ML-DSA, and both Anthropic and the panel said the move to post-quantum cryptography should continue.</p>
+<p>The next day, the NSA said companies had disclosed recent discoveries that affect "the security of some cryptographic systems currently in use." It told owners, operators and vendors of national security systems to accelerate their transition. A <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" target="_blank" rel="noopener">joint statement</a> from the NSA, CISA and the Office of the National Cyber Director added that recent advances "do not present an immediate and widespread threat" to today's cryptography.</p>
+<p>Also on December 2, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle released a <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">joint statement</a> saying they "strongly support" the government's guidance to adopt NIST's post-quantum algorithms.</p>
+<p>Crypto markets reacted fast. Bitcoin fell as much as 14% on Thursday, December 3, and later traded near $52,919, according to <a href="https://whtc.com/2026/12/03/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/" target="_blank" rel="noopener">Reuters</a>.</p>
+
+<h2>When will quantum computers break encryption?</h2>
+<p>"No one knows," <a href="https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography" target="_blank" rel="noopener">NIST says</a>. Experts' estimates "range from a few years to a few decades." The catch is that fully adopting a new algorithm can take 10 to 20 years, so the upgrade has to start well before the threat arrives.</p>
+<p>Crypto leaders pushed back on the panic. "No practical AI or quantum attack on Bitcoin's cryptography has been publicly demonstrated," Strategy's Michael Saylor said, per <a href="https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700" target="_blank" rel="noopener">The Block</a>. CoinShares' James Butterfill said Bitcoin will eventually need quantum-resistant cryptography, likely with years to spare, and noted that some addresses are more exposed because their public keys are already visible on the blockchain.</p>
+
+<h2>What it means for everyday investors</h2>
+<ul>
+<li><strong>Your bank account isn't suddenly unsafe.</strong> Officials say there's no immediate, widespread threat. Banks, browsers and tech companies are the ones doing the upgrading, so keep your apps and devices updated.</li>
+<li><strong>Crypto carries extra risk here.</strong> No single company can patch Bitcoin, and Butterfill called governance and migration the hard part. That's one more reason to size any crypto holding so a big drop wouldn't derail your plans.</li>
+<li><strong>Headlines move prices.</strong> Bitcoin dropped as much as 14% in one day this week. Read up on <a href="/investing/what-does-vix-mean/">what the VIX says about market fear</a> and <a href="/trending/what-is-a-stock-market-correction-and-should-you-worry/">what a correction is</a> before selling in a panic.</li>
+<li><strong>Diversification still helps.</strong> A broad, low-cost mix like a <a href="/investing/how-to-build-a-three-fund-portfolio/">three-fund portfolio</a> keeps one scary story from dominating your results.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Q-Day:</strong> the hypothetical day a quantum computer can break today's widely used encryption.</li>
+<li><strong>Lattice-based cryptography:</strong> a family of post-quantum methods built on hard problems about grids of points in many dimensions.</li>
+<li><strong>Crypto agility:</strong> the ability of a system to swap out encryption methods quickly when one is weakened.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>Post-quantum cryptography is the upgrade that keeps encryption safe once quantum computers catch up. This week's warnings sped up the timeline, not the threat: officials say today's systems aren't under immediate, widespread attack. For your money, keep devices updated, treat crypto as a high-risk slice of a diversified plan, and don't let one headline drive your decisions.</p>
+
+<p class="art-note">Figures cited are from NIST, the NSA, the joint government and industry statements, and news reports as of December 4, 2026, and will change. Crypto assets are highly volatile and can lose value quickly. Investing involves risk, including possible loss of principal. This post is for education only and is not investment advice.</p>
+`},
   "what-does-circular-financing-mean": {
     cat:"investing",
     title:"What does 'circular financing' mean?",
@@ -3538,6 +3599,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-post-quantum-cryptography-mean": ["what-does-vix-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","emergency"],
   "what-does-ai-bubble-mean": ["what-does-circular-financing-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","compound"],
   "how-much-does-thanksgiving-cost-in-2026": ["what-does-buy-now-pay-later-mean","sinking-funds-the-stress-free-way-to-save","the-50-30-20-budget-explained-with-examples","emergency"],
   "nvidia-brings-back-jensen-huang-what-it-means-for-investors": ["what-does-circular-financing-mean","how-to-build-a-three-fund-portfolio","dollar-cost-averaging-explained","compound"],
@@ -3848,6 +3910,7 @@ const TOOL_PAGES = {
    to be under the free Unsplash License (free for commercial use, no permission needed).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-post-quantum-cryptography-mean": { id: "photo-1654588836793-c6babf14d254", alt: "Padlock resting on a computer circuit board" },
   "what-does-ai-bubble-mean": { id: "photo-1541261376025-872d4f4dd733", alt: "Soap bubbles floating against a dark background" },
   "how-much-does-thanksgiving-cost-in-2026": { id: "photo-1605926637412-b0cd5a3e3543", alt: "Plate of cooked Thanksgiving food" },
   "nvidia-brings-back-jensen-huang-what-it-means-for-investors": { id: "photo-1431540015161-0bf868a2d407", alt: "Empty boardroom with an oval wooden table and chairs" },
