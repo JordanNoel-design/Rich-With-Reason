@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-05",
-  "term": "Material weakness",
-  "def": "A material weakness is a serious gap in a company's internal checks on its financial reporting, big enough that there's a real chance a major error in its financial statements won't be caught and fixed in time.",
-  "why": "On Friday Nvidia said it found material weaknesses in its financial-reporting controls and could not file its quarterly report on time; its shares fell 7.81% that day.",
+  "date": "2026-12-06",
+  "term": "Revenue run rate",
+  "def": "A revenue run rate projects a full year of sales by assuming a company's current pace simply continues, such as one month's revenue times 12. It can mislead when sales are seasonal, one-time or changing fast.",
+  "why": "Stocks fell Friday after the Wall Street Journal reported OpenAI ended November with about $50 billion in annualized revenue, roughly flat over two months.",
   "source": {
     "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html"
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
   },
-  "link": "/investing/nvidia-brings-back-jensen-huang-what-it-means-for-investors/",
-  "linkText": "Related: Nvidia brings back Jensen Huang"
+  "link": "/investing/what-does-ai-bubble-mean/",
+  "linkText": "Related: What does 'AI bubble' mean?"
 };
 /* BUZZWORD:END */
 
