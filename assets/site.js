@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-06",
-  "term": "Revenue run rate",
-  "def": "A revenue run rate projects a full year of sales by assuming a company's current pace simply continues, such as one month's revenue times 12. It can mislead when sales are seasonal, one-time or changing fast.",
-  "why": "Stocks fell Friday after the Wall Street Journal reported OpenAI ended November with about $50 billion in annualized revenue, roughly flat over two months.",
+  "date": "2026-12-07",
+  "term": "Overnight trading",
+  "def": "Buying and selling stocks outside regular market hours (9:30 a.m. to 4 p.m. Eastern). Fewer traders are active then, so prices can swing more and the gap between buy and sell prices is often wider.",
+  "why": "Starting Sunday night, Nasdaq and NYSE Arca offer overnight trading in U.S. stocks from 9 p.m. to 4 a.m. Eastern, Sunday through Thursday.",
   "source": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "name": "Axios",
+    "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
   },
-  "link": "/investing/what-does-ai-bubble-mean/",
-  "linkText": "Related: What does 'AI bubble' mean?"
+  "link": "/trending/",
+  "linkText": "More trending money news"
 };
 /* BUZZWORD:END */
 
