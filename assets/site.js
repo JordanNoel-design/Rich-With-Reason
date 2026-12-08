@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-07",
-  "term": "Overnight trading",
-  "def": "Buying and selling stocks outside regular market hours (9:30 a.m. to 4 p.m. Eastern). Fewer traders are active then, so prices can swing more and the gap between buy and sell prices is often wider.",
-  "why": "Starting Sunday night, Nasdaq and NYSE Arca offer overnight trading in U.S. stocks from 9 p.m. to 4 a.m. Eastern, Sunday through Thursday.",
+  "date": "2026-12-08",
+  "term": "Dot plot",
+  "def": "A chart the Fed releases four times a year showing where each of its policymakers thinks its benchmark interest rate should be in the coming years. Each dot is one official's view, not a group forecast.",
+  "why": "The Fed's last meeting of 2026 wraps up Dec. 9, and investors expect its dot plot to signal about two rate hikes in 2027.",
   "source": {
-    "name": "Axios",
-    "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/articles/investors-expect-fed-pencil-2-193000129.html"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
+  "linkText": "Related: What happens when the Fed raises rates"
 };
 /* BUZZWORD:END */
 
