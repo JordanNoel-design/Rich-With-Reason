@@ -2990,7 +2990,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>Post-quantum cryptography is the upgrade that keeps encryption safe once quantum computers catch up. This week's warnings sped up the timeline, not the threat: officials say today's systems aren't under immediate, widespread attack. For your money, keep devices updated, treat crypto as a high-risk slice of a diversified plan, and don't let one headline drive your decisions.</p>
 
-<p class="art-note">Figures cited are from NIST, the NSA, the joint government and industry statements, and news reports as of December 4, 2026, and will change. Crypto assets are highly volatile and can lose value quickly. Investing involves risk, including possible loss of principal. This post is for education only and is not investment advice.</p>
+<p class="art-note">Figures cited are from NIST, the NSA, the joint government and industry statements, and news reports as of December 4, 2026, and will change. Crypto assets are highly volatile and can lose value quickly. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "what-does-circular-financing-mean": {
     cat:"investing",
