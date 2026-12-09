@@ -64,7 +64,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -80,6 +80,76 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-crypto-winter-mean": {
+    cat:"investing",
+    title:"What does 'crypto winter' mean?",
+    dek:"Bitcoin's closing price has fallen about 65% from its 2025 high, and 'crypto winter' is the phrase everywhere. Here's what it means, how past crypto winters played out, how long they lasted and what it means for your money.",
+    date:"Dec 9, 2026", read:"6 min read",
+    seo:"What Is a Crypto Winter? How Long Does It Last?",
+    faq:[["What is a crypto winter?","A crypto winter is a long period when cryptocurrency prices fall sharply and stay down, trading slows and crypto businesses struggle. There is no official definition; it is the crypto version of a bear market."],["How long does a crypto winter last?","There is no set length. After bitcoin's December 2017 peak, its closing price did not top that high again until November 2020, and after its November 2021 peak it took until March 2024, based on Coinbase prices published by the St. Louis Fed."],["Are we in a crypto winter right now?","No one declares it officially, but many market watchers use the term now. On December 5, 2026, bitcoin closed at $43,063.24 on Coinbase, about 65% below its record close of $124,720.09 on October 5, 2025, according to St. Louis Fed (FRED) data."],["What causes a crypto winter?","Usually a shock to confidence, such as a major company failure, a fraud or a new worry about the technology, followed by heavy selling. The late-2026 slide deepened amid fears that quantum computers could one day break bitcoin's cryptography, Yahoo Finance reported."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li><strong>Crypto winter</strong> is a long, deep slump in cryptocurrency prices, trading and enthusiasm. Think of it as a bear market for crypto that drags on for months or years.</li>
+<li>It's in the news because bitcoin closed at $43,063.24 on Coinbase on December 5, 2026, about 65% below its October 2025 record close, according to data published by the St. Louis Fed.</li>
+<li>Past crypto winters were brutal: bitcoin fell about 84% after its 2017 peak and about 77% after its 2021 peak, and each time it took two to three years to regain its old high.</li>
+</ul></div>
+
+<p>If "crypto winter" filled your feed this week, there's a reason. Bitcoin dropped sharply in early December as fears grew that future quantum computers could break the cryptography that protects it, <a href="https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html" target="_blank" rel="noopener">Yahoo Finance reported</a>. Here's what the phrase means, how a crypto winter unfolds and what it means for your money.</p>
+
+<h2>What is a crypto winter?</h2>
+<p>A crypto winter is a long stretch when cryptocurrency prices fall hard and stay down. Trading slows, new projects struggle to raise money, and some companies built on crypto shrink or fail.</p>
+<p>There's no official definition, and no regulator declares one. <a href="https://www.techtarget.com/whatis/feature/Crypto-winter-explained-Everything-you-need-to-know" target="_blank" rel="noopener">TechTarget's explainer</a> describes it as declines across many cryptocurrencies that last at least three months, along with lower trading volume. It's the crypto version of a bear market.</p>
+
+<h2>How a crypto winter works</h2>
+<ul>
+<li><strong>A shock hits confidence.</strong> It might be a big company failing, a fraud, a hack or a new worry about the technology itself.</li>
+<li><strong>Selling feeds on itself.</strong> Bitcoin pays no interest or dividends, so its price depends heavily on what the next buyer will pay. When buyers pull back, prices can fall fast.</li>
+<li><strong>Borrowed money makes it worse.</strong> Traders who bought with borrowed money can be forced to sell as prices drop, pushing prices lower still.</li>
+<li><strong>Activity dries up.</strong> Trading volume falls, and crypto businesses cut back.</li>
+</ul>
+<p>The SEC's <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/crypto-asset-securities" target="_blank" rel="noopener">investor alert on crypto</a> warns that crypto asset securities "can be exceptionally volatile and speculative." It also notes that accounts at crypto firms don't get the SIPC, FDIC or NCUA protections that cover registered brokers, banks and credit unions.</p>
+
+<h2>Are we in a crypto winter right now?</h2>
+<p>No one makes it official, but the numbers look wintry. Here's what daily Coinbase closing prices published by the <a href="https://fred.stlouisfed.org/series/CBBTCUSD" target="_blank" rel="noopener">Federal Reserve Bank of St. Louis</a> show:</p>
+<ul>
+<li>Bitcoin closed at a record $124,720.09 on October 5, 2025.</li>
+<li>It closed at $43,063.24 on December 5, 2026, its lowest close of the year and about 65% below that peak.</li>
+<li>From its December 2 close to its December 5 close, it fell about 27%.</li>
+<li>Its December 7 close of $46,775.25 was still about 47% below its last close of 2025.</li>
+</ul>
+<p>The latest drop came as worries spread that quantum computers could one day crack the math behind bitcoin's digital signatures. (Here's <a href="/investing/what-does-post-quantum-cryptography-mean/">what post-quantum cryptography means</a>.) Developer Matt Corallo told <a href="https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html" target="_blank" rel="noopener">Yahoo Finance</a>, "We intend to draft a set of proposals by the end of January 2027."</p>
+
+<h2>How long does a crypto winter last?</h2>
+<p>Bitcoin has only two full examples to learn from, and both were long. Using the same <a href="https://fred.stlouisfed.org/series/CBBTCUSD" target="_blank" rel="noopener">FRED closing prices</a>:</p>
+<ul>
+<li><strong>2018:</strong> Bitcoin closed at $19,650.01 on December 16, 2017, then fell to $3,183.00 by December 15, 2018, a drop of about 84%. It didn't close above its old high again until November 30, 2020, nearly three years after the peak.</li>
+<li><strong>2022:</strong> Bitcoin closed at $67,510.06 on November 8, 2021, then fell to $15,850.62 on November 9, 2022, about 77% lower. In December 2022, the <a href="https://www.sec.gov/news/press-release/2022-219" target="_blank" rel="noopener">SEC charged</a> Sam Bankman-Fried, CEO and co-founder of crypto trading platform FTX, with defrauding investors. Bitcoin didn't top its 2021 high until March 4, 2024, about two years and four months after the peak.</li>
+</ul>
+<p>Two examples aren't a rule. A recovery isn't guaranteed, and past results don't predict future ones.</p>
+<p>One thing is different from the last two winters: in January 2024, the SEC <a href="https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023" target="_blank" rel="noopener">approved spot bitcoin exchange-traded products</a>, so bitcoin is now easy to buy through funds in an ordinary brokerage account.</p>
+
+<h2>What it means for everyday investors</h2>
+<ul>
+<li><strong>Only risk what you can afford to lose.</strong> The SEC's alert says the only money you should put at risk in any speculative investment is money you can afford to lose entirely.</li>
+<li><strong>Know what you own.</strong> A bitcoin fund rises and falls with bitcoin. When the SEC approved those funds, then-Chair Gary Gensler still called bitcoin "primarily a speculative, volatile asset."</li>
+<li><strong>Keep your safety net separate.</strong> Money for bills and surprises belongs in an <a href="/personal-finance/how-much-should-be-in-your-emergency-fund/">emergency fund</a>, not in crypto.</li>
+<li><strong>Don't try to call the bottom.</strong> If you do choose to buy, <a href="/investing/dollar-cost-averaging-explained/">dollar-cost averaging</a> spreads purchases over time so no single price decides your results.</li>
+<li><strong>Keep the core of your plan diversified.</strong> A simple <a href="/investing/how-to-build-a-three-fund-portfolio/">three-fund portfolio</a> doesn't depend on any one asset having a good year.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Bear market:</strong> a long, broad decline in market prices.</li>
+<li><strong>HODL:</strong> crypto slang for holding on through price swings instead of selling.</li>
+<li><strong>Capitulation:</strong> when discouraged investors give up and sell in large numbers, often late in a steep drop.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>A crypto winter is a long, cold stretch of falling prices and fading interest in crypto. Bitcoin's roughly 65% fall from its 2025 peak has put the phrase back in the headlines. Past winters lasted years, and there's no guarantee this one follows the same script. Keep crypto to money you can afford to lose, and keep the rest of your plan on track.</p>
+
+<p class="art-note">Prices are daily Coinbase closing prices published by the Federal Reserve Bank of St. Louis (FRED), as of December 7, 2026, and will change. Crypto assets are highly volatile, and you can lose all of your investment. This post is for education only and is not investment advice.</p>
+`},
   "what-does-ai-bubble-mean": {
     cat:"investing",
     title:"What does 'AI bubble' mean?",
@@ -3599,6 +3669,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-crypto-winter-mean": ["what-does-post-quantum-cryptography-mean","what-is-a-stock-market-correction-and-should-you-worry","dollar-cost-averaging-explained","emergency"],
   "what-does-post-quantum-cryptography-mean": ["what-does-vix-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","emergency"],
   "what-does-ai-bubble-mean": ["what-does-circular-financing-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","compound"],
   "how-much-does-thanksgiving-cost-in-2026": ["what-does-buy-now-pay-later-mean","sinking-funds-the-stress-free-way-to-save","the-50-30-20-budget-explained-with-examples","emergency"],
@@ -3910,6 +3981,7 @@ const TOOL_PAGES = {
    to be under the free Unsplash License (free for commercial use, no permission needed).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-crypto-winter-mean": { id: "photo-1642628324020-77c67083806b", alt: "Gold-colored coin lying on snow-covered ground" },
   "what-does-post-quantum-cryptography-mean": { id: "photo-1654588836793-c6babf14d254", alt: "Padlock resting on a computer circuit board" },
   "what-does-ai-bubble-mean": { id: "photo-1541261376025-872d4f4dd733", alt: "Soap bubbles floating against a dark background" },
   "how-much-does-thanksgiving-cost-in-2026": { id: "photo-1605926637412-b0cd5a3e3543", alt: "Plate of cooked Thanksgiving food" },
