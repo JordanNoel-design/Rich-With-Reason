@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-08",
-  "term": "Dot plot",
-  "def": "A chart the Fed releases four times a year showing where each of its policymakers thinks its benchmark interest rate should be in the coming years. Each dot is one official's view, not a group forecast.",
-  "why": "The Fed's last meeting of 2026 wraps up Dec. 9, and investors expect its dot plot to signal about two rate hikes in 2027.",
+  "date": "2026-12-09",
+  "term": "Basis point",
+  "def": "A tiny unit used to describe interest rates: one basis point is one-hundredth of a percent (0.01%). So 25 basis points is a quarter of a percentage point, and 100 basis points is a full 1%.",
+  "why": "The Fed wraps up its two-day meeting on Wednesday, Dec. 9, and is widely expected to raise its benchmark rate by 25 basis points.",
   "source": {
-    "name": "Reuters via Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/policy/articles/investors-expect-fed-pencil-2-193000129.html"
+    "name": "Reuters via GV Wire",
+    "url": "https://gvwire.com/2026/12/08/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision/"
   },
   "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
   "linkText": "Related: What happens when the Fed raises rates"
