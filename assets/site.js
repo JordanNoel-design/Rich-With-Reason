@@ -127,7 +127,7 @@ const ARTICLES = {
 <li><strong>2022:</strong> Bitcoin closed at $67,510.06 on November 8, 2021, then fell to $15,850.62 on November 9, 2022, about 77% lower. In December 2022, the <a href="https://www.sec.gov/news/press-release/2022-219" target="_blank" rel="noopener">SEC charged</a> Sam Bankman-Fried, CEO and co-founder of crypto trading platform FTX, with defrauding investors. Bitcoin didn't top its 2021 high until March 4, 2024, about two years and four months after the peak.</li>
 </ul>
 <p>Two examples aren't a rule. A recovery isn't guaranteed, and past results don't predict future ones.</p>
-<p>This is also the first deep slump since the SEC <a href="https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023" target="_blank" rel="noopener">approved spot bitcoin exchange-traded products</a> in January 2024, so bitcoin is now easy to buy through funds in an ordinary brokerage account.</p>
+<p>One thing is different from the last two winters: in January 2024, the SEC <a href="https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023" target="_blank" rel="noopener">approved spot bitcoin exchange-traded products</a>, so bitcoin is now easy to buy through funds in an ordinary brokerage account.</p>
 
 <h2>What it means for everyday investors</h2>
 <ul>
