@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-09",
-  "term": "Basis point",
-  "def": "A tiny unit used to describe interest rates: one basis point is one-hundredth of a percent (0.01%). So 25 basis points is a quarter of a percentage point, and 100 basis points is a full 1%.",
-  "why": "The Fed wraps up its two-day meeting on Wednesday, Dec. 9, and is widely expected to raise its benchmark rate by 25 basis points.",
+  "date": "2026-12-10",
+  "term": "Hawkish",
+  "def": "Describes a central bank or official leaning toward higher interest rates to keep inflation in check, even if that cools the economy. The opposite is \"dovish,\" which favors lower rates to boost growth.",
+  "why": "The Fed raised rates 25 basis points to 4%-4.25% on Dec. 9 and penciled in two to three more hikes in 2027, which one portfolio manager called a \"decidedly hawkish message.\"",
   "source": {
-    "name": "Reuters via GV Wire",
-    "url": "https://gvwire.com/2026/12/08/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision/"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
   },
   "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
   "linkText": "Related: What happens when the Fed raises rates"
