@@ -64,7 +64,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'hawkish' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -80,6 +80,79 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-hawkish-mean": {
+    cat:"investing",
+    title:"What does 'hawkish' mean?",
+    dek:"The Fed just raised rates again and signaled more hikes in 2027, and 'hawkish' is the word Wall Street is using for it. Here's what it means, how it differs from dovish, what history says and what it means for your money.",
+    date:"Dec 11, 2026", read:"6 min read",
+    seo:"What Does Hawkish Mean? Hawkish vs. Dovish Fed Explained",
+    faq:[["What does hawkish mean?","Hawkish describes a central banker or a policy that favors higher interest rates, or keeping them high, to keep inflation in check. The opposite is dovish."],["What is the difference between hawkish and dovish?","Hawks worry more about inflation and lean toward tighter policy. Doves are more inclined toward lower rates to support growth and keep unemployment low, according to the Federal Reserve Bank of Richmond."],["Is a hawkish Fed good or bad for stocks?","Neither automatically. Higher rates raise borrowing costs and can weigh on stock prices, but markets often price in moves they expect. On the day of the Fed's December 9, 2026 hike, the S&P 500 closed up 0.01%."],["Why is the Fed hawkish right now?","Inflation is still above the Fed's 2% goal. Core CPI rose 2.9% in the 12 months through November 2026, and on December 9, 2026 the Fed raised its target range to 4% to 4.25%, with most officials projecting more hikes in 2027."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li><strong>Hawkish</strong> describes a central banker or policy that leans toward higher interest rates to fight inflation. The opposite is <strong>dovish</strong>, which leans toward lower rates to support jobs and growth.</li>
+<li>It's in the news because the Fed raised its key rate to 4% to 4.25% on December 9, 2026, its second hike this year, and most officials expect more in 2027.</li>
+<li>For your wallet, a hawkish Fed usually means pricier borrowing, better savings yields and bumpier markets.</li>
+</ul></div>
+
+<p>"Hawkish" was everywhere this week. After the Fed's December 9 decision, <a href="https://kiplinger.com/investing/stocks/stocks-stabilize-after-hawkish-fed-raises-interest-rates-stock-market-today" target="_blank" rel="noopener">Kiplinger</a> summed up the day with the headline "Stocks Stabilize After Hawkish Fed Raises Interest Rates." Here's what it means and why it matters to you.</p>
+
+<h2>What does hawkish mean?</h2>
+<p>Being hawkish means favoring tighter monetary policy, usually higher interest rates, to keep inflation in check. The <a href="https://www.richmondfed.org/publications/research/econ_focus/2014/q3/federal_reserve" target="_blank" rel="noopener">Federal Reserve Bank of Richmond</a> describes hawks as policymakers who worry more about price stability and favor tighter policy, and doves as those more inclined toward easier policy to keep unemployment low.</p>
+<p>The words describe a lean, not a fixed team. Investors also call a decision or speech hawkish when it points to higher rates than they expected.</p>
+
+<h2>Hawkish vs. dovish: what's the difference?</h2>
+<ul>
+<li><strong>Hawkish:</strong> inflation is the bigger worry, so the lean is toward raising rates or keeping them high. The Fed calls this kind of setting "restrictive": rates high enough to put "downward pressure on economic activity and inflation," according to its <a href="https://www.federalreserve.gov/faqs/what-does-the-federal-reserve-mean-when-it-says-monetary-policy-remains-accommodative.htm" target="_blank" rel="noopener">FAQ</a>.</li>
+<li><strong>Dovish:</strong> jobs and growth are the bigger worry, so the lean is toward cutting rates or holding them low. The Fed calls that "accommodative."</li>
+</ul>
+<p>Why birds? The <a href="https://www.richmondfed.org/publications/research/econ_focus/2014/q3/federal_reserve" target="_blank" rel="noopener">Richmond Fed</a> notes that "inflation hawk" shows up as early as the late 1960s, and the financial press has used hawk and dove for Fed officials since the 1980s. Both borrow older meanings: the dove as a symbol of peace, and the "War Hawks" who pushed for conflict with Britain before the War of 1812.</p>
+
+<h2>How a hawkish Fed works</h2>
+<p>The Fed's main tool is the federal funds rate, the rate banks charge each other for overnight loans. The <a href="https://www.federalreserve.gov/faqs/money_12856.htm" target="_blank" rel="noopener">Fed explains</a> that changes in it "influence other interest rates," which in turn affect borrowing costs for households and businesses. The chain looks like this:</p>
+<ul>
+<li><strong>The Fed raises its target range.</strong></li>
+<li><strong>Other rates follow.</strong> Credit card and other variable loan rates tend to rise, and savings yields often do too.</li>
+<li><strong>Spending cools,</strong> and softer demand eases pressure on prices over time.</li>
+</ul>
+<p>The Fed says these links "are not direct or immediate," which is one reason hawks tend to act before inflation is fully under control.</p>
+
+<h2>Why is the Fed hawkish right now?</h2>
+<ul>
+<li><strong>Two hikes in three months.</strong> On December 9, the Fed <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">raised its target range</a> by a quarter point to 4% to 4.25% in a 12-0 vote, saying inflation remains elevated. That followed a quarter-point hike on <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm" target="_blank" rel="noopener">September 16</a>.</li>
+<li><strong>More hikes penciled in.</strong> In the Fed's <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" target="_blank" rel="noopener">new projections</a>, 17 of 18 officials expect the rate to be higher at the end of 2027 than it is now: nine at a midpoint of 4.625% (two more quarter-point hikes) and eight at 4.875% (three).</li>
+<li><strong>Core inflation is sticky.</strong> A day later, the <a href="https://www.bls.gov/news.release/cpi.nr0.htm" target="_blank" rel="noopener">Bureau of Labor Statistics</a> reported that overall prices fell 0.1% in November as gasoline dropped 8.6%. But core prices, which leave out food and energy, were up 2.9% from a year earlier. Overall inflation was 3.7%.</li>
+</ul>
+
+<h2>A short history of hawkish Feds</h2>
+<ul>
+<li><strong>The Volcker years.</strong> Inflation climbed from 1.6% in 1965 to 13.5% in 1980. The Fed pushed the federal funds rate from 10% at the start of 1979 to 19% by mid-1981, and unemployment rose above 10% in the early-1980s recessions, according to the <a href="https://www.stlouisfed.org/publications/page-one-economics/2012/10/01/the-great-inflation-a-historical-overview-and-lessons-learned" target="_blank" rel="noopener">St. Louis Fed</a>.</li>
+<li><strong>2022 to 2023.</strong> Starting with a <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm" target="_blank" rel="noopener">March 2022 hike</a> to a range of 0.25% to 0.5%, the Fed raised rates until <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm" target="_blank" rel="noopener">July 2023</a>, when the range reached 5.25% to 5.5%.</li>
+</ul>
+
+<h2>Is a hawkish Fed good or bad for stocks?</h2>
+<p>Neither automatically. Higher rates raise companies' borrowing costs and make bonds and savings pay more, which can weigh on stocks. But markets often price in moves they expect. On December 9, the S&P 500 closed up 0.01% at 7,258 and the Dow slipped 0.01%, <a href="https://kiplinger.com/investing/stocks/stocks-stabilize-after-hawkish-fed-raises-interest-rates-stock-market-today" target="_blank" rel="noopener">Kiplinger reported</a>. To gauge how nervous investors are, see <a href="/investing/what-does-vix-mean/">what the VIX measures</a>.</p>
+
+<h2>What a hawkish Fed means for your money</h2>
+<ul>
+<li><strong>Pay down variable-rate debt.</strong> Credit card rates tend to move with the Fed. Our <a href="/debt-payoff-calculator/">debt payoff calculator</a> shows how fast extra payments add up, and here's <a href="/trending/what-happens-when-the-fed-raises-interest-rates/">what a rate hike does to your card and savings</a>.</li>
+<li><strong>Let your savings earn more.</strong> Shop around for a better yield; see <a href="/trending/are-high-yield-savings-rates-still-worth-it/">whether high-yield savings rates are still worth it</a>.</li>
+<li><strong>Know what moves mortgage rates.</strong> Fixed mortgage rates track longer-term bond yields more than the Fed's overnight rate. The 30-year fixed averaged 7.23% as of December 10, up from 6.22% a year earlier, according to <a href="https://www.freddiemac.com/pmms" target="_blank" rel="noopener">Freddie Mac</a>.</li>
+<li><strong>Keep investing on schedule.</strong> <a href="/investing/dollar-cost-averaging-explained/">Dollar-cost averaging</a> beats trying to time Fed meetings.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Dovish:</strong> leaning toward lower interest rates to support jobs and growth.</li>
+<li><strong>Dot plot:</strong> the Fed's chart showing where each official expects interest rates to be at the end of each year.</li>
+<li><strong>Restrictive policy:</strong> rates set high enough to slow the economy and bring inflation down.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>Hawkish means leaning toward higher rates to fight inflation, and today's Fed fits the label: two hikes since September, with more expected in 2027. Borrowing stays expensive and savers get paid more. Pay down costly debt, keep your savings working and stick with your long-term plan.</p>
+
+<p class="art-note">Figures cited are from the Federal Reserve, the Bureau of Labor Statistics, Freddie Mac and news reports as of December 11, 2026, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+`},
   "what-does-crypto-winter-mean": {
     cat:"investing",
     title:"What does 'crypto winter' mean?",
@@ -3669,6 +3742,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-hawkish-mean": ["what-happens-when-the-fed-raises-interest-rates","are-high-yield-savings-rates-still-worth-it","what-is-a-soft-landing-in-economics","debt"],
   "what-does-crypto-winter-mean": ["what-does-post-quantum-cryptography-mean","what-is-a-stock-market-correction-and-should-you-worry","dollar-cost-averaging-explained","emergency"],
   "what-does-post-quantum-cryptography-mean": ["what-does-vix-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","emergency"],
   "what-does-ai-bubble-mean": ["what-does-circular-financing-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","compound"],
@@ -3981,6 +4055,7 @@ const TOOL_PAGES = {
    to be under the free Unsplash License (free for commercial use, no permission needed).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-hawkish-mean": { id: "photo-1768170395527-846fe7890b1b", alt: "Hawk perched on a bare tree branch" },
   "what-does-crypto-winter-mean": { id: "photo-1642628324020-77c67083806b", alt: "Gold-colored coin lying on snow-covered ground" },
   "what-does-post-quantum-cryptography-mean": { id: "photo-1654588836793-c6babf14d254", alt: "Padlock resting on a computer circuit board" },
   "what-does-ai-bubble-mean": { id: "photo-1541261376025-872d4f4dd733", alt: "Soap bubbles floating against a dark background" },
