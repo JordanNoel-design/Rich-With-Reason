@@ -118,5 +118,10 @@
     "date": "2026-12-10",
     "term": "Hawkish",
     "source": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+  },
+  {
+    "date": "2026-12-11",
+    "term": "Core inflation",
+    "source": "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html"
   }
 ]

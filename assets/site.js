@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-10",
-  "term": "Hawkish",
-  "def": "Describes a central bank or official leaning toward higher interest rates to keep inflation in check, even if that cools the economy. The opposite is \"dovish,\" which favors lower rates to boost growth.",
-  "why": "The Fed raised rates 25 basis points to 4%-4.25% on Dec. 9 and penciled in two to three more hikes in 2027, which one portfolio manager called a \"decidedly hawkish message.\"",
+  "date": "2026-12-11",
+  "term": "Core inflation",
+  "def": "The rise in prices leaving out food and energy, which tend to jump up and down a lot. Leaving them out helps economists and the Fed see the underlying trend in prices.",
+  "why": "November's report showed core prices up 0.2% for the month and 2.9% over the year, keeping the Fed focused on more rate hikes after it raised rates to 4%-4.25% on Wednesday.",
   "source": {
     "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    "url": "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html"
   },
   "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
   "linkText": "Related: What happens when the Fed raises rates"
