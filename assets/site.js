@@ -126,7 +126,7 @@ const ARTICLES = {
 <p>The decision doesn't rule out a deal later, NPR noted.</p>
 
 <h2>Why do mergers fall through?</h2>
-<p>Price is the most common sticking point, as it was here. A deal can also stall if shareholders vote it down or regulators raise competition concerns. That's why FINRA warns that gains from merger buzz "might evaporate if enthusiasm wanes or no transaction materializes."</p>
+<p>Disagreement over price is what ended this one. A deal can also stall if shareholders vote it down or regulators raise competition concerns. That's why FINRA warns that gains from merger buzz "might evaporate if enthusiasm wanes or no transaction materializes."</p>
 <p>For scale, the 2000 combination of Vodafone and Mannesmann was called "the largest merger in history, valued at more than US$190 billion," by <a href="https://www.goldmansachs.com/our-firm/history/moments/2000-vodafone-mannesmann-merger.html" target="_blank" rel="noopener">Goldman Sachs</a>, which advised on it. A deal joining two companies each worth over $1.5 trillion would have been in a different league.</p>
 
 <h2>What happens to my shares in a merger?</h2>
