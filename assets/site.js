@@ -64,7 +64,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -80,6 +80,83 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-merger-mean": {
+    cat:"investing",
+    title:"What does 'merger' mean?",
+    dek:"Tesla and SpaceX just called off talks on a deal between two companies each worth more than $1.5 trillion. Here's what a merger is, how it differs from an acquisition, why deals fall apart and what happens to your shares.",
+    date:"Dec 11, 2026", read:"6 min read",
+    seo:"What Is a Merger? What Happens to Your Shares, Explained",
+    faq:[["What is a merger?","A merger is when two companies combine into one business. Shareholders typically receive shares in the combined company under a set formula, cash, or a mix of both."],["What is the difference between a merger and an acquisition?","In a merger, companies combine to create a new entity. In an acquisition, one company buys and absorbs the other and keeps its own structure, according to FINRA."],["What happens to my shares in a merger?","Depending on the deal's terms, your shares are exchanged for shares of the combined or buying company, cash, or both. Typically, holders of a majority of the target company's outstanding shares must approve the deal first, according to Investor.gov."],["Why did the Tesla and SpaceX merger talks end?","In SEC filings on December 7, 2026, Tesla said the two companies' special committees could not agree on terms, including valuation, and SpaceX said they could not agree on price and other terms."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li>A <strong>merger</strong> is when two companies combine into one. Shareholders usually get shares in the combined company, cash or a mix.</li>
+<li>It's in the news because Tesla and SpaceX, both led by Elon Musk and each worth more than $1.5 trillion, ended merger talks on December 7, 2026 after failing to agree on terms, including valuation.</li>
+<li>If you own a stock involved in a merger, you usually get a vote, and the deal can fall apart before it closes.</li>
+</ul></div>
+
+<p>The biggest tech and finance story of the week was a deal that didn't happen. On December 7, Tesla and SpaceX said they had ended talks about combining, and Tesla shares fell 12% after the announcement, <a href="https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock" target="_blank" rel="noopener">Reuters reported</a>. Here's what a merger is and what it means for your money.</p>
+
+<h2>What is a merger?</h2>
+<p>A merger is when two companies join to form one business. <a href="https://www.finra.org/investors/insights/how-mergers-acquisitions-impact-investors" target="_blank" rel="noopener">FINRA</a> describes it as companies that "combine to create a new entity," with the original shareholders receiving shares in the new firm under a "predetermined formula."</p>
+<p>In headlines, "merger" is often used loosely for any big combination, including deals where one company is really buying the other.</p>
+
+<h2>Merger vs. acquisition: what's the difference?</h2>
+<ul>
+<li><strong>Merger:</strong> two companies combine into a new, joint company.</li>
+<li><strong>Acquisition:</strong> one company buys and absorbs the other and keeps its own structure, according to <a href="https://www.finra.org/investors/insights/how-mergers-acquisitions-impact-investors" target="_blank" rel="noopener">FINRA</a>.</li>
+<li><strong>What the target's owners get:</strong> shares in the buyer, cash or other compensation, based on the agreed price.</li>
+</ul>
+<p>Together, the two are often called "M&amp;A."</p>
+
+<h2>How a merger works, step by step</h2>
+<ul>
+<li><strong>Talks and valuation.</strong> The boards negotiate what each company is worth and what each side's owners will receive. When one person leads both companies, boards often hand this to a special committee. Tesla and SpaceX each formed one in October and left Musk out to avoid a conflict of interest, <a href="https://www.opb.org/article/2026/12/07/tesla-call-off-a-merger-at-least-for-now/" target="_blank" rel="noopener">NPR reported</a>.</li>
+<li><strong>Shareholder vote.</strong> "Typically, a merger must be approved by the holders of a majority of the outstanding shares of the target company," according to <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/mergers" target="_blank" rel="noopener">Investor.gov</a>. The details arrive in a proxy statement or, when the deal pays in stock, a filing on Form S-4.</li>
+<li><strong>Antitrust review.</strong> Parties to certain large deals must notify the FTC and the Justice Department and generally wait 30 days before closing, according to the <a href="https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers/premerger-notification-merger-review-process" target="_blank" rel="noopener">FTC</a>.</li>
+<li><strong>Closing.</strong> Your shares are converted into the new shares, cash or both, usually automatically by your brokerage.</li>
+</ul>
+
+<h2>Why the Tesla and SpaceX talks ended</h2>
+<ul>
+<li><strong>Tesla's side.</strong> In its <a href="https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm" target="_blank" rel="noopener">SEC filing</a>, Tesla said the special committees "have been unable to reach agreement on the terms," including valuation. It dissolved its committee.</li>
+<li><strong>SpaceX's side.</strong> SpaceX said the parties could not agree "on price and other terms" and that it will focus on its stand-alone strategy, according to its <a href="https://s21.q4cdn.com/184289198/files/doc_news/2026/Dec/07/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination.pdf" target="_blank" rel="noopener">announcement</a>.</li>
+<li><strong>The stakes.</strong> Both companies were valued above $1.5 trillion that morning, with SpaceX the seventh-largest U.S.-listed company by market value and Tesla the tenth, <a href="https://abc7ny.com/story/spacex-tesla-end-merger-discussions-says-sec-filing/20127810/" target="_blank" rel="noopener">ABC News reported</a>.</li>
+</ul>
+<p>The decision doesn't rule out a deal later, NPR noted.</p>
+
+<h2>Why do mergers fall through?</h2>
+<p>Disagreement over price is what ended this one. A deal can also stall if shareholders vote it down or regulators raise competition concerns. That's why FINRA warns that gains from merger buzz "might evaporate if enthusiasm wanes or no transaction materializes."</p>
+<p>For scale, the 2000 combination of Vodafone and Mannesmann was called "the largest merger in history, valued at more than US$190 billion," by <a href="https://www.goldmansachs.com/our-firm/history/moments/2000-vodafone-mannesmann-merger.html" target="_blank" rel="noopener">Goldman Sachs</a>, which advised on it. A deal joining two companies each worth over $1.5 trillion would have been in a different league.</p>
+
+<h2>What happens to my shares in a merger?</h2>
+<ul>
+<li><strong>Stock deal:</strong> your shares are swapped for shares of the combined or buying company under a set formula.</li>
+<li><strong>Cash deal:</strong> you get a fixed amount of cash per share.</li>
+<li><strong>Mixed deal:</strong> you get some of each, according to <a href="https://www.interactivebrokers.com/support/faq/content/730705374" target="_blank" rel="noopener">Interactive Brokers</a>.</li>
+<li><strong>Your rights:</strong> you can vote, and if you think the price is unfair, you may have appraisal rights under state law, but <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/mergers" target="_blank" rel="noopener">Investor.gov</a> warns you must follow the procedures exactly.</li>
+</ul>
+
+<h2>What it means for everyday investors</h2>
+<ul>
+<li><strong>Don't trade on deal rumors.</strong> Tesla's drop shows how fast hopes can unwind when talks end.</li>
+<li><strong>Check what you already own.</strong> Tesla is in the S&amp;P 500, so a broad index fund likely holds it. A simple <a href="/investing/how-to-build-a-three-fund-portfolio/">three-fund portfolio</a> keeps one stock's swings in proportion.</li>
+<li><strong>Be careful with hot new listings.</strong> SpaceX went public in June, ABC News reported. Here's <a href="/trending/how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price/">how an IPO works</a>.</li>
+<li><strong>Expect swings.</strong> Read up on <a href="/trending/what-is-a-stock-market-correction-and-should-you-worry/">what a correction is</a> before selling in a panic.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Acquisition:</strong> one company buying and absorbing another.</li>
+<li><strong>Special committee:</strong> a group of independent board members set up to judge a deal when insiders have a conflict of interest.</li>
+<li><strong>Merger arbitrage:</strong> buying a target's shares after a deal is announced to profit from the gap between their price and the deal price.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>A merger combines two companies into one, and shareholders end up with new shares, cash or both. Tesla and SpaceX showed this week that big talks can end with no deal at all. For everyday investors, the lesson is to own a diversified mix and not bet on headlines.</p>
+
+<p class="art-note">Figures cited are from SEC filings, company announcements, FINRA, Investor.gov, the FTC and news reports as of December 11, 2026, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+`},
   "what-does-crypto-winter-mean": {
     cat:"investing",
     title:"What does 'crypto winter' mean?",
@@ -3669,6 +3746,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-merger-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","how-to-build-a-three-fund-portfolio","what-is-a-stock-market-correction-and-should-you-worry","compound"],
   "what-does-crypto-winter-mean": ["what-does-post-quantum-cryptography-mean","what-is-a-stock-market-correction-and-should-you-worry","dollar-cost-averaging-explained","emergency"],
   "what-does-post-quantum-cryptography-mean": ["what-does-vix-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","emergency"],
   "what-does-ai-bubble-mean": ["what-does-circular-financing-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","compound"],
@@ -3981,6 +4059,7 @@ const TOOL_PAGES = {
    to be under the free Unsplash License (free for commercial use, no permission needed).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-merger-mean": { id: "photo-1637094408647-0d81d08f81b5", alt: "Hands holding two puzzle pieces outdoors" },
   "what-does-crypto-winter-mean": { id: "photo-1642628324020-77c67083806b", alt: "Gold-colored coin lying on snow-covered ground" },
   "what-does-post-quantum-cryptography-mean": { id: "photo-1654588836793-c6babf14d254", alt: "Padlock resting on a computer circuit board" },
   "what-does-ai-bubble-mean": { id: "photo-1541261376025-872d4f4dd733", alt: "Soap bubbles floating against a dark background" },
