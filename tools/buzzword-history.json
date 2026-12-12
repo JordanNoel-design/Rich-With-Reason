@@ -123,5 +123,10 @@
     "date": "2026-12-11",
     "term": "Core inflation",
     "source": "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html"
+  },
+  {
+    "date": "2026-12-12",
+    "term": "Brent crude",
+    "source": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
   }
 ]

@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-11",
-  "term": "Core inflation",
-  "def": "The rise in prices leaving out food and energy, which tend to jump up and down a lot. Leaving them out helps economists and the Fed see the underlying trend in prices.",
-  "why": "November's report showed core prices up 0.2% for the month and 2.9% over the year, keeping the Fed focused on more rate hikes after it raised rates to 4%-4.25% on Wednesday.",
+  "date": "2026-12-12",
+  "term": "Brent crude",
+  "def": "Brent crude is the most widely used global benchmark price for oil, based on crude pumped from the North Sea. It helps set what the world pays for oil, which feeds into prices for things like gasoline.",
+  "why": "Brent crude sank more than 6% on Friday to trade near $82 a barrel as investors bet the Iran war will de-escalate.",
   "source": {
     "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html"
+    "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
   },
-  "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
-  "linkText": "Related: What happens when the Fed raises rates"
+  "link": "/trending/",
+  "linkText": "More trending money news"
 };
 /* BUZZWORD:END */
 
