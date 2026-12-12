@@ -138,6 +138,7 @@ Newest first. One line per issue: Sunday date · Buzzword · Market topic · Act
 
 | Sunday | Buzzword | Market thing | Action |
 |---|---|---|---|
+| 2026-12-13 | Dot plot | Fed raised rates a quarter point to 4%-4.25% (12-0, second hike of 2026); S&P 500 down 3.2% for the week to 7,066.17, Dow -3.5%, Nasdaq -2.5% (Fed, AP) | Check what your credit cards cost: find each APR, list balances, circle the highest, autopay if paying in full, call to ask for a lower rate |
 | 2026-12-06 | Long-term unemployment | Hiring stalled: November payrolls -6,000, Sep-Oct revised down 78,000, unemployment 4.0% (BLS, Indeed Hiring Lab). Stock-market section dropped after Wix declined the first send under its terms | Find your job-loss runway: monthly must-pay bills, emergency savings, divide, write it down, automatic transfer |
 | 2026-11-29 | Relief rally | Wall Street's best week in more than a year: S&P 500 up 1.6% Fri to 7,297.49, up 5.6% for the week, biggest weekly gain since April 2025 (AP) | Set a Cyber Monday spending cap: budget, subtract spent, short list, spending alert, BNPL dates in calendar |
 | 2026-11-22 | Correction | AI-stock sell-off: S&P 500 and Dow close in correction; S&P 500 down 3.7% Fri to 6,910.39, down 8.6% for the week (AP, Reuters) | Five-minute calm check of retirement contributions, investment mix and emergency fund |
