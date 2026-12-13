@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-12",
-  "term": "Brent crude",
-  "def": "Brent crude is the most widely used global benchmark price for oil, based on crude pumped from the North Sea. It helps set what the world pays for oil, which feeds into prices for things like gasoline.",
-  "why": "Brent crude sank more than 6% on Friday to trade near $82 a barrel as investors bet the Iran war will de-escalate.",
+  "date": "2026-12-13",
+  "term": "Stopgap spending bill",
+  "def": "A short-term law that keeps the federal government funded, usually at about last year's levels, when Congress hasn't passed its full yearly budget on time. Also called a continuing resolution, it prevents a government shutdown.",
+  "why": "The Senate passed a stopgap bill Friday, hours before a midnight deadline, averting a government shutdown; it funds most federal agencies through March 19.",
   "source": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+    "name": "AP via The Boston Globe",
+    "url": "https://www.bostonglobe.com/2026/12/11/nation/government-shutdown-senators-work-to-avert/"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
