@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-13",
-  "term": "Stopgap spending bill",
-  "def": "A short-term law that keeps the federal government funded, usually at about last year's levels, when Congress hasn't passed its full yearly budget on time. Also called a continuing resolution, it prevents a government shutdown.",
-  "why": "The Senate passed a stopgap bill Friday, hours before a midnight deadline, averting a government shutdown; it funds most federal agencies through March 19.",
+  "date": "2026-12-14",
+  "term": "Backlog",
+  "def": "A company's backlog is the total value of orders or signed contracts it has won but not yet delivered, so that money hasn't been counted as revenue yet. A big backlog can point to future sales, but only if customers follow through.",
+  "why": "Oracle reports results after the close Monday, Dec. 14; its backlog stood at $664 billion at the end of its fiscal first quarter, up $209 billion from a year earlier.",
   "source": {
-    "name": "AP via The Boston Globe",
-    "url": "https://www.bostonglobe.com/2026/12/11/nation/government-shutdown-senators-work-to-avert/"
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63990616/oracle-q2-preview-wall-street-eyes-33-revenue-growth-stock-down-61-from-high"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
