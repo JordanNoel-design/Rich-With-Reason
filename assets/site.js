@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-14",
-  "term": "Backlog",
-  "def": "A company's backlog is the total value of orders or signed contracts it has won but not yet delivered, so that money hasn't been counted as revenue yet. A big backlog can point to future sales, but only if customers follow through.",
-  "why": "Oracle reports results after the close Monday, Dec. 14; its backlog stood at $664 billion at the end of its fiscal first quarter, up $209 billion from a year earlier.",
+  "date": "2026-12-15",
+  "term": "Producer price index",
+  "def": "The producer price index (PPI) tracks the average change in the prices U.S. businesses receive for the goods and services they sell, often called wholesale prices. Since businesses can pass those costs on, it can hint at where shopper prices are heading.",
+  "why": "The government releases November's producer price index at 8:30 a.m. ET today, Dec. 15; in October, wholesale prices rose 0.3% from the month before.",
   "source": {
-    "name": "Benzinga",
-    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63990616/oracle-q2-preview-wall-street-eyes-33-revenue-growth-stock-down-61-from-high"
+    "name": "TipRanks",
+    "url": "https://www.tipranks.com/news/oracle-earnings-lift-u-s-stock-futures-ahead-of-november-ppi-report"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
