@@ -721,7 +721,7 @@ const ARTICLES = {
     dek:"No credit history means lenders can't score you yet. You can't skip that step, but you can get through it in months, not years.",
     date:"Nov 17, 2026", read:"6 min read",
     seo:"How to Build Credit From Nothing: 5 Ways to Start With No History",
-    faq:[["How long does it take to build credit from nothing?", "Most people can get a FICO score after about six months of having an account reported to the credit bureaus. A solid score can follow within 6 to 12 months of on-time payments and low balances."], ["What is the easiest credit card to get with no credit?", "A secured credit card is usually the easiest. You put down a refundable deposit, often $200 to $500, which becomes your limit. Student cards and some starter cards are also designed for people with no history."], ["Does being an authorized user build credit?", "It can, if the card issuer reports authorized users to the credit bureaus. Choose someone who pays on time and keeps a low balance, because their card history shows up on your report."], ["Do you need to carry a balance to build credit?", "No. That's a myth. Paying your full statement balance every month builds credit just as well and means you pay no interest."]],
+    faq:[["How can I build credit without a credit card?", "Try a credit-builder loan from a credit union or bank, ask to be added as an authorized user on a family member's card, or report rent and utility payments to the credit bureaus. Each of these can add on-time payments to your credit report without a card of your own."], ["How long does it take to build credit from nothing?", "Most people can get a FICO score after about six months of having an account reported to the credit bureaus. A solid score can follow within 6 to 12 months of on-time payments and low balances."], ["What is the easiest credit card to get with no credit?", "A secured credit card is usually the easiest. You put down a refundable deposit, often $200 to $500, which becomes your limit. Student cards and some starter cards are also designed for people with no history."], ["Do you need to carry a balance to build credit?", "No. That's a myth. Paying your full statement balance every month builds credit just as well and means you pay no interest."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
@@ -752,6 +752,17 @@ const ARTICLES = {
 
 <h3>5. Get credit for bills you already pay</h3>
 <p>Rent-reporting services and some bank-data tools can add rent, utilities or phone payments to your credit file. They don't count in every scoring model, but newer ones, including VantageScore 4.0, can use rent data when it's reported.</p>
+
+<h2>How to build credit without a credit card</h2>
+<p>You don't need a card of your own to start. These options add on-time payments to your credit report without one:</p>
+<ul>
+<li><strong>A credit-builder loan.</strong> Your payments are reported to the bureaus, and you get the money back at the end. It's the most direct no-card option.</li>
+<li><strong>Authorized user status.</strong> The card belongs to someone else, and you don't have to use it. If the issuer reports authorized users, the account's history can appear on your report.</li>
+<li><strong>Rent reporting.</strong> Some landlords and rent-reporting services send your on-time rent payments to one or more bureaus. Ask your landlord first, and check for fees.</li>
+<li><strong>Experian Boost.</strong> This free Experian tool can add on-time utility, phone and streaming payments from your bank account to your Experian report. It only helps scores that use Experian data.</li>
+<li><strong>An installment loan you already need.</strong> A student loan or car loan paid on time also builds history. Don't borrow just to build credit, though. A credit-builder loan does that job for far less.</li>
+</ul>
+<p>One trade-off: a card is often the fastest way to show you can manage revolving credit, which is a big part of most scores. If you're avoiding cards because you worry about debt, a secured card with autopay set to the full balance carries very little risk.</p>
 
 <div class="callout"><strong>Avoid:</strong> Anyone who promises to "create a new credit identity" or sells you a "CPN" instead of your Social Security number. That's fraud, and you could be the one held responsible. Also be wary of paying big fees for "credit repair" when you don't have any credit yet.</div>
 
@@ -1188,8 +1199,8 @@ const ARTICLES = {
     title:"Passive income ideas that actually work",
     dek:"Most passive income takes money, work or both up front. Here's an honest look at what works, what it really requires and what to avoid.",
     date:"Nov 17, 2026", read:"7 min read",
-    seo:"Passive Income Ideas That Actually Work (and Which to Avoid)",
-    faq:[["What is the most passive form of income?", "Income from money you've already saved: interest from high-yield savings, Treasury bills and CDs, and dividends from index funds. They take almost no ongoing work but require capital first."], ["How much do you need invested to earn $1,000 a month?", "Roughly $300,000, using a 4% yearly withdrawal rate as a guide. That's why steady investing over time is the real engine of passive income."], ["Are passive income courses worth it?", "Be careful. Courses that promise to replace your salary in weeks, guaranteed returns or income from recruiting others are common red flags for scams."]],
+    seo:"Passive Income Investments and Ideas That Actually Work",
+    faq:[["How do you invest for passive income?", "Start with an emergency fund in a high-yield savings account, then invest a fixed amount every month in low-cost, diversified index funds through a 401(k), IRA or brokerage account. Reinvest the dividends and interest until the portfolio is large enough to pay you."], ["What is the most passive form of income?", "Income from money you've already saved: interest from high-yield savings, Treasury bills and CDs, and dividends from index funds. They take almost no ongoing work but require capital first."], ["How much do you need invested to earn $1,000 a month?", "Roughly $300,000, using a 4% yearly withdrawal rate as a guide. That's why steady investing over time is the real engine of passive income."], ["Are passive income courses worth it?", "Be careful. Courses that promise to replace your salary in weeks, guaranteed returns or income from recruiting others are common red flags for scams."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
@@ -1627,10 +1638,10 @@ const ARTICLES = {
   "tax-refunds-vs-adjusting-your-withholding": {
     cat:"personal-finance",
     title:"Tax refunds vs. adjusting your withholding",
-    dek:"A big tax refund feels like a bonus, but it's really your own money coming back late. Here's how to decide whether to keep the refund or put that money in your paycheck instead.",
-    date:"Nov 17, 2026", read:"6 min read",
+    dek:"Your W-4 sets how much tax comes out of each paycheck, which sets your refund. See which W-4 lines change it and whether to keep the refund or take more pay.",
+    date:"Nov 17, 2026", read:"7 min read",
     seo:"How Your W-4 Affects Your Tax Refund (and How to Change It)",
-    faq:[["Is it better to get a big tax refund or owe?", "Aim for a small refund. A big refund means you overpaid all year without interest. Owing a lot can bring an underpayment penalty. A few hundred dollars back is a comfortable middle ground."], ["How do I change my tax withholding?", "Use the free IRS Tax Withholding Estimator at irs.gov, then give your employer a new Form W-4 based on the results. Check your next pay stub to confirm the change."], ["How do I avoid an underpayment penalty?", "Generally, you're safe if your withholding and estimated payments cover at least 90% of this year's tax or 100% of last year's tax (110% if your income is higher)."]],
+    faq:[["How does the W-4 affect your tax refund?", "Your W-4 doesn't change how much tax you owe. It changes how much your employer withholds from each paycheck. More withholding means a bigger refund, and less withholding means bigger paychecks but a smaller refund or a balance due."], ["What should I put for extra withholding on my W-4?", "Step 4(c) asks for an extra dollar amount to withhold each pay period. Estimate how much more tax you'll owe for the year, then divide it by the paychecks you have left. For example, $1,200 spread over 24 paychecks is $50 each."], ["Is it better to get a big tax refund or owe?", "Aim for a small refund. A big refund means you overpaid all year without interest. Owing a lot can bring an underpayment penalty. A few hundred dollars back is a comfortable middle ground."], ["How do I avoid an underpayment penalty?", "Generally, you're safe if your withholding and estimated payments cover at least 90% of this year's tax or 100% of last year's tax (110% if your income is higher)."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
@@ -1638,6 +1649,8 @@ const ARTICLES = {
 <li>Adjusting your W-4 can move that money into your paychecks, which could mean a few hundred dollars more each month.</li>
 <li>A refund isn't wrong. It's a trade-off between convenience and control.</li>
 </ul></div>
+
+<p><strong>How does the W-4 affect your refund?</strong> Your W-4 doesn't change how much tax you owe for the year. It changes how much your employer takes out of each paycheck along the way. Withhold more and your refund grows. Withhold less and your paychecks grow, but your refund shrinks or turns into a bill.</p>
 
 <p>Through mid-April of the 2026 filing season, the average federal refund was about $3,400, according to IRS data. For many households it's the biggest single deposit of the year. But it's worth asking: is a giant refund actually the best way to get that money?</p>
 
@@ -1648,6 +1661,22 @@ const ARTICLES = {
 <li>Withheld <strong>less</strong> than you owe → you <strong>owe</strong> a balance, and possibly a penalty if it's large.</li>
 </ul>
 <p>A refund isn't a gift. It's money you lent the government for free.</p>
+
+<h2>Which W-4 lines change your refund</h2>
+<p>The current Form W-4 doesn't use "allowances" anymore. Instead, a few steps move your withholding up or down. Here's how each one affects your refund, based on the <a href="https://www.irs.gov/pub/irs-pdf/fw4.pdf" target="_blank" rel="noopener">2026 Form W-4</a>:</p>
+<table class="weights">
+<thead><tr><th>W-4 step</th><th>What it does</th><th>Effect on your refund</th></tr></thead>
+<tbody>
+<tr><td>Step 2: Multiple jobs or spouse works</td><td>Accounts for a second job or a working spouse</td><td>Raises withholding, so a bigger refund or a smaller bill</td></tr>
+<tr><td>Step 3: Dependents and other credits</td><td>Claims credits such as the child tax credit</td><td>Lowers withholding, so bigger paychecks and a smaller refund</td></tr>
+<tr><td>Step 4(a): Other income</td><td>Adds income that has no tax taken out, like interest or dividends</td><td>Raises withholding</td></tr>
+<tr><td>Step 4(b): Deductions</td><td>Claims deductions beyond the standard deduction</td><td>Lowers withholding</td></tr>
+<tr><td>Step 4(c): Extra withholding</td><td>Takes out an extra dollar amount every paycheck</td><td>Raises withholding, dollar for dollar</td></tr>
+</tbody></table>
+
+<h3>What to put for extra withholding (Step 4c)</h3>
+<p>Step 4(c) is the simplest dial on the form. Enter the extra amount you want taken out of each paycheck. To pick a number, estimate how much more tax you expect to owe for the year, then divide it by the paychecks you have left.</p>
+<p><strong>Example:</strong> You expect to owe $1,200 more than you're having withheld, and you have 24 paychecks left. Entering $50 in Step 4(c) covers it. If you'd rather get a bigger refund, enter more. To shrink a refund, lower or remove any extra amount you entered before.</p>
 
 <h2>The case for adjusting your withholding</h2>
 <ul>
@@ -1683,7 +1712,7 @@ const ARTICLES = {
 <ul>
 <li><strong>Two jobs, or both spouses work:</strong> These households are the most likely to <em>under</em>-withhold. Use the estimator or the "Multiple Jobs" step on the W-4.</li>
 <li><strong>Side income:</strong> If you have freelance or gig income, you can have extra tax withheld from your main job's paycheck instead of making separate quarterly payments.</li>
-<li><strong>Big deductions or credits:</strong> If you expect large deductions, the W-4 lets you account for them so less is withheld.</li>
+<li><strong>Big deductions or credits:</strong> If you expect large deductions, the W-4 lets you account for them so less is withheld. The 2026 form's Step 4(b) worksheet includes the newer deductions for qualified tips, overtime, car loan interest and people 65 or older.</li>
 </ul>
 
 <h2>Don't overcorrect</h2>
@@ -1876,7 +1905,7 @@ const ARTICLES = {
     dek:"They're often described as rivals, but an ETF can be an index fund, and many index funds come in both forms. Here's what actually separates them and how to choose.",
     date:"Nov 17, 2026", read:"6 min read",
     seo:"Index Funds vs. ETFs: What's the Difference and Which Should You Buy?",
-    faq:[["Is an ETF an index fund?", "Many are. 'Index fund' describes the strategy of tracking a market index, while 'ETF' describes how the fund trades. Most popular ETFs are index funds, but some ETFs are actively managed."], ["Are ETFs better than index mutual funds?", "In a taxable brokerage account, ETFs are usually a bit more tax-efficient and easier to buy with small amounts. In a 401(k) or IRA, a low-cost index mutual fund works just as well."], ["What is a good expense ratio for an index fund?", "For a broad U.S. stock index fund or ETF, under 0.10% is excellent and under 0.20% is good."], ["Can you lose money in an index fund?", "Yes. Index funds rise and fall with the market, so they can lose value, especially in the short term. Over long periods, broad stock indexes have historically grown."]],
+    faq:[["ETF vs. index fund: which is better?", "Neither is better for everyone. A low-cost index ETF is usually the better fit in a taxable brokerage account or when you invest small amounts. A low-cost index mutual fund is often easier for automatic investing and inside a 401(k). The fees and what the fund tracks matter far more than the wrapper."], ["Is an ETF an index fund?", "Many are. 'Index fund' describes the strategy of tracking a market index, while 'ETF' describes how the fund trades. Most popular ETFs are index funds, but some ETFs are actively managed."], ["What is a good expense ratio for an index fund?", "For a broad U.S. stock index fund or ETF, under 0.10% is excellent and under 0.20% is good."], ["Can you lose money in an index fund?", "Yes. Index funds rise and fall with the market, so they can lose value, especially in the short term. Over long periods, broad stock indexes have historically grown."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
@@ -1884,6 +1913,8 @@ const ARTICLES = {
 <li>An <strong>ETF</strong> is a wrapper: a fund that trades on the stock market like a share.</li>
 <li>Many popular ETFs <em>are</em> index funds. The real choice is usually between an index <strong>mutual fund</strong> and an index <strong>ETF</strong>, and both can be excellent.</li>
 </ul></div>
+
+<p><strong>The quick answer:</strong> an index fund is <em>what</em> a fund does, tracking a market index. An ETF is <em>how</em> it trades, on the stock market during the day. Many funds are both. So the real question is usually index mutual fund vs. index ETF, and the comparison table below shows the differences.</p>
 
 <p>If you've started reading about investing, you've probably seen advice like "just buy index funds" next to "ETFs are the best way to start." It sounds like two competing options. They aren't, exactly. Once you see how the terms fit together, the choice gets much simpler.</p>
 
@@ -3201,14 +3232,14 @@ const ARTICLES = {
   "how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price": {
     cat:"trending",
     title:"How does an IPO work, and can you buy at the IPO price?",
-    dek:"Anthropic just set a record for the biggest stock market debut ever. Here's what an IPO is, how one actually works, what history says about buying new stocks, and what it means for your money.",
+    dek:"IPO stands for initial public offering, a company's first sale of shares to the public. Here's how an IPO works and what history says about buying new stocks.",
     date:"Nov 19, 2026", read:"6 min read",
     seo:"What Is an IPO? How It Works and What It Means for You",
-    faq:[["What is an IPO?","An IPO, or initial public offering, is the first time a private company sells its shares to the public, so anyone can buy and sell them on a stock exchange like the Nasdaq or the New York Stock Exchange."],["Can regular investors buy shares at the IPO price?","Usually not. The SEC notes that underwriters typically direct most IPO shares to institutional investors and wealthy clients, so most everyday investors buy after trading starts, when prices can swing hard in both directions."],["Do IPO stocks go up on the first day?","Often. From 1980 to 2025, U.S. IPOs closed their first day an average of about 19% above the IPO price, according to Professor Jay Ritter's data, but that gain mostly goes to investors who got shares at the IPO price."],["What is an IPO lock-up period?","It's the stretch after an IPO, typically 180 days according to the SEC, when insiders agree not to sell their shares. When it ends, a wave of selling can push the price down."]],
+    faq:[["What does IPO stand for?","IPO stands for initial public offering. It's the first time a private company offers its shares for sale to the public."],["How can you find out when a company went public?","Check the investor relations section of the company's website, or search for the company in the SEC's EDGAR database. Its IPO prospectus and the date its shares started trading show when it went public."],["Can regular investors buy shares at the IPO price?","Usually not. The SEC notes that underwriters typically direct most IPO shares to institutional investors and wealthy clients, so most everyday investors buy after trading starts, when prices can swing hard in both directions."],["Do IPO stocks go up on the first day?","Often. From 1980 to 2025, U.S. IPOs closed their first day an average of about 19% above the IPO price, according to Professor Jay Ritter's data, but that gain mostly goes to investors who got shares at the IPO price."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
-<li>An <strong>IPO</strong>, or initial public offering, is the first time a private company sells its shares to the public, so anyone can buy and sell them on a stock exchange.</li>
+<li><strong>IPO stands for initial public offering.</strong> It's the first time a private company sells its shares to the public, so anyone can buy and sell them on a stock exchange.</li>
 <li>Anthropic priced the largest IPO on record this week: 980 million shares at $83 each, raising $81.3 billion. Its stock is set to start trading on the Nasdaq on November 19 under the ticker ANT.</li>
 <li>Most everyday investors can't buy at the IPO price. They buy after trading starts, when prices can swing hard in both directions.</li>
 </ul></div>
