@@ -4375,7 +4375,7 @@ function renderContact(){
 }
 
 // Legal pages: Privacy Policy, Terms of Use, Disclaimer and Disclosures
-const LEGAL_UPDATED = "November 25, 2026";
+const LEGAL_UPDATED = "December 16, 2026";
 const LEGAL = {
   privacy: { h1:"Privacy Policy", dek:"What information Rich With Reason collects, why, and the choices you have.", body:`
 <p>Rich With Reason (richwithreason.com) is owned and operated by its founder ("Rich With Reason," "we," "us"). This policy explains what information we collect when you visit the site, subscribe to The Weekly Reason or email us, and how we use it. We keep it short and plain on purpose.</p>
@@ -4384,11 +4384,11 @@ const LEGAL = {
 <ul>
 <li><strong>Newsletter signups.</strong> When you subscribe, we collect your email address and, if you choose to give them, your first name and the topics you're interested in.</li>
 <li><strong>Emails you send us.</strong> If you write to us, we receive your email address, your message and anything else you choose to include.</li>
-<li><strong>Usage data.</strong> We use Google Analytics (loaded through Google Tag Manager) to understand how the site is used. It uses cookies and similar technology to collect information such as the pages you view, how you arrived at the site, your device and browser type, and your approximate location (city or region level). Google processes your IP address to provide this service.</li>
+<li><strong>Usage data.</strong> We use Google Analytics (loaded through Google Tag Manager) to understand how the site is used. It uses cookies and similar technology to collect information such as the pages you view, which calculators you use, how you arrived at the site, your device and browser type, and your approximate location (city or region level). Google processes your IP address to provide this service.</li>
 <li><strong>Newsletter activity.</strong> Like most email newsletters, The Weekly Reason is sent through Wix, which can record whether an email was opened and which links were clicked. We use this only to see which topics are useful.</li>
 <li><strong>Photos.</strong> Article photos load from Unsplash (images.unsplash.com), which receives your IP address and basic browser details when an image loads, like any website you visit.</li>
 <li><strong>Server logs.</strong> Our hosting provider, GitHub Pages, may log your IP address and basic request details for security and to keep the site running.</li>
-<li><strong>Browser storage.</strong> To send your newsletter signup, the site stores a short-lived visitor token from our email provider, Wix, in your browser's local storage. It is not used to track you across other sites.</li>
+<li><strong>Browser storage.</strong> To send your newsletter signup, the site stores a short-lived visitor token from our email provider, Wix, in your browser's local storage. The calculators also keep the numbers you entered in your browser's session storage for a moment when you move from one calculator to another, so they can be filled in for you; that data stays in your browser and is cleared when you close the tab. Neither is used to track you across other sites.</li>
 </ul>
 <p>We don't ask for, and you shouldn't send us, account numbers, Social Security numbers or other sensitive financial details.</p>
 
