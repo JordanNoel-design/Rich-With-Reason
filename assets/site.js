@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-15",
-  "term": "Producer price index",
-  "def": "The producer price index (PPI) tracks the average change in the prices U.S. businesses receive for the goods and services they sell, often called wholesale prices. Since businesses can pass those costs on, it can hint at where shopper prices are heading.",
-  "why": "The government releases November's producer price index at 8:30 a.m. ET today, Dec. 15; in October, wholesale prices rose 0.3% from the month before.",
+  "date": "2026-12-16",
+  "term": "Retail sales",
+  "def": "Retail sales measure how much money stores, online sellers and restaurants take in from shoppers each month, based on a government survey. Because consumer spending drives much of the economy, it shows whether people are spending more or pulling back.",
+  "why": "The U.S. releases its November retail sales report today, Dec. 16, giving a closer look at where and how people spent as the holiday shopping season began.",
   "source": {
-    "name": "TipRanks",
-    "url": "https://www.tipranks.com/news/oracle-earnings-lift-u-s-stock-futures-ahead-of-november-ppi-report"
+    "name": "AP via La Nacion",
+    "url": "https://www.lanacion.com.ar/usa/inflation-and-retail-sales-in-focus-this-week-as-the-holiday-shopping-season-heats-up-nid12122026/"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
