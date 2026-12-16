@@ -311,6 +311,29 @@
   .result .res-sub{font-size:.88rem;color:var(--ink-soft);line-height:1.55}
   .result .res-tip{margin-top:14px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.86rem;color:var(--ink-soft);text-align:left;line-height:1.55}
   .bars.down div{background:#b3401f;opacity:.75} .bars.down div.c{background:var(--gold);opacity:1}
+  .calc-sub{font-family:var(--serif);font-weight:700;font-size:1rem;margin:22px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+  .sbars{display:flex;align-items:end;gap:6px;height:120px;margin-top:18px}
+  .sbars>div{flex:1;display:flex;flex-direction:column;border-radius:4px 4px 0 0;overflow:hidden}
+  .sbars i{display:block;width:100%}
+  .sb-g{background:var(--green)} .sb-c{background:#a9cdb9}
+  .sbars>div.c .sb-g{background:var(--gold)}
+  .sbars-x{display:flex;justify-content:space-between;font-size:.72rem;color:#7b8a82;margin-top:4px}
+  .sbars-key{display:flex;justify-content:center;gap:16px;font-size:.78rem;color:var(--ink-soft);margin-top:8px}
+  .sbars-key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+  .result .res-tip a,.res-nl a,.next-steps a{color:var(--green);font-weight:600}
+  .yby{margin-top:14px;text-align:left;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.86rem}
+  .yby summary{cursor:pointer;font-weight:600;color:var(--green)}
+  .calc[data-full]{align-items:start}
+  .yby .yby-scroll{max-height:340px;overflow:auto;margin-top:10px}
+  .yby table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  .yby th{position:sticky;top:0;background:var(--white)}
+  .yby th,.yby td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:right}
+  .yby th:first-child,.yby td:first-child{text-align:left}
+  .yby p{font-size:.78rem;color:#7b8a82;margin-top:8px}
+  .next-steps{margin-top:14px;text-align:left;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;font-size:.9rem;line-height:1.45}
+  .next-steps b{font-family:var(--serif);font-size:1.02rem}
+  .next-steps a{text-decoration:none} .next-steps a:hover{text-decoration:underline}
+  .res-nl{margin-top:12px;font-size:.84rem;color:var(--ink-soft);line-height:1.5}
   .meter{height:12px;border-radius:99px;background:#d4e6dc;margin:20px 0 8px;overflow:hidden}
   .meter i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .3s}
   .meter-l{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--ink-soft)}

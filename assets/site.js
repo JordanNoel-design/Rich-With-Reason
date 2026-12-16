@@ -3818,13 +3818,41 @@ const TOOLS = {
   compound: {
     slug:"compound-calculator", name:"Compound interest calculator", icon:"compound",
     blurb:"See what steady monthly investing could grow into, and how much comes from growth.",
-    fields:{ m:fld("Monthly contribution","usd",0,2500,25,300), y:fld("Years invested","years",1,50,1,20), r:fld("Average annual return","pct",0,15,0.25,7) },
-    note:"Illustration only. Assumes a deposit at the end of each month and monthly compounding at a steady return, before taxes, fees and inflation. Real markets go up and down, returns aren't guaranteed, and past performance doesn't guarantee future results.",
-    compute(v){
-      const r=v.r/1200, fvAt=n=> r ? v.m*((Math.pow(1+r,n)-1)/r) : v.m*n;
-      const fv=fvAt(v.y*12), c=v.m*v.y*12;
-      return resHead("Estimated future value", money(fv), `You contribute <b>${money(c)}</b> · growth adds <b style="color:var(--green)">${money(fv-c)}</b>`)
-        + barsHTML(Array.from({length:10},(_,i)=>fvAt(Math.round((i+1)/10*v.y*12))));
+    // Fields marked adv only show on the full calculator page (not the home page widget); elsewhere they use their default.
+    fields:{ s:{...fld("Starting balance","usd",0,250000,500,0),adv:1}, m:fld("Monthly contribution","usd",0,2500,25,300), y:fld("Years invested","years",1,50,1,20), r:fld("Average annual return","pct",0,15,0.25,7),
+      g:{...fld("Raise contributions each year","pct",0,10,0.5,0),adv:1,sec:"Fine-tune (optional)"}, fee:{...fld("Annual fees (expense ratio)","pct",0,2,0.05,0),adv:1}, inf:{...fld("Inflation, for today's dollars","pct",0,6,0.25,0),adv:1} },
+    note:"Illustration only. Assumes a deposit at the end of each month and monthly compounding at a steady return, always before taxes, and before fees and inflation unless you add them. Real markets go up and down, returns aren't guaranteed, and past performance doesn't guarantee future results.",
+    // Month-by-month growth. Returns the balance and total put in at the end of each year (index 0 = today).
+    grow(v, fee){
+      const rm=(v.r-(fee||0))/1200; let b=v.s||0, c=b; const yrs=[{b,c}];
+      for(let mo=1; mo<=v.y*12; mo++){ const dep=v.m*Math.pow(1+(v.g||0)/100, Math.floor((mo-1)/12)); b=b*(1+rm)+dep; c+=dep; if(mo%12===0) yrs.push({b,c}); }
+      return yrs;
+    },
+    compute(v, full){
+      const yrs=this.grow(v, v.fee), end=yrs[v.y], fv=end.b, c=end.c, inf=v.inf||0, defl=Math.pow(1+inf/100, v.y);
+      // Stacked bars: your money (bottom) and growth (top) at up to 10 points in time.
+      const n=Math.min(10,v.y), pts=Array.from({length:n},(_,i)=>yrs[Math.round((i+1)/n*v.y)]), max=Math.max(...pts.map(p=>p.b),1);
+      const bars=`<div class="sbars" role="img" aria-label="Balance growth over ${v.y} years">${pts.map((p,i)=>{ const g=Math.max(0,p.b-p.c), tot=Math.max(p.c,0)+g;
+        return `<div style="height:${Math.max(4,tot/max*100)}%"${i===n-1?' class="c"':""}><i class="sb-g" style="height:${tot?g/tot*100:0}%"></i><i class="sb-c" style="height:${tot?Math.max(p.c,0)/tot*100:100}%"></i></div>`; }).join("")}</div>
+        <div class="sbars-x"><span>Year ${Math.round(v.y/n)}</span><span>Year ${v.y}</span></div>
+        <div class="sbars-key"><span><i class="sb-c"></i>Your money</span><span><i class="sb-g"></i>Growth</span></div>`;
+      let out = resHead(inf ? "Estimated value in today's dollars" : "Estimated future value", money(inf ? fv/defl : fv),
+        `You contribute <b>${money(c)}</b> · growth adds <b style="color:var(--green)">${money(fv-c)}</b>`
+        + (inf ? `<br>That's <b>${money(fv)}</b> in future dollars, adjusted for ${inf}% yearly inflation.` : "")) + bars;
+      if(!full) return out;
+      if(v.fee>0){ const noFee=this.grow(v,0)[v.y].b;
+        out += `<div class="res-tip">A ${v.fee}% yearly fee costs you about <b style="color:#b3401f">${money(noFee-fv)}</b> over ${v.y} years. <a href="/investing/what-is-an-expense-ratio-and-why-it-matters/">Why fees matter so much →</a></div>`; }
+      out += `<details class="yby"><summary>See it year by year</summary><div class="yby-scroll"><table><thead><tr><th>Year</th><th>You put in</th><th>Balance</th></tr></thead><tbody>${yrs.slice(1).map((p,i)=>`<tr><td>${i+1}</td><td>${money(p.c)}</td><td>${money(p.b)}</td></tr>`).join("")}</tbody></table></div>${inf?`<p>Figures in this table are in future dollars.</p>`:""}</details>`;
+      // Next step: links picked from what the reader entered.
+      const L=[];
+      if(v.r>10) L.push(["/trending/what-is-a-stock-market-correction-and-should-you-worry/",`Is ${v.r}% a year realistic? What happens when markets drop`]);
+      if(v.m<=100) L.push(["/investing/how-to-start-investing-with-100/","Starting small? How to start investing with $100"]);
+      if(!(v.fee>0)) L.push(["/investing/what-is-an-expense-ratio-and-why-it-matters/","Fees can quietly eat your growth. See how expense ratios work"]);
+      if(v.y>=10) L.push(["/investing/roth-ira-vs-traditional-ira-simply-explained/","Where should this money grow? Roth vs. traditional IRA"]);
+      L.push(["/investing/how-to-build-a-three-fund-portfolio/","What to invest in: the simple three-fund portfolio"]);
+      out += `<div class="next-steps"><b>Your next step</b>${L.slice(0,2).map(([h,t])=>`<a href="${h}">${t} →</a>`).join("")}<a href="/millionaire-calculator/" data-handoff="millionaire">See when these numbers make you a millionaire →</a></div>`
+        + `<div class="res-nl">Get one simple money move like this every Sunday. <a href="#newsletter" data-scroll>Join The Weekly Reason →</a></div>`;
+      return out;
     }
   },
   debt: {
@@ -3875,18 +3903,18 @@ const TOOLS = {
   },
 };
 
-function toolWidget(key){
+function toolWidget(key, full){
   const t=TOOLS[key], vals={}; for(const [k,f] of Object.entries(t.fields)) vals[k]=f.val;
-  const row=(k,f)=>{ const F=FMT[f.kind]; return `<div class="calc-row">
+  const row=(k,f)=>{ const F=FMT[f.kind]; return `${f.sec?`<div class="calc-sub">${f.sec}</div>`:""}<div class="calc-row">
       <label for="calc-${key}-${k}">${f.label} <span class="val" data-v="${k}">${F.f(f.val)}</span></label>
       <div class="calc-in"><input type="range" data-k="${k}" min="${f.min}" max="${f.max}" step="${f.step}" value="${f.val}" aria-label="${f.label}">
       <span class="calc-num">${F.pre?`<i>${F.pre}</i>`:""}<input type="number" id="calc-${key}-${k}" data-k="${k}" min="${f.min}" max="${f.max}" step="${f.step}" value="${f.val}" inputmode="decimal">${F.suf?`<i>${F.suf}</i>`:""}</span></div>
       <div class="calc-range"><span>${F.f(f.min)}</span><span>${F.f(f.max)}</span></div></div>`; };
-  return `<div class="tool calc" data-tool="${key}">
-    <div>${Object.entries(t.fields).map(([k,f])=>row(k,f)).join("")}
+  return `<div class="tool calc" data-tool="${key}"${full?' data-full="1"':""}>
+    <div>${Object.entries(t.fields).filter(([k,f])=>full||!f.adv).map(([k,f])=>row(k,f)).join("")}
       <p class="calc-note">${t.note}</p>
     </div>
-    <div class="result" data-o="res">${t.compute(vals)}</div>
+    <div class="result" data-o="res">${t.compute(vals, full)}</div>
   </div>`;
 }
 
@@ -3911,6 +3939,8 @@ const TOOL_PAGES = {
     h1:"Compound interest calculator",
     dek:"See what steady monthly investing could grow into, and how much of it comes from growth rather than your own deposits.",
     body:`
+    <h2>How to use this calculator</h2>
+    <p>Start with the money you already have invested (if any), what you can add each month, how long you'll keep investing and the average yearly return you expect. The fine-tune section lets you get closer to real life: raise your contribution a little each year as your pay grows, subtract your fund's fees, and show the result in today's dollars so inflation doesn't make it look bigger than it is.</p>
     <h2>What is compounding?</h2>
     <p>Compounding is what happens when your money earns a return, and then that return starts earning a return too. Instead of growing by the same amount every year, your balance grows on a bigger and bigger base. Given enough time, growth on top of growth does most of the heavy lifting.</p>
     <h2>A simple example</h2>
@@ -3949,6 +3979,8 @@ const TOOL_PAGES = {
       ["What is the difference between simple and compound interest?","Simple interest is paid only on your original amount. Compound interest is paid on your original amount plus the interest you've already earned. $1,000 at 7% simple interest for 30 years becomes $3,100; compounded once a year, it becomes about $7,600."],
       ["What return should I use in a compound interest calculator?","The U.S. stock market has historically averaged around 10% a year before inflation, with big swings. Many people plan with 5% to 7% to stay conservative and to roughly account for inflation. For a savings account, use its current APY."],
       ["How often is interest compounded?","Savings accounts usually compound daily or monthly. With investments like index funds, compounding happens when gains and dividends stay invested and grow. This calculator assumes monthly compounding."],
+      ["What does \"today's dollars\" mean?","Prices rise over time, so $100,000 in 30 years will buy less than $100,000 does now. Add an inflation rate and the calculator shrinks the result back to what it would buy today. The Federal Reserve aims to keep inflation at 2% a year over the long run, though actual inflation is sometimes higher or lower."],
+      ["How do fees change the result?","A fund's expense ratio is taken out of your return every year, so a 1% fee turns a 7% return into roughly 6%. Over decades that gap compounds too. Add your fund's expense ratio in the fine-tune section to see what it costs you."],
     ]
   },
   debt: {
@@ -4498,14 +4530,28 @@ function renderLegal(p){
 // Calculators on the page: keep slider and typed box in sync, recompute on every change.
 function bindTool(el){
   const t=TOOLS[el.dataset.tool]; if(!t) return;
-  const get=k=>el.querySelector(`input[type=range][data-k="${k}"]`);
+  const get=k=>el.querySelector(`input[type=range][data-k="${k}"]`), full=el.dataset.full==="1";
+  // Numbers handed over from another calculator (e.g. compound -> millionaire), kept in sessionStorage so URLs stay clean.
+  let pre=null; try { pre=JSON.parse(sessionStorage.getItem("rwr-prefill")); if(pre && pre.tool===el.dataset.tool) sessionStorage.removeItem("rwr-prefill"); else pre=null; } catch(_){ pre=null; }
+  if(pre) for(const [k,f] of Object.entries(t.fields)) if(get(k) && typeof pre.v[k]==="number"){ const x=Math.min(f.max,Math.max(f.min,pre.v[k])); el.querySelectorAll(`input[data-k="${k}"]`).forEach(i=>i.value=x); }
+  let cur={};
   const update=()=>{
-    const v={}; for(const [k,f] of Object.entries(t.fields)){ v[k]=+get(k).value; el.querySelector(`[data-v="${k}"]`).textContent=FMT[f.kind].f(v[k]); }
-    el.querySelector('[data-o="res"]').innerHTML=t.compute(v);
+    const v={}; for(const [k,f] of Object.entries(t.fields)){ const g=get(k); v[k]=g?+g.value:f.val; if(g) el.querySelector(`[data-v="${k}"]`).textContent=FMT[f.kind].f(v[k]); }
+    cur=v;
+    const res=el.querySelector('[data-o="res"]'), open=!!(res.querySelector("details.yby")||{}).open;
+    res.innerHTML=t.compute(v, full);
+    if(open) res.querySelector("details.yby").open=true;
   };
+  let used=false;
+  const track=()=>{ if(used) return; used=true; try { (window.dataLayer=window.dataLayer||[]).push({event:"calculator_use", calculator:el.dataset.tool}); } catch(_){} };
+  el.addEventListener("click",e=>{
+    const h=e.target.closest("[data-handoff]"); if(!h) return;
+    try { sessionStorage.setItem("rwr-prefill", JSON.stringify({tool:h.dataset.handoff, v:{s:cur.s, m:cur.m, r:cur.r}})); } catch(_){}
+  });
   el.querySelectorAll("input[data-k]").forEach(inp=>{
     const k=inp.dataset.k, f=t.fields[k];
     inp.addEventListener("input",()=>{
+      track();
       let v=parseFloat(inp.value); if(isNaN(v)) return;
       v=Math.min(f.max,Math.max(f.min,v));
       el.querySelectorAll(`input[data-k="${k}"]`).forEach(x=>{ if(x!==inp) x.value=v; });
@@ -4551,7 +4597,7 @@ function renderToolPage(key){
       <p class="dek">${c.dek}</p>
     </div>
   </div>
-  <section class="calc-page"><div class="wrap">${toolWidget(key)}</div></section>
+  <section class="calc-page"><div class="wrap">${toolWidget(key, true)}</div></section>
   <article class="article">${c.body}
     ${faqHTML(c.faq)}
     <div class="more-tools"><b>More free tools</b>${others}</div>
