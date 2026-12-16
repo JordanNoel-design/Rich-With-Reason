@@ -1629,7 +1629,7 @@ const ARTICLES = {
     title:"Tax refunds vs. adjusting your withholding",
     dek:"A big tax refund feels like a bonus, but it's really your own money coming back late. Here's how to decide whether to keep the refund or put that money in your paycheck instead.",
     date:"Nov 17, 2026", read:"6 min read",
-    seo:"Big Tax Refund or Bigger Paycheck? How to Adjust Your W-4 Withholding",
+    seo:"How Your W-4 Affects Your Tax Refund (and How to Change It)",
     faq:[["Is it better to get a big tax refund or owe?", "Aim for a small refund. A big refund means you overpaid all year without interest. Owing a lot can bring an underpayment penalty. A few hundred dollars back is a comfortable middle ground."], ["How do I change my tax withholding?", "Use the free IRS Tax Withholding Estimator at irs.gov, then give your employer a new Form W-4 based on the results. Check your next pay stub to confirm the change."], ["How do I avoid an underpayment penalty?", "Generally, you're safe if your withholding and estimated payments cover at least 90% of this year's tax or 100% of last year's tax (110% if your income is higher)."]],
     body:`
 <div class="tldr"><b>The short version</b>
@@ -3927,7 +3927,7 @@ const STATIC_PAGES = [
   {path:"terms", page:"legal", title:"Terms of Use — Rich With Reason", desc:"The terms for using Rich With Reason, its guides, calculators and newsletter."},
   {path:"disclaimer", page:"legal", title:"Disclaimer and Disclosures — Rich With Reason", desc:"Rich With Reason is for education only and is not financial advice. Read our full disclaimer and advertising disclosures."},
   {path:"calculators", page:"tools", title:"Free Money Calculators — Rich With Reason", desc:"Free, simple money calculators: compound interest, debt payoff, emergency fund and how long until you're a millionaire."},
-  {path:"compound-calculator", page:"tool", tool:"compound", title:"Compound Interest Calculator (Monthly Contributions) — Rich With Reason", desc:"Free compound interest calculator: see how monthly investing grows over time, plus a plain-English guide to how compounding works."},
+  {path:"compound-calculator", page:"tool", tool:"compound", title:"Free Compound Interest Calculator With Monthly Contributions", desc:"Enter a starting balance, monthly deposit, rate and years to see your future balance and how much of it is interest. Free, no sign-up, with a plain-English guide."},
   {path:"debt-payoff-calculator", page:"tool", tool:"debt", title:"Debt Payoff Calculator: When Will I Be Debt-Free? — Rich With Reason", desc:"Free debt payoff calculator: enter your balance, APR and monthly payment to see your debt-free date, total interest and how much paying extra saves."},
   {path:"emergency-fund-calculator", page:"tool", tool:"emergency", title:"Emergency Fund Calculator: How Much Do I Need? — Rich With Reason", desc:"Free emergency fund calculator: find out how much you need for 3 to 12 months of expenses and how long it will take to save it."},
   {path:"millionaire-calculator", page:"tool", tool:"millionaire", title:"How Long Until I'm a Millionaire? Calculator — Rich With Reason", desc:"Free millionaire calculator: see the age you'd reach $1 million based on your savings, monthly investing and expected return."},
@@ -4609,7 +4609,7 @@ function route(){
   $("#menu").classList.remove("open");
   const sp = !aslug && STATIC_PAGES.find(p=>p.path===slug);
   if(sp){ ({about:renderAbout, contact:renderContact, legal:renderLegal, tools:renderToolsHub, tool:p=>renderToolPage(p.tool)})[sp.page](sp); show(sp.page); setMeta(sp.title, sp.desc); }
-  else if(bySlug[slug] && aslug){ const t = renderArticle(bySlug[slug], aslug), A = ARTICLES[aslug]||{}; show("art"); setMeta((A.seo||t)+" — Rich With Reason", A.dek); }
+  else if(bySlug[slug] && aslug){ const t = renderArticle(bySlug[slug], aslug), A = ARTICLES[aslug]||{}; show("art"); setMeta(withBrand(A.seo||t), A.dek); }
   else if(bySlug[slug]){ renderCat(bySlug[slug]); show("cat"); fitSticky(); setMeta(bySlug[slug].name+" — Rich With Reason", bySlug[slug].blurb); }
   else {
     // Topic/article pages are built without the home sections; load the real home page.
@@ -4618,6 +4618,8 @@ function route(){
   mountCalcs();
   window.scrollTo({top:0,behavior:"instant"});
 }
+// Search results cut titles off at about 60 characters, so add the site name only when it fits.
+function withBrand(t){ const full = t+" — Rich With Reason"; return full.length <= 60 ? full : t; }
 function setMeta(title,desc){
   document.title = title;
   const url = "https://richwithreason.com"+location.pathname;
