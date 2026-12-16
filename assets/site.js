@@ -3921,7 +3921,7 @@ function toolWidget(key, full){
 const TOOL_KEYS = Object.keys(TOOLS);
 /* Static (non-topic) pages. tools/build-pages.mjs builds one page for each. */
 const STATIC_PAGES = [
-  {path:"about", page:"about", title:"About — Rich With Reason", desc:"Meet Jordan Noel, founder of Rich With Reason: a Temple University finance grad working in private equity accounting, making finance digestible for anyone."},
+  {path:"about", page:"about", title:"About — Rich With Reason", desc:"About Rich With Reason: a free personal finance site founded by a Temple University finance grad working in private equity accounting, making finance digestible for anyone."},
   {path:"contact", page:"contact", title:"Contact — Rich With Reason", desc:"Get in touch with Rich With Reason. Questions, topic ideas, partnerships and press: email richwreason@gmail.com."},
   {path:"privacy", page:"legal", title:"Privacy Policy — Rich With Reason", desc:"How Rich With Reason collects, uses and protects information, including newsletter signups and site analytics."},
   {path:"terms", page:"legal", title:"Terms of Use — Rich With Reason", desc:"The terms for using Rich With Reason, its guides, calculators and newsletter."},
@@ -4288,7 +4288,7 @@ function renderArticle(c, aslug){
       <span class="pill" style="display:inline-block;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:999px;font-size:.75rem;font-weight:700">${c.name}</span>
       <h1>${a.title}</h1>
       <p class="dek">${a.dek}</p>
-      <div class="art-meta"><span>By <a href="/about/" rel="author" style="text-decoration:underline">Jordan Noel</a></span><span>${a.date}</span>${a.updated ? `<span>Updated ${a.updated}</span>` : ""}<span>${a.read}</span></div>
+      <div class="art-meta"><span>By <a href="/about/" rel="author" style="text-decoration:underline">Rich With Reason</a></span><span>${a.date}</span>${a.updated ? `<span>Updated ${a.updated}</span>` : ""}<span>${a.read}</span></div>
     </div>
   </div>
   ${PHOTOS[aslug]?`<figure class="art-photo"><img src="${photoUrl(aslug,1400,600)}" alt="${PHOTOS[aslug].alt.replace(/"/g,"&quot;")}" width="1400" height="600" decoding="async" fetchpriority="high" onerror="this.parentNode.remove()"><figcaption>Photo via <a href="https://unsplash.com/?utm_source=rich_with_reason&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption></figure>`:""}
@@ -4298,7 +4298,7 @@ function renderArticle(c, aslug){
 }
 
 // About page
-const ABOUT_DESC = "Meet Jordan Noel, founder of Rich With Reason: a Temple University finance grad working in private equity accounting, making finance digestible for anyone.";
+const ABOUT_DESC = "About Rich With Reason: a free personal finance site founded by a Temple University finance grad working in private equity accounting, making finance digestible for anyone.";
 function renderAbout(){
   $("#page-about").innerHTML = `
   <div class="art-hero about-hero">
@@ -4311,12 +4311,8 @@ function renderAbout(){
   </div>
   <section class="about">
     <div class="about-grid">
-      <figure class="about-photo">
-        <img src="/assets/about-headshot.jpg" alt="Jordan Noel, founder of Rich With Reason" width="640" height="640" loading="eager">
-        <figcaption><strong>Jordan Noel</strong><span>Founder, Rich With Reason<br>Finance, Temple University<br>Private Equity Accounting</span></figcaption>
-      </figure>
       <div class="article about-text">
-        <h2>Hi, I'm Jordan Noel.</h2>
+        <h2>Why I started Rich With Reason</h2>
         <p>I studied finance at <strong>Temple University</strong>, and today I work in <strong>private equity accounting</strong>, keeping track of where investment dollars go and how they grow.</p>
         <p>Outside the office, I run Rich With Reason, where I turn the finance-speak I hear every day into plain English you can actually use.</p>
         <p>Working in finance taught me something that surprised me: most money topics aren't actually hard. They just tend to be explained in jargon, by people who forget what it was like not to know the terms. That gap keeps a lot of smart people from making confident decisions about their own money.</p>

@@ -92,7 +92,7 @@ SEO (a priority for every article):
   the main question or keyword), `faq` (3-4 [question, answer] pairs using real searched questions,
   plain-text answers of 1-3 sentences, facts checked), and an entry in `RELATED` (3 related article
   keys, plus a calculator key: compound, debt, emergency or millionaire, when one fits).
-- The byline is "By Jordan Noel" (automatic). Structured data (Article, FAQPage, BreadcrumbList)
+- The byline is "By Rich With Reason" (automatic). Never put the owner's name or photo on articles or the About page. Structured data (Article, FAQPage, BreadcrumbList)
   is added by tools/build-pages.mjs; don't hand-write it.
 - Link to 2-3 related Rich With Reason guides inside the body text, using clean URLs.
 - Calculators live in `TOOLS` / `TOOL_PAGES` in assets/site.js and are listed at /calculators/.

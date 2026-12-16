@@ -112,9 +112,7 @@ write("404.html", noindex(build({ pathname: "/", desc: HOME_DESC })));
 const urls = [SITE + "/"];
 let n = 1;
 // ---- Structured data (JSON-LD) for search engines ----
-const AUTHOR = { "@type": "Person", name: "Jordan Noel", url: `${SITE}/about/`,
-  jobTitle: "Founder, Rich With Reason", alumniOf: { "@type": "CollegeOrUniversity", name: "Temple University" },
-  knowsAbout: ["Personal finance", "Investing", "Private equity accounting"] };
+const AUTHOR = { "@type": "Organization", name: "Rich With Reason", url: `${SITE}/about/` };
 const ALT_NAMES = ["RichWithReason", "richwithreason.com"];
 const PUBLISHER = { "@type": "Organization", name: "Rich With Reason", alternateName: ALT_NAMES, url: `${SITE}/`, sameAs: ["https://x.com/RichWithReason"], logo: { "@type": "ImageObject", url: `${SITE}/apple-touch-icon.png` } };
 const crumbs = list => ({ "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -126,12 +124,12 @@ const isoDate = d => { const t = new Date(d); return isNaN(t) ? undefined : t.to
 // Home page gets WebSite + Organization data
 write("index.html", build({ pathname: "/", desc: HOME_DESC, ld: [
   { "@context": "https://schema.org", "@type": "WebSite", name: "Rich With Reason", alternateName: ALT_NAMES, url: `${SITE}/`, description: ORG_DESC, inLanguage: "en-US", about: TOPICS, publisher: PUBLISHER },
-  { "@context": "https://schema.org", ...PUBLISHER, description: ORG_DESC, slogan: "Money, explained with reason", knowsAbout: TOPICS, founder: AUTHOR, email: "richwreason@gmail.com" } ] }));
+  { "@context": "https://schema.org", ...PUBLISHER, description: ORG_DESC, slogan: "Money, explained with reason", knowsAbout: TOPICS, email: "richwreason@gmail.com" } ] }));
 
 // Static pages: About, Contact, Tools hub and each calculator
 for (const p of STATIC_PAGES) {
   const path = `/${p.path}/`, ld = [];
-  if (p.page === "about") ld.push({ "@context": "https://schema.org", "@type": "ProfilePage", mainEntity: AUTHOR }, crumbs([["Home", "/"], ["About", path]]));
+  if (p.page === "about") ld.push({ "@context": "https://schema.org", "@type": "AboutPage", name: "About Rich With Reason", url: SITE + path, publisher: PUBLISHER }, crumbs([["Home", "/"], ["About", path]]));
   else if (p.page === "tool") {
     const t = TOOLS[p.tool];
     ld.push({ "@context": "https://schema.org", "@type": "WebApplication", name: t.name, url: SITE + path, description: p.desc,
@@ -150,7 +148,7 @@ for (const c of CATS) {
       pathname: `/${c.slug}/${s}/`,
       desc: a ? a.dek : `${c.name} guide from Rich With Reason.`,
       type: a ? "article" : "website",
-      author: a ? "Jordan Noel" : undefined,
+      author: a ? "Rich With Reason" : undefined,
       image: a ? shareImg(s) : null, imageAlt: a && PHOTOS[s] ? PHOTOS[s].alt : null,
       ld: a ? [{ "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.dek,
           datePublished: isoDate(a.date), dateModified: isoDate(a.updated || a.date), author: AUTHOR, publisher: PUBLISHER,
