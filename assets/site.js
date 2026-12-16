@@ -3873,6 +3873,7 @@ const FMT = {
   pct:  {f:v=>(+v)+"%", pre:"", suf:"%"},
   age:  {f:v=>"Age "+v, pre:"", suf:"yrs"},
   months:{f:v=>v+(+v===1?" month":" months"), pre:"", suf:"mo"},
+  freq: {f:v=>({1:"Annually",2:"Semiannually",4:"Quarterly",12:"Monthly",365:"Daily"})[+v]||"Monthly", opts:[[365,"Daily"],[12,"Monthly"],[4,"Quarterly"],[2,"Semiannually"],[1,"Annually"]]},
 };
 const fld = (label,kind,min,max,step,val) => ({label,kind,min,max,step,val});
 const spanText = n => { const y=Math.floor(n/12), m=n%12; return [y?`${y} year${y===1?"":"s"}`:"", m?`${m} month${m===1?"":"s"}`:""].filter(Boolean).join(" ") || "0 months"; };
@@ -3885,13 +3886,15 @@ const TOOLS = {
     slug:"compound-calculator", name:"Compound interest calculator", icon:"compound",
     blurb:"See what steady monthly investing could grow into, and how much comes from growth.",
     // Fields marked adv only show on the full calculator page (not the home page widget); elsewhere they use their default.
-    fields:{ s:{...fld("Starting balance","usd",0,250000,500,0),adv:1}, m:fld("Monthly contribution","usd",0,2500,25,300), y:fld("Years invested","years",1,50,1,20), r:fld("Average annual return","pct",0,15,0.25,7),
+    fields:{ s:{...fld("Starting balance","usd",0,250000,500,0),adv:1}, m:fld("Monthly contribution","usd",0,2500,25,300), y:fld("Years invested","years",1,50,1,20), r:fld("Interest rate or average annual return","pct",0,15,0.25,7),
+      n:{...fld("Compounding","freq",1,365,1,12),adv:1},
       g:{...fld("Raise contributions each year","pct",0,10,0.5,0),adv:1,sec:"Fine-tune (optional)"}, fee:{...fld("Annual fees (expense ratio)","pct",0,2,0.05,0),adv:1}, inf:{...fld("Inflation, for today's dollars","pct",0,6,0.25,0),adv:1} },
-    note:"Illustration only. Assumes a deposit at the end of each month and monthly compounding at a steady return, always before taxes, and before fees and inflation unless you add them. Real markets go up and down, returns aren't guaranteed, and past performance doesn't guarantee future results.",
+    note:"Illustration only. Assumes a deposit at the end of each month and a steady rate, compounded monthly unless you pick another option. When interest compounds less often than monthly, it's spread evenly across the months in between. Always before taxes, and before fees and inflation unless you add them. Real markets go up and down, returns aren't guaranteed, and past performance doesn't guarantee future results.",
     // Month-by-month growth. Returns the balance and total put in at the end of each year (index 0 = today).
     grow(v, fee){
-      const rm=(v.r-(fee||0))/1200; let b=v.s||0, c=b; const yrs=[{b,c}];
-      for(let mo=1; mo<=v.y*12; mo++){ const dep=v.m*Math.pow(1+(v.g||0)/100, Math.floor((mo-1)/12)); b=b*(1+rm)+dep; c+=dep; if(mo%12===0) yrs.push({b,c}); }
+      // n = times interest compounds per year (12 = monthly). Monthly growth factor is (1 + rate/n)^(n/12).
+      const n=v.n||12, gm=Math.pow(1+(v.r-(fee||0))/100/n, n/12); let b=v.s||0, c=b; const yrs=[{b,c}];
+      for(let mo=1; mo<=v.y*12; mo++){ const dep=v.m*Math.pow(1+(v.g||0)/100, Math.floor((mo-1)/12)); b=b*gm+dep; c+=dep; if(mo%12===0) yrs.push({b,c}); }
       return yrs;
     },
     compute(v, full){
@@ -3906,6 +3909,8 @@ const TOOLS = {
         `You contribute <b>${money(c)}</b> · growth adds <b style="color:var(--green)">${money(fv-c)}</b>`
         + (inf ? `<br>That's <b>${money(fv)}</b> in future dollars, adjusted for ${inf}% yearly inflation.` : "")) + bars;
       if(!full) return out;
+      if(v.r>0){ const n=v.n||12, apy=(Math.pow(1+v.r/100/n, n)-1)*100;
+        out += `<div class="res-tip">${v.r}% compounded ${FMT.freq.f(n).toLowerCase()} works out to <b>${apy.toFixed(2)}%</b> a year once interest earns interest (the APY).</div>`; }
       if(v.fee>0){ const noFee=this.grow(v,0)[v.y].b;
         out += `<div class="res-tip">A ${v.fee}% yearly fee costs you about <b style="color:#b3401f">${money(noFee-fv)}</b> over ${v.y} years. <a href="/investing/what-is-an-expense-ratio-and-why-it-matters/">Why fees matter so much →</a></div>`; }
       out += `<details class="yby"><summary>See it year by year</summary><div class="yby-scroll"><table><thead><tr><th>Year</th><th>You put in</th><th>Balance</th></tr></thead><tbody>${yrs.slice(1).map((p,i)=>`<tr><td>${i+1}</td><td>${money(p.c)}</td><td>${money(p.b)}</td></tr>`).join("")}</tbody></table></div>${inf?`<p>Figures in this table are in future dollars.</p>`:""}</details>`;
@@ -3971,7 +3976,10 @@ const TOOLS = {
 
 function toolWidget(key, full){
   const t=TOOLS[key], vals={}; for(const [k,f] of Object.entries(t.fields)) vals[k]=f.val;
-  const row=(k,f)=>{ const F=FMT[f.kind]; return `${f.sec?`<div class="calc-sub">${f.sec}</div>`:""}<div class="calc-row">
+  const row=(k,f)=>{ const F=FMT[f.kind]; if(F.opts) return `${f.sec?`<div class="calc-sub">${f.sec}</div>`:""}<div class="calc-row">
+      <label for="calc-${key}-${k}">${f.label} <span class="val" data-v="${k}">${F.f(f.val)}</span></label>
+      <div class="calc-in"><select class="calc-sel" id="calc-${key}-${k}" data-k="${k}">${F.opts.map(([v,t])=>`<option value="${v}"${+v===+f.val?" selected":""}>${t}</option>`).join("")}</select></div></div>`;
+    return `${f.sec?`<div class="calc-sub">${f.sec}</div>`:""}<div class="calc-row">
       <label for="calc-${key}-${k}">${f.label} <span class="val" data-v="${k}">${F.f(f.val)}</span></label>
       <div class="calc-in"><input type="range" data-k="${k}" min="${f.min}" max="${f.max}" step="${f.step}" value="${f.val}" aria-label="${f.label}">
       <span class="calc-num">${F.pre?`<i>${F.pre}</i>`:""}<input type="number" id="calc-${key}-${k}" data-k="${k}" min="${f.min}" max="${f.max}" step="${f.step}" value="${f.val}" inputmode="decimal">${F.suf?`<i>${F.suf}</i>`:""}</span></div>
@@ -3993,7 +4001,7 @@ const STATIC_PAGES = [
   {path:"terms", page:"legal", title:"Terms of Use — Rich With Reason", desc:"Terms of use for Rich With Reason's guides, calculators and The Weekly Reason newsletter, including why everything here is education, not financial advice."},
   {path:"disclaimer", page:"legal", title:"Disclaimer and Disclosures — Rich With Reason", desc:"Rich With Reason is for education only and is not financial advice. Read our full disclaimer and advertising disclosures."},
   {path:"calculators", page:"tools", title:"Free Money Calculators — Rich With Reason", desc:"Free, simple money calculators with no sign-up: see compound interest growth, your debt payoff date, your emergency fund size and when you'd hit $1 million."},
-  {path:"compound-calculator", page:"tool", tool:"compound", title:"Free Compound Interest Calculator With Monthly Contributions", desc:"Free compound interest calculator: enter a starting balance, monthly deposit, rate and years to see your future balance and how much is interest. No sign-up."},
+  {path:"compound-calculator", page:"tool", tool:"compound", title:"Free Compound Interest Calculator With Monthly Contributions", desc:"Free compound interest calculator with monthly deposits and daily, monthly or yearly compounding. See your future balance and how much of it is interest."},
   {path:"debt-payoff-calculator", page:"tool", tool:"debt", title:"Debt Payoff Calculator: When Will I Be Debt-Free? — Rich With Reason", desc:"Free debt payoff calculator: enter your balance, APR and monthly payment to see your debt-free date, total interest and how much paying extra saves."},
   {path:"emergency-fund-calculator", page:"tool", tool:"emergency", title:"Emergency Fund Calculator: How Much Do I Need? — Rich With Reason", desc:"Free emergency fund calculator: find out how much you need for 3 to 12 months of expenses and how long it will take to save it."},
   {path:"millionaire-calculator", page:"tool", tool:"millionaire", title:"How Long Until I'm a Millionaire? Calculator — Rich With Reason", desc:"Free millionaire calculator: see the age you'd reach $1 million based on your savings, monthly investing and expected return."},
@@ -4003,10 +4011,10 @@ const STATIC_PAGES = [
 const TOOL_PAGES = {
   compound: {
     h1:"Compound interest calculator",
-    dek:"See what steady monthly investing could grow into, and how much of it comes from growth rather than your own deposits.",
+    dek:"See what your savings or investments could grow to with monthly deposits, compounded daily, monthly or yearly, and how much of it comes from interest rather than your own deposits.",
     body:`
     <h2>How to use this calculator</h2>
-    <p>Start with the money you already have invested (if any), what you can add each month, how long you'll keep investing and the average yearly return you expect. The fine-tune section lets you get closer to real life: raise your contribution a little each year as your pay grows, subtract your fund's fees, and show the result in today's dollars so inflation doesn't make it look bigger than it is.</p>
+    <p>Start with the money you already have saved or invested (if any), what you can add each month, how many years you'll keep at it and your rate. For a savings account or CD, use its interest rate and pick how often the bank compounds (it's in the account terms, and daily or monthly is common). For investments, use the average yearly return you expect and leave compounding on monthly. The fine-tune section lets you get closer to real life: raise your contribution a little each year as your pay grows, subtract your fund's fees, and show the result in today's dollars so inflation doesn't make it look bigger than it is.</p>
     <h2>What is compounding?</h2>
     <p>Compounding is what happens when your money earns a return, and then that return starts earning a return too. Instead of growing by the same amount every year, your balance grows on a bigger and bigger base. Given enough time, growth on top of growth does most of the heavy lifting.</p>
     <h2>A simple example</h2>
@@ -4031,6 +4039,32 @@ const TOOL_PAGES = {
     </ul>
     <p>At 65, Saver A has about <strong>$281,000</strong> and Saver B has about <strong>$244,000</strong>. Saver A put in a third as much money and still ends up ahead, because those early dollars had 30 extra years to compound.</p>
     <div class="callout"><strong>The takeaway:</strong> you don't need a lot of money to benefit from compounding. You need time and consistency. Starting small today usually beats starting big later.</div>
+    <h2>The compound interest formula</h2>
+    <p>For a single deposit, compound interest works out like this:</p>
+    <p class="formula"><strong>A = P × (1 + r/n)<sup>n × t</sup></strong></p>
+    <ul>
+      <li><strong>A</strong> is what you end up with.</li>
+      <li><strong>P</strong> is the amount you start with (the principal).</li>
+      <li><strong>r</strong> is the yearly interest rate as a decimal (5% = 0.05).</li>
+      <li><strong>n</strong> is how many times a year interest compounds (12 for monthly, 365 for daily).</li>
+      <li><strong>t</strong> is the number of years.</li>
+    </ul>
+    <p>Example: $10,000 at 5% compounded monthly for 10 years is 10,000 × (1 + 0.05/12)<sup>120</sup>, or about <strong>$16,470</strong>.</p>
+    <p>Monthly deposits add a second piece. With a deposit of <strong>D</strong> at the end of every month and monthly compounding, the deposits grow to D × [(1 + r/12)<sup>12 × t</sup> − 1] ÷ (r/12). Add $200 a month to the example above and the deposits add about $31,060, for a total of about <strong>$47,530</strong>, of which $34,000 is money you put in. The calculator does this math month by month, so it can also handle a yearly raise, fees and inflation.</p>
+    <h2>Daily vs. monthly vs. yearly compounding</h2>
+    <p>The more often interest compounds, the sooner it starts earning interest of its own. Here's $10,000 at a 5% rate for 10 years, with nothing added:</p>
+    <table class="weights">
+      <thead><tr><th>Compounded</th><th>After 10 years</th><th>APY</th></tr></thead>
+      <tbody>
+        <tr><td>Annually</td><td>~$16,289</td><td>5.00%</td></tr>
+        <tr><td>Quarterly</td><td>~$16,436</td><td>5.09%</td></tr>
+        <tr><td>Monthly</td><td>~$16,470</td><td>5.12%</td></tr>
+        <tr><td>Daily</td><td>~$16,487</td><td>5.13%</td></tr>
+      </tbody>
+    </table>
+    <p>Going from yearly to daily compounding adds about $200 here. It helps, but your rate, your deposits and how long you stay matter far more.</p>
+    <h2>Interest rate vs. APY</h2>
+    <p>A bank's stated interest rate doesn't include compounding. The annual percentage yield (APY) does: it's what you actually earn in a year once interest earns interest. 6% compounded monthly is an APY of about 6.17%, so $1,000 earns about $61.68 in a year instead of $60. 12% compounded monthly is about 12.68%. U.S. banks have to show the APY on savings accounts and CDs, using a formula set by the <a href="https://www.consumerfinance.gov/rules-policy/regulations/1030/a/" target="_blank" rel="noopener">Truth in Savings rules</a>. If your bank gives you an APY, you can enter it with compounding set to annually.</p>
     <h2>The Rule of 72</h2>
     <p>A quick way to estimate how long it takes money to double: divide 72 by your annual return. At 7%, money doubles roughly every 10 years (72 ÷ 7 ≈ 10.3). At 4%, it takes about 18 years. At 10%, about 7.</p>
     <h2>The three levers you control</h2>
@@ -4044,7 +4078,8 @@ const TOOL_PAGES = {
       ["What is compound interest in simple terms?","It's interest on your interest. Each period, your return is added to your balance, so the next return is calculated on a bigger amount. Over long periods that makes your money grow faster and faster."],
       ["What is the difference between simple and compound interest?","Simple interest is paid only on your original amount. Compound interest is paid on your original amount plus the interest you've already earned. $1,000 at 7% simple interest for 30 years becomes $3,100; compounded once a year, it becomes about $7,600."],
       ["What return should I use in a compound interest calculator?","The U.S. stock market has historically averaged around 10% a year before inflation, with big swings. Many people plan with 5% to 7% to stay conservative and to roughly account for inflation. For a savings account, use its current APY."],
-      ["How often is interest compounded?","Savings accounts usually compound daily or monthly. With investments like index funds, compounding happens when gains and dividends stay invested and grow. This calculator assumes monthly compounding."],
+      ["How often is interest compounded?","Savings accounts usually compound daily or monthly; your account terms say which. With investments like index funds, compounding happens when gains and dividends stay invested and grow. This calculator compounds monthly unless you choose daily, quarterly, semiannually or annually."],
+      ["What is 6% compounded monthly?","It works out to an annual percentage yield (APY) of about 6.17%. Each month you earn 0.5%, and that interest earns interest too, so $1,000 grows to about $1,061.68 in a year instead of $1,060."],
       ["What does \"today's dollars\" mean?","Prices rise over time, so $100,000 in 30 years will buy less than $100,000 does now. Add an inflation rate and the calculator shrinks the result back to what it would buy today. The Federal Reserve aims to keep inflation at 2% a year over the long run, though actual inflation is sometimes higher or lower."],
       ["How do fees change the result?","A fund's expense ratio is taken out of your return every year, so a 1% fee turns a 7% return into roughly 6%. Over decades that gap compounds too. Add your fund's expense ratio in the fine-tune section to see what it costs you."],
     ]
@@ -4592,7 +4627,7 @@ function renderLegal(p){
 // Calculators on the page: keep slider and typed box in sync, recompute on every change.
 function bindTool(el){
   const t=TOOLS[el.dataset.tool]; if(!t) return;
-  const get=k=>el.querySelector(`input[type=range][data-k="${k}"]`), full=el.dataset.full==="1";
+  const get=k=>el.querySelector(`input[type=range][data-k="${k}"],select[data-k="${k}"]`), full=el.dataset.full==="1";
   // Numbers handed over from another calculator (e.g. compound -> millionaire), kept in sessionStorage so URLs stay clean.
   let pre=null; try { pre=JSON.parse(sessionStorage.getItem("rwr-prefill")); if(pre && pre.tool===el.dataset.tool) sessionStorage.removeItem("rwr-prefill"); else pre=null; } catch(_){ pre=null; }
   if(pre) for(const [k,f] of Object.entries(t.fields)) if(get(k) && typeof pre.v[k]==="number"){ const x=Math.min(f.max,Math.max(f.min,pre.v[k])); el.querySelectorAll(`input[data-k="${k}"]`).forEach(i=>i.value=x); }
@@ -4610,9 +4645,9 @@ function bindTool(el){
     const h=e.target.closest("[data-handoff]"); if(!h) return;
     try { sessionStorage.setItem("rwr-prefill", JSON.stringify({tool:h.dataset.handoff, v:{s:cur.s, m:cur.m, r:cur.r}})); } catch(_){}
   });
-  el.querySelectorAll("input[data-k]").forEach(inp=>{
+  el.querySelectorAll("input[data-k],select[data-k]").forEach(inp=>{
     const k=inp.dataset.k, f=t.fields[k];
-    inp.addEventListener("input",()=>{
+    inp.addEventListener(inp.tagName==="SELECT"?"change":"input",()=>{
       track();
       let v=parseFloat(inp.value); if(isNaN(v)) return;
       v=Math.min(f.max,Math.max(f.min,v));
