@@ -140,13 +140,13 @@ for (const p of STATIC_PAGES) {
   urls.push(SITE + path); n++;
 }
 for (const c of CATS) {
-  write(`${c.slug}/index.html`, build({ pathname: `/${c.slug}/`, desc: c.blurb, ld: [crumbs([["Home", "/"], [c.name, `/${c.slug}/`]])] }));
+  write(`${c.slug}/index.html`, build({ pathname: `/${c.slug}/`, desc: c.metaDesc || c.blurb, ld: [crumbs([["Home", "/"], [c.name, `/${c.slug}/`]])] }));
   urls.push(`${SITE}/${c.slug}/`); n++;
   for (const p of c.posts) {
     const s = slugify(p), a = ARTICLES[s];
     let html = build({
       pathname: `/${c.slug}/${s}/`,
-      desc: a ? a.dek : `${c.name} guide from Rich With Reason.`,
+      desc: a ? (a.metaDesc || a.dek) : `${c.name} guide from Rich With Reason.`,
       type: a ? "article" : "website",
       author: a ? "Rich With Reason" : undefined,
       image: a ? shareImg(s) : null, imageAlt: a && PHOTOS[s] ? PHOTOS[s].alt : null,
