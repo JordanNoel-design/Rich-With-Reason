@@ -4378,7 +4378,7 @@ function renderContact(){
 const LEGAL_UPDATED = "November 25, 2026";
 const LEGAL = {
   privacy: { h1:"Privacy Policy", dek:"What information Rich With Reason collects, why, and the choices you have.", body:`
-<p>Rich With Reason (richwithreason.com) is owned and operated by Jordan Noel ("we," "us"). This policy explains what information we collect when you visit the site, subscribe to The Weekly Reason or email us, and how we use it. We keep it short and plain on purpose.</p>
+<p>Rich With Reason (richwithreason.com) is owned and operated by its founder ("Rich With Reason," "we," "us"). This policy explains what information we collect when you visit the site, subscribe to The Weekly Reason or email us, and how we use it. We keep it short and plain on purpose.</p>
 
 <h2>Information we collect</h2>
 <ul>
@@ -4438,7 +4438,7 @@ const LEGAL = {
 `},
 
   terms: { h1:"Terms of Use", dek:"The ground rules for using Rich With Reason, its guides, calculators and newsletter.", body:`
-<p>Rich With Reason (richwithreason.com) is owned and operated by Jordan Noel ("we," "us"). By using the site or subscribing to The Weekly Reason, you agree to these terms. If you don't agree, please don't use the site.</p>
+<p>Rich With Reason (richwithreason.com) is owned and operated by its founder ("Rich With Reason," "we," "us"). By using the site or subscribing to The Weekly Reason, you agree to these terms. If you don't agree, please don't use the site.</p>
 
 <h2>Education, not advice</h2>
 <p>Everything on Rich With Reason, including articles, the Buzzword of the Day, calculators and the newsletter, is general information for educational purposes only. It is not financial, investment, tax, insurance, accounting or legal advice, and it isn't a recommendation to buy or sell any security, product or service. Rich With Reason is not a registered investment adviser, broker-dealer, insurance agency or tax preparer. Using the site doesn't create an adviser-client or any other professional relationship. Before making a financial decision, consider your own situation and speak with a qualified professional. See our <a href="/disclaimer/">Disclaimer and Disclosures</a> for more.</p>
@@ -4450,7 +4450,7 @@ const LEGAL = {
 <p>Our calculators give estimates based on the numbers you enter and simplified assumptions, such as steady returns. Results are hypothetical, aren't guaranteed and may differ from what a bank, lender or investment actually produces.</p>
 
 <h2>Our content</h2>
-<p>The text, graphics, logo, calculators and design of Rich With Reason are owned by Jordan Noel and protected by copyright and other laws. Article photos come from Unsplash, are used under the free Unsplash License and belong to their photographers; they aren't covered by the permissions below. You're welcome to read, print and share links to our guides for your own personal, non-commercial use, and to quote a short excerpt with credit and a link back. Please don't copy, republish, sell or create derivative works from substantial parts of the site, or scrape or harvest its content, including to train AI models, without our written permission.</p>
+<p>The text, graphics, logo, calculators and design of Rich With Reason are owned by Rich With Reason and protected by copyright and other laws. Article photos come from Unsplash, are used under the free Unsplash License and belong to their photographers; they aren't covered by the permissions below. You're welcome to read, print and share links to our guides for your own personal, non-commercial use, and to quote a short excerpt with credit and a link back. Please don't copy, republish, sell or create derivative works from substantial parts of the site, or scrape or harvest its content, including to train AI models, without our written permission.</p>
 <p>"Rich With Reason," "The Weekly Reason" and "Buzzword Brief" are names we use for this site and its features. Other company, product and fund names mentioned on the site belong to their owners and are used only to identify them. A mention doesn't mean that company endorses us or that we endorse it.</p>
 
 <h2>Links to other sites</h2>
@@ -4469,7 +4469,7 @@ const LEGAL = {
 <p>The site and its content are provided "as is" and "as available," without warranties of any kind, express or implied, to the fullest extent the law allows.</p>
 
 <h2>Limitation of liability</h2>
-<p>To the fullest extent the law allows, Rich With Reason and Jordan Noel aren't liable for any loss or damage, including financial losses, arising from your use of the site or reliance on its content. You're responsible for your own financial decisions.</p>
+<p>To the fullest extent the law allows, Rich With Reason and its owner aren't liable for any loss or damage, including financial losses, arising from your use of the site or reliance on its content. You're responsible for your own financial decisions.</p>
 
 <h2>Changes and contact</h2>
 <p>We may update these terms from time to time; the date at the top shows the latest version, and continuing to use the site means you accept the changes. Questions? Email <a href="mailto:richwreason@gmail.com">richwreason@gmail.com</a>.</p>
@@ -4490,7 +4490,7 @@ const LEGAL = {
 <p>If that ever changes, we'll follow the Federal Trade Commission's endorsement guidelines: affiliate links and sponsored content will be clearly labeled on the page where they appear, and compensation will never change what we say about a product.</p>
 
 <h2>Views are the author's own</h2>
-<p>Rich With Reason is written by Jordan Noel. Opinions on the site are the author's own and don't represent the views of any employer or other organization.</p>
+<p>Rich With Reason is written by its founder. Opinions on the site are the author's own and don't represent the views of any employer or other organization.</p>
 
 <h2>News and sources</h2>
 <p>The Buzzword of the Day, Buzzword Briefs and trending posts explain money news in our own words and link to the original reporting or official source so you can read more. Headlines, articles and trademarks of news organizations and companies belong to their owners. We don't republish their articles.</p>

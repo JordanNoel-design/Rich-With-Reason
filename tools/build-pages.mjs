@@ -101,7 +101,7 @@ const { CATS, ARTICLES, STATIC_PAGES, TOOLS, TOOL_PAGES, PHOTOS, REDIRECTS } = c
 const shareImg = s => PHOTOS[s] ? `https://images.unsplash.com/${PHOTOS[s].id}?auto=format&fit=crop&w=1200&h=630&q=80` : null;
 const slugify = t => t.toLowerCase().replace(/&/g, " and ").replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const HOME_DESC = "Rich With Reason is a free personal finance education site with plain-English guides on budgeting, credit, investing and insurance, plus free money calculators.";
-const ORG_DESC = "Rich With Reason is a free personal finance education website founded by Jordan Noel. It explains personal finance, banking and credit, investing, insurance and financial freedom in plain English, with a daily Buzzword of the Day, free money calculators and The Weekly Reason newsletter.";
+const ORG_DESC = "Rich With Reason is a free personal finance education website. It explains personal finance, banking and credit, investing, insurance and financial freedom in plain English, with a daily Buzzword of the Day, free money calculators and The Weekly Reason newsletter.";
 const TOPICS = ["Personal finance", "Banking and credit", "Investing", "Insurance", "Financial freedom", "Financial literacy"];
 
 // Clear out previously generated topic folders so removed articles disappear.
