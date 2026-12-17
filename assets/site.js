@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-16",
-  "term": "Retail sales",
-  "def": "Retail sales measure how much money stores, online sellers and restaurants take in from shoppers each month, based on a government survey. Because consumer spending drives much of the economy, it shows whether people are spending more or pulling back.",
-  "why": "The U.S. releases its November retail sales report today, Dec. 16, giving a closer look at where and how people spent as the holiday shopping season began.",
+  "date": "2026-12-17",
+  "term": "Currency intervention",
+  "def": "When a government or central bank buys or sells currencies to change its own money's value. To prop up a weak currency, it sells foreign money like U.S. dollars and buys back its own.",
+  "why": "Japan's yen fell past 162 per dollar this week for the first time since Japan stepped in to support it in late July, ahead of a Bank of Japan decision on Friday.",
   "source": {
-    "name": "AP via La Nacion",
-    "url": "https://www.lanacion.com.ar/usa/inflation-and-retail-sales-in-focus-this-week-as-the-holiday-shopping-season-heats-up-nid12122026/"
+    "name": "Reuters",
+    "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-as-focus-turns-to-ecb-boe-meetings-5091456"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
