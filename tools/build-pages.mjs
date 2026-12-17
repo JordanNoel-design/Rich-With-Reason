@@ -148,10 +148,10 @@ for (const c of CATS) {
       pathname: `/${c.slug}/${s}/`,
       desc: a ? (a.metaDesc || a.dek) : `${c.name} guide from Rich With Reason.`,
       type: a ? "article" : "website",
-      author: a ? "Rich With Reason" : undefined,
+      author: a ? (a.byName || "Rich With Reason") : undefined,
       image: a ? shareImg(s) : null, imageAlt: a && PHOTOS[s] ? PHOTOS[s].alt : null,
       ld: a ? [{ "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.dek,
-          datePublished: isoDate(a.date), dateModified: isoDate(a.updated || a.date), author: AUTHOR, publisher: PUBLISHER,
+          datePublished: isoDate(a.date), dateModified: isoDate(a.updated || a.date), author: a.byName ? { "@type": "Organization", name: a.byName, url: a.byUrl } : AUTHOR, publisher: PUBLISHER,
           mainEntityOfPage: `${SITE}/${c.slug}/${s}/`, image: shareImg(s) || `${SITE}/og-image.png`, articleSection: c.name },
         crumbs([["Home", "/"], [c.name, `/${c.slug}/`], [a.title, `/${c.slug}/${s}/`]]), ...faqLd(a.faq)] : [],
     });

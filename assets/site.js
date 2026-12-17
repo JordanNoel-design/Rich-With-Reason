@@ -37,7 +37,7 @@ const CATS = [
    metaDesc:"The money stories and buzzwords people are searching right now, explained in plain English: fresh takes on the headlines plus the most-read posts on the site.",
    intro:"The most-read posts on Rich With Reason, plus fresh takes on the money headlines and buzzwords people are searching right now — updated every week.",
    sub:["This Week","Buzzword Brief","Money News","Most Read","Reader Questions"],
-   posts:["Warren Buffett dies at 96: what it means for investors","What is a stock market correction, and should you worry?","How does an IPO work, and can you buy at the IPO price?","What happens when the Fed raises interest rates?","What is a soft landing in economics?","The 3-account system that makes saving automatic","Are high-yield savings rates still worth it?","What the latest jobs report means for your wallet","'Loud budgeting' explained","Reader Q: Should I pay off debt or invest first?"],
+   posts:["Warren Buffett dies at 96: what it means for investors","What is a stock market correction, and should you worry?","How does an IPO work, and can you buy at the IPO price?","How a Banker Would Read Your Household Finances: 8 Company Terms Explained","What happens when the Fed raises interest rates?","What is a soft landing in economics?","The 3-account system that makes saving automatic","Are high-yield savings rates still worth it?","What the latest jobs report means for your wallet","'Loud budgeting' explained","Reader Q: Should I pay off debt or invest first?"],
    terms:[["Soft landing","When an economy slows without falling into recession."],["Loud budgeting","Openly saying no to spending that doesn't fit your goals."],["Recession","A significant, widespread decline in economic activity."]]},
   {slug:"personal-finance", name:"Personal Finance", ico:ICON["personal-finance"], color:"#7a4b12", tint:"#fbf3dd",
    blurb:"Budgeting, saving and everyday money habits that add up.",
@@ -86,6 +86,108 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "how-a-banker-would-read-your-household-finances-8-company-terms-explained": {
+    cat:"trending",
+    title:"How a Banker Would Read Your Household Finances: 8 Company Terms Explained",
+    by:'<a href="https://storinstitute.com/?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" target="_blank" rel="noopener" style="text-decoration:underline">STOR Institute</a> (guest post)',
+    byName:"STOR Institute", byUrl:"https://storinstitute.com/",
+    dek:"EBITDA, enterprise value and private equity sound like another language. You already use most of the ideas at home.",
+    metaDesc:"What is EBITDA, enterprise value or private equity? A guest post explains 8 company finance terms using one made-up family's household budget.",
+    date:"Dec 17, 2026", read:"8 min read",
+    seo:"What Is EBITDA? 8 Banker Terms Explained With a Family Budget",
+    faq:[["What is EBITDA?", "EBITDA stands for earnings before interest, taxes, depreciation and amortization. It shows what a company earns from its day-to-day business before paying interest on its debt, taxes and noncash charges such as wear and tear on equipment."], ["What is the difference between enterprise value and equity value?", "Enterprise value is what the whole business is worth, like the full price of a house. Equity value is the owners' share, like a homeowner's equity after the mortgage. The gap between the two is mostly debt minus cash."], ["What is free cash flow?", "Free cash flow is the cash a company has left after running the business and paying for investments such as new equipment. Companies can use it to pay down debt, pay dividends or buy back shares."], ["What is private credit?", "Private credit is lending to companies by investment funds instead of banks. These loans usually pay more interest than public bonds, but they are harder to sell and some borrowers carry a lot of debt."]],
+    body:`
+
+<div class="tldr"><b>The short version</b><ul>
+<li>Bankers ask the same questions about a company that you ask about your own money: what comes in, what is left, what things are worth and what is owed</li>
+<li>The eight terms below each have a household version, and we use one made-up family to explain them</li>
+<li>Once you know the household version, company news gets much easier to follow</li>
+</ul></div>
+<p>I spent years in investment banking, where people rarely use a plain word if a three-letter one is available. The ideas underneath are simpler than they sound. Most of them are things you already do when you check your bank balance, look up what the house next door sold for, or wonder if you can afford a new roof.</p>
+<p>So let’s analyse one household the way a banker would analyse a company. Meet the Parkers. They are made up, and so are their numbers, which are rounded to keep the math easy.</p>
+<h2>Financial statements: the full picture of your money</h2>
+<p>Say the Parkers apply for a loan. The lender wants to know three things: what they earn and spend, what they own and owe, and how cash moves through their bank account.</p>
+<p>A company answers the same three questions with three reports. The
+<strong>income statement</strong> shows what the company earned and the cost incurred to earn it. The <strong>balance sheet</strong> shows what the company owns and owes on one day. The <strong>cash flow statement</strong> shows the money that really came in and went out.</p>
+<p>The rest of this article comes out of those three reports. If you have never opened a set of company financial statements, here is <a href="https://storinstitute.com/library/financial-statements-101-how-to-read-a-companys-numbers?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">how to analyse a company’s financial statements</a> from the beginning.</p>
+<p>This is the Parkers’ year, laid out like a company’s income statement:</p>
+<table class="fin-table">
+<thead>
+<tr>
+<th><strong>The Parkers, one year</strong></th>
+<th><strong>$</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pay before tax</td>
+<td>110,000</td>
+</tr>
+<tr>
+<td>Everyday running costs</td>
+<td>(42,000)</td>
+</tr>
+<tr>
+<td><strong>Left from day-to-day life (EBITDA)</strong></td>
+<td><strong>68,000</strong></td>
+</tr>
+<tr>
+<td>Wear and tear on the cars</td>
+<td>(4,000)</td>
+</tr>
+<tr>
+<td>Mortgage interest</td>
+<td>(17,000)</td>
+</tr>
+<tr>
+<td>Tax</td>
+<td>(22,000)</td>
+</tr>
+<tr>
+<td><strong>Left at the end of the year (net income)</strong></td>
+<td><strong>25,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p class="fin-cap">Illustrative example. Figures in parentheses are costs.</p>
+<h2>EBITDA: what you earn before the mortgage and the tax bill</h2>
+<p>EBITDA stands for earnings before interest, taxes, depreciation and amortization. For the Parkers, the equivalent would be pay of $110,000 minus everyday running costs of $42,000, which leaves $68,000.</p>
+<p>Why stop there? Because it lets you compare two families fairly. If the Parkers and their neighbors have the same pay and the same bills, their day-to-day finances are equally strong, even if one has a big mortgage and the other family has none. Bankers do the same with companies that carry different amounts of debt.</p>
+<p>The catch is that the mortgage and the taxes still have to be paid. A company that only talks about its EBITDA is like a friend who tells you what they have left after groceries and gas, but never mentions the mortgage. Here is <a href="https://storinstitute.com/library/what-is-ebitda-adjusted-ebitda-margins-and-multiples-explained?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">what EBITDA includes and what it leaves out</a>.</p>
+<h2>Free cash flow: what’s left after the new roof</h2>
+<p>The Parkers end the year with net income of $25,000. That number includes a $4,000 charge for wear and tear: they bought two cars for $40,000 and expect them to last ten years. No cash left their account for that wear and tear cost this year, so a banker would add that wear and tear cost back.</p>
+<p>Then the roof needed replacing, for $12,000. That cash did go out. So their free cash flow is $25,000 plus $4,000 (the add-back) minus $12,000, making $17,000 of free cash flow.</p>
+<p>This is the money they can choose what to do with, such as paying down the mortgage or topping up <a href="/personal-finance/how-much-should-be-in-your-emergency-fund/">their emergency fund</a>. Companies use theirs to repay debt, pay dividends or buy back shares. It is also why a company can report a healthy profit and still be short of cash. This guide follows the steps
+<a href="https://storinstitute.com/library/free-cash-flow-explained-from-profit-to-cash?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">from profit to free cash flow</a>.</p>
+<h2>Enterprise value: the house price, not just your share of it</h2>
+<p>The Parkers’ house is worth $450,000 and they owe $300,000 on the mortgage. If someone asks what the house is worth, the answer is $450,000. If someone asks what the Parkers would walk away with before selling costs, the answer is $150,000.</p>
+<p>Companies have both numbers too. <strong>Enterprise value</strong> is the whole house. <strong>Equity value</strong> is the owners’ share, which for a public company is its market value on the stock exchange. The difference is mostly debt, minus any cash the company holds.</p>
+<p>This matters when you read that one company is “bigger” than another, or when a takeover price is quoted. Always verify which number you are looking at. Here is <a href="https://storinstitute.com/library/equity-value-vs-enterprise-value-getting-the-bridge-right?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">the difference between equity value and enterprise value</a>, worked through step by step.</p>
+<h2>Comparables: what the house next door sold for</h2>
+<p>How do the Parkers know their house is worth $450,000? They look at what sold nearby. Three similar homes went for $240, $250 and $260 a square foot. The average is $250, and their house is 1,800 square feet, so $450,000 is a fair estimate.</p>
+<p>Bankers do this with companies too. Instead of a price per square foot, they often use enterprise value divided by EBITDA. If similar companies are worth about eight times their EBITDA, a company with EBITDA of $50 million might be worth around $400 million (8 times $50 million).</p>
+<p>The hard part is picking neighbors that really are similar. A house on a busy road is not a fair match for one by the park, and a fast-growing company is not a fair match for a shrinking one. That is the skill in <a href="https://storinstitute.com/library/relative-valuation-getting-the-comparables-right?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">choosing the right comparable companies</a>.</p>
+<h2>Discounted cash flow: what future rent is worth today</h2>
+<p>Now the Parkers look at a small rental apartment. After costs, they expect it to bring in $10,000 a year for five years, and then to sell for $150,000. That adds up to $200,000. Should they pay $200,000 for it?</p>
+<p>No, because a dollar in five years is worth less than a dollar today. If the Parkers want to earn 8% a year on their money, those future payments are worth about $142,000 now. Pay less than that and they should earn more than 8%, if the forecast is right.</p>
+<p>That method is a discounted cash flow, or DCF. The answer depends heavily on the forecast and on the rate you choose, so treat it as a careful estimate and not a fact. You can see <a href="https://storinstitute.com/library/a-simple-guide-to-discounted-cash-flow-dcf-analysis?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">how a DCF works, step by step</a>.</p>
+<h2>Private equity: buying a fixer-upper with a mortgage</h2>
+<p>The Parkers’ cousin buys a run-down house for $200,000, using $60,000 of savings and a $140,000 mortgage, and spends another $30,000 fixing it up. Tenants’ rent covers the running costs and the loan payments. Three years later the house sells for $300,000, with $130,000 left on the loan.</p>
+<p>The cousin keeps $170,000 before taxes and selling costs, after putting in $90,000. That is close to double.</p>
+<p>Private equity firms do much the same with whole companies: buy with a lot of borrowed money, improve the business, pay down debt and sell. Borrowing works in both directions, though. If the house had sold for $200,000, the cousin would have kept only $70,000 and lost $20,000. Here is <a href="https://storinstitute.com/library/what-is-private-equity-how-pe-firms-make-money?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">how private equity firms make their money</a>. If you are more interested in two companies joining together, see <a href="/investing/what-does-merger-mean/">what a merger means</a>.</p>
+<h2>Private credit: borrowing from someone who isn’t a bank</h2>
+<p>Suppose the bank turns the cousin down, and a private lender says yes. The decision is quicker and the terms are more flexible, but the interest rate is higher.</p>
+<p>Private credit is the company version. Investment funds lend directly to businesses, often ones that banks see as too risky or too complicated. The interest rate usually moves up and down with the wider market, so the borrower’s costs rise <a href="/trending/what-happens-when-the-fed-raises-interest-rates/">when the Fed raises interest rates</a>.</p>
+<p>The investors behind those funds earn more than they would on most public bonds. In return, the loans are harder to sell and some borrowers carry a lot of debt. It is worth knowing <a href="https://storinstitute.com/library/what-is-private-credit-and-how-risky-is-it?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">how private credit works and how risky it is</a>, because pension funds and insurers are big investors in it.</p>
+<h2>Where the comparison stops working</h2>
+<p>A household is not a company. You don’t have shareholders, and your home is a place to live before it is an investment. Companies also have costs and accounting rules that a family never deals with. Use the household version to understand the idea, and then check how the company itself works out the number.</p>
+<h2>The bottom line</h2>
+<p>The next time a headline uses one of these terms, turn it back into a household question. Is this before or after the mortgage? Is that the house price, or the owner’s share? What did the neighbors sell for? You may not know the answer straight away, but you will know what to look for, and that is most of what a banker does.</p>
+<p><strong>About the author:</strong> <a href="https://storinstitute.com/?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">STOR Institute</a> teaches finance in plain English. It was founded by a former vice president at a bulge-bracket investment bank, and publishes free articles and <a href="https://storinstitute.com/cheat-sheets?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">one-page finance cheat sheets</a>.</p>
+<p class="art-note">This article is for educational purposes only and is not investment, tax or legal advice. All household and company figures are made up for illustration.</p>
+
+`
+  },
   "what-does-merger-mean": {
     cat:"investing",
     title:"What does 'merger' mean?",
@@ -3812,6 +3914,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "how-a-banker-would-read-your-household-finances-8-company-terms-explained": ["what-does-merger-mean","what-happens-when-the-fed-raises-interest-rates","how-much-should-be-in-your-emergency-fund","compound"],
   "what-does-merger-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","how-to-build-a-three-fund-portfolio","what-is-a-stock-market-correction-and-should-you-worry","compound"],
   "what-does-crypto-winter-mean": ["what-does-post-quantum-cryptography-mean","what-is-a-stock-market-correction-and-should-you-worry","dollar-cost-averaging-explained","emergency"],
   "what-does-post-quantum-cryptography-mean": ["what-does-vix-mean","what-is-a-stock-market-correction-and-should-you-worry","how-to-build-a-three-fund-portfolio","emergency"],
@@ -4192,6 +4295,7 @@ const TOOL_PAGES = {
    to be under the free Unsplash License (free for commercial use, no permission needed).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "how-a-banker-would-read-your-household-finances-8-company-terms-explained": { id: "photo-1762427354051-a9bdb181ae3b", alt: "Desk with a calculator, charts and binders" },
   "what-does-merger-mean": { id: "photo-1637094408647-0d81d08f81b5", alt: "Hands holding two puzzle pieces outdoors" },
   "what-does-crypto-winter-mean": { id: "photo-1642628324020-77c67083806b", alt: "Gold-colored coin lying on snow-covered ground" },
   "what-does-post-quantum-cryptography-mean": { id: "photo-1654588836793-c6babf14d254", alt: "Padlock resting on a computer circuit board" },
@@ -4389,7 +4493,7 @@ function renderArticle(c, aslug){
       <span class="pill" style="display:inline-block;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:999px;font-size:.75rem;font-weight:700">${c.name}</span>
       <h1>${a.title}</h1>
       <p class="dek">${a.dek}</p>
-      <div class="art-meta"><span>By <a href="/about/" rel="author" style="text-decoration:underline">Rich With Reason</a></span><span>${a.date}</span>${a.updated ? `<span>Updated ${a.updated}</span>` : ""}<span>${a.read}</span></div>
+      <div class="art-meta"><span>By ${a.by || '<a href="/about/" rel="author" style="text-decoration:underline">Rich With Reason</a>'}</span><span>${a.date}</span>${a.updated ? `<span>Updated ${a.updated}</span>` : ""}<span>${a.read}</span></div>
     </div>
   </div>
   ${PHOTOS[aslug]?`<figure class="art-photo"><img src="${photoUrl(aslug,1400,600)}" alt="${PHOTOS[aslug].alt.replace(/"/g,"&quot;")}" width="1400" height="600" decoding="async" fetchpriority="high" onerror="this.parentNode.remove()"><figcaption>Photo via <a href="https://unsplash.com/?utm_source=rich_with_reason&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption></figure>`:""}

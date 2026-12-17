@@ -358,3 +358,9 @@
   .calc-sel{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:9px;background:var(--white);padding:8px 10px;font:inherit;font-size:.92rem;color:var(--ink)}
   .calc-sel:focus{border-color:var(--green);outline:0}
   .formula{font-size:1.1rem;text-align:center}
+
+  .fin-table{width:100%;border-collapse:collapse;margin:20px 0 6px;font-size:.95rem;font-variant-numeric:tabular-nums}
+  .fin-table th,.fin-table td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+  .fin-table th:last-child,.fin-table td:last-child{text-align:right;white-space:nowrap}
+  .fin-table thead th{background:var(--green-tint);border-bottom:2px solid var(--green)}
+  .fin-cap{font-size:.85rem;color:var(--ink-soft);margin-top:4px}
