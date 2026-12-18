@@ -69,7 +69,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'yield curve' mean?","What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -86,6 +86,67 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-yield-curve-mean": {
+    cat:"investing",
+    title:"What does 'yield curve' mean?",
+    dek:"Bank stocks just had a record losing streak, and a flattening yield curve is a big reason why. Here's what the yield curve is, what flat and inverted mean, what it has said about recessions and what it means for your savings and mortgage.",
+    metaDesc:"What is the yield curve? It just hit its flattest in two years. Here's what normal, flat and inverted curves mean and how they affect savings and mortgages.",
+    date:"Dec 18, 2026", read:"5 min read",
+    seo:"What Is the Yield Curve? Flat vs. Inverted, Explained",
+    faq:[["What is the yield curve?", "The yield curve is a line showing the yields on U.S. Treasury debt across maturities, from three months to 30 years. Investors use its shape to judge what the bond market expects for interest rates and the economy."], ["What does an inverted yield curve mean?", "An inverted yield curve means short-term Treasury yields are higher than long-term yields. It can signal that markets expect weaker growth and future rate cuts, and the 10-year minus 3-month spread turned negative before each U.S. recession from 1968 to 2006, according to a New York Fed study."], ["What is a normal yield curve?", "A normal yield curve slopes upward, so longer-term Treasuries pay higher yields than short-term ones. Investors usually want extra pay, called a term premium, for tying up money longer."], ["Is the yield curve inverted right now?", "No. As of December 17, 2026, the 10-year Treasury yield was 0.18 percentage point above the 2-year yield and 0.59 percentage point above the 3-month yield, according to St. Louis Fed data. Both spreads change daily."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li>The <strong>yield curve</strong> is a line showing the interest rates on U.S. Treasury debt, from loans that last a few months to loans that last 30 years.</li>
+<li>It's in the news because the curve has flattened: on December 17 the 10-year Treasury yielded just 0.18 percentage point more than the 2-year, and a record losing streak in bank-stock funds was blamed partly on that squeeze.</li>
+<li>An inverted curve has come before past recessions, but experts say it's one signal among many. For your wallet, short-term rates drive savings yields, while longer-term yields guide mortgage rates.</li>
+</ul></div>
+
+<p>If "yield curve" kept popping up in your news feed this week, there's a reason. Two popular bank-stock funds fell for a record 12 trading sessions in a row and dropped into a bear market, <a href="https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/" target="_blank" rel="noopener">StockAnalysis reported</a> on December 16, and a flatter yield curve was a big part of the explanation. The same day, <a href="https://www.kitco.com/news/off-the-wire/2026-12-16/treasury-curve-flattens-economic-message-remains-unclear" target="_blank" rel="noopener">Reuters reported</a> that the gap between 2-year and 10-year Treasury yields had narrowed to its flattest level in two years.</p>
+
+<h2>What is the yield curve?</h2>
+<p>The U.S. government borrows by selling Treasury bills, notes and bonds that come due anywhere from a few months to 30 years later. Each one pays a yield, the annual return you'd earn by buying it and holding it. Line up those yields from shortest to longest and connect the dots, and you have the yield curve. The SEC's <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/yield-curve" target="_blank" rel="noopener">Investor.gov glossary</a> defines it as a line graph showing the yields on debt "over a range of maturities from three months to 30 years."</p>
+<p>Investors watch its shape because it reflects what the bond market expects for interest rates, inflation and growth.</p>
+
+<h2>What is a normal yield curve?</h2>
+<p>Normally the curve slopes upward: the longer you lend, the more you earn. Tying up money for 10 years carries more uncertainty than lending for three months, so investors usually demand extra pay, called a term premium, as <a href="https://www.brookings.edu/articles/the-hutchins-center-explains-the-yield-curve-what-it-is-and-why-it-matters" target="_blank" rel="noopener">the Brookings Institution explains</a>. <a href="https://fidelity.com/learning-center/investment-products/fixed-income-bonds/bond-yield-curve" target="_blank" rel="noopener">Fidelity</a> describes four common shapes:</p>
+<ul>
+<li><strong>Normal:</strong> long-term yields are higher than short-term yields, usually when steady growth is expected.</li>
+<li><strong>Steep:</strong> a big gap between short and long yields, often seen early in an economic expansion.</li>
+<li><strong>Flat:</strong> short-term yields climb close to long-term yields. Historically, slowdowns and lower rates have followed periods of flattening.</li>
+<li><strong>Inverted:</strong> short-term yields rise above long-term yields, often read as a sign the economy may stall.</li>
+</ul>
+
+<h2>Why is the yield curve flattening now?</h2>
+<p>The Federal Reserve's policy rate guides other short-term interest rates, and on December 9 the Fed <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">raised its target range</a> by a quarter point to 4% to 4.25%. When short-term rates climb toward long-term rates, the curve flattens.</p>
+<p>On December 16 the 10-year Treasury yielded 4.90% and the 2-year yielded 4.71%, according to Federal Reserve Bank of St. Louis data for the <a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener">10-year</a> and <a href="https://fred.stlouisfed.org/series/dgs2" target="_blank" rel="noopener">2-year</a>. By the December 17 close, the <a href="https://fred.stlouisfed.org/series/T10Y2Y" target="_blank" rel="noopener">10-year minus 2-year spread</a> was 0.18 percentage point, or 18 basis points.</p>
+
+<h2>Why does a flat yield curve hurt banks?</h2>
+<p>Banks generally borrow short and lend long. They pay depositors rates tied to short-term yields and earn more on longer loans, and Brookings notes they tend to profit more when long-term rates sit well above short-term ones. When the curve flattens, that cushion shrinks. StockAnalysis reported that the bank-stock fund KBE and the regional-bank fund KRE were more than 20% below their 52-week highs on December 16, citing the flatter curve and rising cybersecurity costs.</p>
+
+<h2>What does an inverted yield curve mean?</h2>
+<p>When short-term yields rise above long-term ones, <a href="https://www.brookings.edu/articles/the-hutchins-center-explains-the-yield-curve-what-it-is-and-why-it-matters" target="_blank" rel="noopener">Brookings notes</a>, markets may be betting that growth will weaken and the Fed will eventually cut rates. A <a href="https://www.newyorkfed.org/medialibrary/media/research/current_issues/ci12-5.pdf" target="_blank" rel="noopener">2006 New York Fed study</a> found that the gap between 10-year and 3-month Treasury yields turned negative before each recession from 1968 to 2006.</p>
+<p>The signal isn't perfect. Reuters reported this week that Duke professor Campbell Harvey, whose 1980s research made the curve famous, calls the long inversion of 2022 to 2025 the indicator's only clear false signal. Harvey also says the 2-year yield is a less direct read than the 3-month bill. The 3-month/10-year spread, which many investors see as the more reliable recession gauge, is not inverted: it stood at 0.59 percentage point on December 17, per <a href="https://fred.stlouisfed.org/series/T10Y3M" target="_blank" rel="noopener">St. Louis Fed data</a>.</p>
+
+<h2>What the yield curve means for your money</h2>
+<ul>
+<li><strong>Savings rates follow the short end.</strong> The fed funds rate guides other short-term rates, the <a href="https://www.stlouisfed.org/publications/page-one-economics/2026/oct/what-determines-mortgage-rates" target="_blank" rel="noopener">St. Louis Fed explains</a>, so higher short-term yields can mean better returns on savings accounts and short CDs. Compare your options with our guide to <a href="/banking-credit/high-yield-savings-vs-money-market-accounts/">high-yield savings vs. money market accounts</a>.</li>
+<li><strong>Mortgage rates follow the long end.</strong> The St. Louis Fed calls the 10-year Treasury a benchmark for the 30-year mortgage rate, and Atlanta Fed researchers found mortgage rates have <a href="https://www.atlantafed.org/research-and-data/2025/11/10/not-joined-at-the-hip-relationship-between-the-fed-funds-rate-and-mortgage-rates" target="_blank" rel="noopener">tracked the 10-year yield more closely</a> than the fed funds rate over the past 20 years. A Fed hike doesn't automatically raise mortgage rates.</li>
+<li><strong>Don't trade on one chart.</strong> A flat or inverted curve isn't a timer for a recession or a stock crash. Our explainer on <a href="/trending/what-happens-when-the-fed-raises-interest-rates/">what happens when the Fed raises interest rates</a> shows how rate moves ripple through loans, savings and stocks.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Basis point:</strong> one hundredth of a percentage point, so 18 basis points is 0.18%.</li>
+<li><strong>Term premium:</strong> the extra yield investors demand for lending money for a longer time.</li>
+</ul>
+
+<h2>The takeaway</h2>
+<p>Right now the yield curve is unusually flat, which squeezes banks and has investors debating what it signals. It isn't inverted on the measure many investors see as more reliable, and even an inversion has been a warning rather than a guarantee. For most people, the practical move is to shop for the best rate on your savings and to watch the 10-year yield, not the Fed alone, if you're planning to buy a home.</p>
+
+<p class="art-note">Rates and yields change daily; figures above are as of December 16 and 17, 2026. This post is for education only and is not investment advice.</p>
+`
+  },
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": {
     cat:"trending",
     title:"How a Banker Would Read Your Household Finances: 8 Company Terms Explained",
@@ -3914,6 +3975,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-yield-curve-mean": ["what-happens-when-the-fed-raises-interest-rates","high-yield-savings-vs-money-market-accounts","what-is-a-stock-market-correction-and-should-you-worry","emergency"],
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": ["what-does-merger-mean","what-happens-when-the-fed-raises-interest-rates","how-much-should-be-in-your-emergency-fund","compound"],
   "what-does-merger-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","how-to-build-a-three-fund-portfolio","what-is-a-stock-market-correction-and-should-you-worry","compound"],
   "what-does-crypto-winter-mean": ["what-does-post-quantum-cryptography-mean","what-is-a-stock-market-correction-and-should-you-worry","dollar-cost-averaging-explained","emergency"],
@@ -4295,6 +4357,7 @@ const TOOL_PAGES = {
    to be under the free Unsplash License (free for commercial use, no permission needed).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-yield-curve-mean": { id: "photo-1745270917331-787c80129680", alt: "Stock market graph with up-and-down trend lines" },
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": { id: "photo-1762427354051-a9bdb181ae3b", alt: "Desk with a calculator, charts and binders" },
   "what-does-merger-mean": { id: "photo-1637094408647-0d81d08f81b5", alt: "Hands holding two puzzle pieces outdoors" },
   "what-does-crypto-winter-mean": { id: "photo-1642628324020-77c67083806b", alt: "Gold-colored coin lying on snow-covered ground" },
