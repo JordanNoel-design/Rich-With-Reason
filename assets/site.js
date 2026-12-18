@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-17",
-  "term": "Currency intervention",
-  "def": "When a government or central bank buys or sells currencies to change its own money's value. To prop up a weak currency, it sells foreign money like U.S. dollars and buys back its own.",
-  "why": "Japan's yen fell past 162 per dollar this week for the first time since Japan stepped in to support it in late July, ahead of a Bank of Japan decision on Friday.",
+  "date": "2026-12-18",
+  "term": "Export controls",
+  "def": "Export controls are government rules that limit, or require permission for, selling certain goods and technology, like advanced computer chips, to other countries. The U.S. uses them to protect national security and foreign policy goals.",
+  "why": "Nvidia shares jumped about 12% Thursday after senators questioned the Commerce Secretary over advanced AI chip exports to China; investors were relieved no new surprises emerged.",
   "source": {
-    "name": "Reuters",
-    "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-as-focus-turns-to-ecb-boe-meetings-5091456"
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
