@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-18",
-  "term": "Export controls",
-  "def": "Export controls are government rules that limit, or require permission for, selling certain goods and technology, like advanced computer chips, to other countries. The U.S. uses them to protect national security and foreign policy goals.",
-  "why": "Nvidia shares jumped about 12% Thursday after senators questioned the Commerce Secretary over advanced AI chip exports to China; investors were relieved no new surprises emerged.",
+  "date": "2026-12-19",
+  "term": "Triple witching",
+  "def": "The third Friday of March, June, September and December, when stock options, stock index options and stock index futures all expire together. Traders closing or rolling over positions often make trading unusually heavy.",
+  "why": "About $7.6 trillion in options tied to stock indexes, individual shares and ETFs were set to expire Friday, Dec. 18, the largest options expiration on record, per Citigroup data cited by Bloomberg.",
   "source": {
-    "name": "Reuters via Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/options/articles/wall-street-faces-record-7-144200154.html"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
