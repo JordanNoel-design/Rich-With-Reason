@@ -184,7 +184,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>The next time a headline uses one of these terms, turn it back into a household question. Is this before or after the mortgage? Is that the house price, or the owner’s share? What did the neighbors sell for? You may not know the answer straight away, but you will know what to look for, and that is most of what a banker does.</p>
 <p><strong>About the author:</strong> <a href="https://storinstitute.com/?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">STOR Institute</a> teaches finance in plain English. It was founded by a former vice president at a bulge-bracket investment bank, and publishes free articles and <a href="https://storinstitute.com/cheat-sheets?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=guest_article" rel="noopener" target="_blank">one-page finance cheat sheets</a>.</p>
-<p class="art-note">This article is for educational purposes only and is not investment, tax or legal advice. All household and company figures are made up for illustration.</p>
+<p class="art-note">This is a guest post, and the views in it are the author's own. This article is for educational purposes only and is not investment, tax or legal advice. All household and company figures are made up for illustration. Investing, including in private equity and private credit, involves risk, including the possible loss of the money you invest, and past performance doesn't guarantee future results.</p>
 
 `
   },
@@ -335,7 +335,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>A crypto winter is a long, cold stretch of falling prices and fading interest in crypto. Bitcoin's roughly 65% fall from its 2025 peak has put the phrase back in the headlines. Past winters lasted years, and there's no guarantee this one follows the same script. Keep crypto to money you can afford to lose, and keep the rest of your plan on track.</p>
 
-<p class="art-note">Prices are daily Coinbase closing prices published by the Federal Reserve Bank of St. Louis (FRED), as of December 7, 2026, and will change. Crypto assets are highly volatile, and you can lose all of your investment. This post is for education only and is not investment advice.</p>
+<p class="art-note">Prices are daily Coinbase closing prices published by the Federal Reserve Bank of St. Louis (FRED), as of December 7, 2026, and will change. Crypto assets are highly volatile, and you can lose all of your investment. Past performance, including how past crypto winters played out, doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "what-does-ai-bubble-mean": {
     cat:"investing",
@@ -4580,7 +4580,7 @@ function renderContact(){
 }
 
 // Legal pages: Privacy Policy, Terms of Use, Disclaimer and Disclosures
-const LEGAL_UPDATED = "December 16, 2026";
+const LEGAL_UPDATED = "December 19, 2026";
 const LEGAL = {
   privacy: { h1:"Privacy Policy", dek:"What information Rich With Reason collects, why, and the choices you have.", body:`
 <p>Rich With Reason (richwithreason.com) is owned and operated by its founder ("Rich With Reason," "we," "us"). This policy explains what information we collect when you visit the site, subscribe to The Weekly Reason or email us, and how we use it. We keep it short and plain on purpose.</p>
@@ -4655,7 +4655,7 @@ const LEGAL = {
 <p>Our calculators give estimates based on the numbers you enter and simplified assumptions, such as steady returns. Results are hypothetical, aren't guaranteed and may differ from what a bank, lender or investment actually produces.</p>
 
 <h2>Our content</h2>
-<p>The text, graphics, logo, calculators and design of Rich With Reason are owned by Rich With Reason and protected by copyright and other laws. Article photos come from Unsplash, are used under the free Unsplash License and belong to their photographers; they aren't covered by the permissions below. You're welcome to read, print and share links to our guides for your own personal, non-commercial use, and to quote a short excerpt with credit and a link back. Please don't copy, republish, sell or create derivative works from substantial parts of the site, or scrape or harvest its content, including to train AI models, without our written permission.</p>
+<p>The text, graphics, logo, calculators and design of Rich With Reason are owned by Rich With Reason and protected by copyright and other laws. Article photos come from Unsplash, are used under the free Unsplash License and belong to their photographers; they aren't covered by the permissions below. Guest posts are written by the outside author named on the post, who may own the rights to them, so the permissions below don't cover them either. You're welcome to read, print and share links to our guides for your own personal, non-commercial use, and to quote a short excerpt with credit and a link back. Please don't copy, republish, sell or create derivative works from substantial parts of the site, or scrape or harvest its content, including to train AI models, without our written permission.</p>
 <p>"Rich With Reason," "The Weekly Reason" and "Buzzword Brief" are names we use for this site and its features. Other company, product and fund names mentioned on the site belong to their owners and are used only to identify them. A mention doesn't mean that company endorses us or that we endorse it.</p>
 
 <h2>Links to other sites</h2>
@@ -4695,7 +4695,10 @@ const LEGAL = {
 <p>If that ever changes, we'll follow the Federal Trade Commission's endorsement guidelines: affiliate links and sponsored content will be clearly labeled on the page where they appear, and compensation will never change what we say about a product.</p>
 
 <h2>Views are the author's own</h2>
-<p>Rich With Reason is written by its founder. Opinions on the site are the author's own and don't represent the views of any employer or other organization.</p>
+<p>Rich With Reason is written by its founder, except guest posts. Opinions on the site are the author's own and don't represent the views of any employer or other organization.</p>
+
+<h2>Guest posts</h2>
+<p>Now and then we publish a guest post by an outside writer or organization. Guest posts are labeled "guest post" next to the author's name at the top of the page, and the author may link to their own website. A guest post reflects its author's views, not necessarily ours, and the author's description of their own background is theirs; we don't independently verify it. Guest posts get the same education-only and risk notes as the rest of the site.</p>
 
 <h2>News and sources</h2>
 <p>The Buzzword of the Day, Buzzword Briefs and trending posts explain money news in our own words and link to the original reporting or official source so you can read more. Headlines, articles and trademarks of news organizations and companies belong to their owners. We don't republish their articles.</p>
