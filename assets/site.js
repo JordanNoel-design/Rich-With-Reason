@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-19",
-  "term": "Triple witching",
-  "def": "The third Friday of March, June, September and December, when stock options, stock index options and stock index futures all expire together. Traders closing or rolling over positions often make trading unusually heavy.",
-  "why": "About $7.6 trillion in options tied to stock indexes, individual shares and ETFs were set to expire Friday, Dec. 18, the largest options expiration on record, per Citigroup data cited by Bloomberg.",
+  "date": "2026-12-20",
+  "term": "Inflation expectations",
+  "def": "How much people and businesses think prices will rise over the next year or longer. These beliefs matter because they can shape wages, spending and how the Fed sets interest rates.",
+  "why": "The University of Michigan's final December survey found consumers' year-ahead inflation expectations ticked down to 3.5% from 3.7% in November.",
   "source": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/options/articles/wall-street-faces-record-7-144200154.html"
+    "name": "University of Michigan",
+    "url": "https://www.sca.isr.umich.edu"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
