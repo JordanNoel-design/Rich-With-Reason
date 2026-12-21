@@ -168,5 +168,10 @@
     "date": "2026-12-20",
     "term": "Inflation expectations",
     "source": "https://www.sca.isr.umich.edu"
+  },
+  {
+    "date": "2026-12-21",
+    "term": "Index reconstitution",
+    "source": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
   }
 ]

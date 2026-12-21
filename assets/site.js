@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-20",
-  "term": "Inflation expectations",
-  "def": "How much people and businesses think prices will rise over the next year or longer. These beliefs matter because they can shape wages, spending and how the Fed sets interest rates.",
-  "why": "The University of Michigan's final December survey found consumers' year-ahead inflation expectations ticked down to 3.5% from 3.7% in November.",
+  "date": "2026-12-21",
+  "term": "Index reconstitution",
+  "def": "A scheduled update to the list of companies in a stock index, so it keeps matching the part of the market it tracks. Some stocks get added and others dropped, and index funds that follow it buy and sell to match.",
+  "why": "Before the market opens today, the Nasdaq-100 adds five companies and drops five; Nasdaq says more than 200 investment products with over $800 billion in assets track the index.",
   "source": {
-    "name": "University of Michigan",
-    "url": "https://www.sca.isr.umich.edu"
+    "name": "Nasdaq via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/investing/index-funds-vs-etfs-whats-the-difference/",
+  "linkText": "Related: Index funds vs. ETFs"
 };
 /* BUZZWORD:END */
 
