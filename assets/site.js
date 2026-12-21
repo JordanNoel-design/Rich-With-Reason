@@ -102,7 +102,6 @@ const ARTICLES = {
 <li>Before buying, check how the company makes money, whether customers could spend less, when its debt is due, how much growth you're paying for and how much of the stock you already own through funds</li>
 <li>Write down what would change your mind before you buy, not after the price drops</li>
 </ul></div>
-<img src="/assets/posts/earnings-doubled-stock-still-100.jpg" alt="A $100 price tag hangs from a row of taller and taller buildings. The headline asks, “Earnings doubled. Why is the stock still $100?”" width="1200" height="630" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:14px;margin:8px 0 20px">
 <p>What would you pay for a dollar of the company’s earnings five years from now?</p>
 <p>You buy a stock for $100 a share. Five years later, the company has doubled its earnings per share.</p>
 <p><strong>How much money have you made?</strong></p>
@@ -4393,9 +4392,11 @@ const TOOL_PAGES = {
 /* ============ PHOTOS ============
    One photo per article, keyed by article slug. Every photo is from Unsplash and was checked
    to be under the free Unsplash License (free for commercial use, no permission needed).
+   Exception: a guest author's own graphic, when the owner asks for it, uses { src, credit, alt } instead of an id
+   (a 1200x630 image in assets/posts/, shown uncropped).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
-  "5-questions-i-ask-before-buying-a-stock-for-the-long-term": { id: "photo-1707902665498-a202981fb5ac", alt: "Hand holding a pen over a notebook beside a calculator" },
+  "5-questions-i-ask-before-buying-a-stock-for-the-long-term": { src: "/assets/posts/earnings-doubled-stock-still-100.jpg", credit: "Graphic by Daily Wealth Mindset", alt: "Buildings growing taller beside a $100 price tag, with the headline: Earnings doubled. Why is the stock still $100?" },
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": { id: "photo-1762427354051-a9bdb181ae3b", alt: "Desk with a calculator, charts and binders" },
   "what-does-merger-mean": { id: "photo-1637094408647-0d81d08f81b5", alt: "Hands holding two puzzle pieces outdoors" },
   "what-does-crypto-winter-mean": { id: "photo-1642628324020-77c67083806b", alt: "Gold-colored coin lying on snow-covered ground" },
@@ -4447,7 +4448,7 @@ const PHOTOS = {
   "loud-budgeting-explained": { id: "photo-1634733988138-bf2c3a2a13fa", alt: "Payment terminal printing a long receipt" },
   "reader-q-should-i-pay-off-debt-or-invest-first": { id: "photo-1725258080098-727051947997", alt: "Calculator sitting on a pile of money" }
 };
-const photoUrl = (k, w, h) => `https://images.unsplash.com/${PHOTOS[k].id}?auto=format&fit=crop&w=${w}${h?`&h=${h}`:""}&q=70`;
+const photoUrl = (k, w, h) => PHOTOS[k].src || `https://images.unsplash.com/${PHOTOS[k].id}?auto=format&fit=crop&w=${w}${h?`&h=${h}`:""}&q=70`;
 
 /* ============ REDIRECTS ============
    Old article addresses that moved. tools/build-pages.mjs writes a small redirect page at each old
@@ -4471,7 +4472,7 @@ const artMeta = (t,i,off=0) => { const a = ARTICLES[slugify(t)]; return a ? [a.d
 // Photo inside a card thumbnail. If it ever fails to load, it hides itself and the topic icon shows instead.
 function photoImg(k,w,h){
   if(!PHOTOS[k]) return "";
-  return `<img class="ph" src="${photoUrl(k,w,h)}" alt="${PHOTOS[k].alt.replace(/"/g,"&quot;")}" loading="lazy" decoding="async" width="${w}" height="${h}" onerror="this.remove()">`;
+  return `<img class="ph" src="${photoUrl(k,w,h)}" alt="${PHOTOS[k].alt.replace(/"/g,"&quot;")}" loading="lazy" decoding="async" width="${w}" height="${h}"${PHOTOS[k].src?` style="object-fit:contain;background:#e6e6e6"`:""} onerror="this.remove()">`;
 }
 
 function card(c,title,i){
@@ -4597,7 +4598,7 @@ function renderArticle(c, aslug){
       <div class="art-meta"><span>By ${a.by || '<a href="/about/" rel="author" style="text-decoration:underline">Rich With Reason</a>'}</span><span>${a.date}</span>${a.updated ? `<span>Updated ${a.updated}</span>` : ""}<span>${a.read}</span></div>
     </div>
   </div>
-  ${PHOTOS[aslug]?`<figure class="art-photo"><img src="${photoUrl(aslug,1400,600)}" alt="${PHOTOS[aslug].alt.replace(/"/g,"&quot;")}" width="1400" height="600" decoding="async" fetchpriority="high" onerror="this.parentNode.remove()"><figcaption>Photo via <a href="https://unsplash.com/?utm_source=rich_with_reason&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption></figure>`:""}
+  ${PHOTOS[aslug]?`<figure class="art-photo"><img src="${photoUrl(aslug,1400,600)}" alt="${PHOTOS[aslug].alt.replace(/"/g,"&quot;")}" ${PHOTOS[aslug].src?`width="1200" height="630" style="aspect-ratio:1200/630"`:`width="1400" height="600"`} decoding="async" fetchpriority="high" onerror="this.parentNode.remove()"><figcaption>${PHOTOS[aslug].credit || `Photo via <a href="https://unsplash.com/?utm_source=rich_with_reason&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>`}</figcaption></figure>`:""}
   <article class="article">${body}</article>
   ${relatedHtml}`;
   return a.title;

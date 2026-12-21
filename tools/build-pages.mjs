@@ -98,7 +98,7 @@ const ctx = {};
 vm.runInNewContext(js.slice(0, js.indexOf("const bySlug")) + "\nthis.CATS = CATS; this.ARTICLES = ARTICLES; this.STATIC_PAGES = STATIC_PAGES; this.TOOLS = TOOLS; this.TOOL_PAGES = TOOL_PAGES; this.PHOTOS = PHOTOS; this.REDIRECTS = typeof REDIRECTS === \"undefined\" ? {} : REDIRECTS;", ctx);
 const { CATS, ARTICLES, STATIC_PAGES, TOOLS, TOOL_PAGES, PHOTOS, REDIRECTS } = ctx;
 // Article share image: its Unsplash photo cropped to 1200x630 (the size social sites expect).
-const shareImg = s => PHOTOS[s] ? `https://images.unsplash.com/${PHOTOS[s].id}?auto=format&fit=crop&w=1200&h=630&q=80` : null;
+const shareImg = s => PHOTOS[s] && PHOTOS[s].src ? SITE + PHOTOS[s].src : PHOTOS[s] ? `https://images.unsplash.com/${PHOTOS[s].id}?auto=format&fit=crop&w=1200&h=630&q=80` : null;
 const slugify = t => t.toLowerCase().replace(/&/g, " and ").replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const HOME_DESC = "Rich With Reason is a free personal finance education site with plain-English guides on budgeting, credit, investing and insurance, plus free money calculators.";
 const ORG_DESC = "Rich With Reason is a free personal finance education website. It explains personal finance, banking and credit, investing, insurance and financial freedom in plain English, with a daily Buzzword of the Day, free money calculators and The Weekly Reason newsletter.";
