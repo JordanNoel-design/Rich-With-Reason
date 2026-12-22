@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-21",
-  "term": "Index reconstitution",
-  "def": "A scheduled update to the list of companies in a stock index, so it keeps matching the part of the market it tracks. Some stocks get added and others dropped, and index funds that follow it buy and sell to match.",
-  "why": "Before the market opens today, the Nasdaq-100 adds five companies and drops five; Nasdaq says more than 200 investment products with over $800 billion in assets track the index.",
+  "date": "2026-12-22",
+  "term": "GDP (gross domestic product)",
+  "def": "The total value of all the final goods and services a country produces over a period. It is the main scorecard for whether the economy is growing or shrinking.",
+  "why": "The government's final estimate of third-quarter GDP comes out Wednesday, Dec. 23, after the last estimate showed the economy grew at a 4.3% annual rate.",
   "source": {
-    "name": "Nasdaq via Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
+    "name": "Fox Business",
+    "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally"
   },
-  "link": "/investing/index-funds-vs-etfs-whats-the-difference/",
-  "linkText": "Related: Index funds vs. ETFs"
+  "link": "/trending/",
+  "linkText": "More trending money news"
 };
 /* BUZZWORD:END */
 
