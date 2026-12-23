@@ -69,7 +69,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["5 Questions I Ask Before Buying a Stock for the Long Term","What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'Trump account' mean?","5 Questions I Ask Before Buying a Stock for the Long Term","What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -86,6 +86,64 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-trump-account-mean": {
+    cat:"investing",
+    title:"What does 'Trump account' mean?",
+    dek:"SpaceX shares just started landing in millions of kids' accounts, and 'Trump account' is the phrase everyone's searching. Here's what the account is, who gets the $1,000, the contribution and withdrawal rules, and what it means for your family.",
+    metaDesc:"What is a Trump account? Who gets the $1,000, how much you can contribute, when kids can withdraw and how it's taxed, explained in plain English.",
+    date:"Dec 23, 2026", read:"5 min read",
+    seo:"What Is a Trump Account? The $1,000 Kids' Account Explained",
+    faq:[["What is a Trump account?","A Trump account is a tax-advantaged investment account for children under 18, created by the 2025 tax law. It invests in low-cost U.S. stock index funds, and the money generally can't be withdrawn until the year the child turns 18."],["Who gets the $1,000 Trump account deposit?","U.S. citizens with valid Social Security numbers born from January 1, 2025, through December 31, 2028, can get a one-time $1,000 from the Treasury. A parent must elect it by filing Form 4547, even if the account was opened automatically."],["How much can you contribute to a Trump account?","Up to $5,000 a year for 2026 and 2027, adjusted for inflation after that. Employers can add up to $2,500 a year, which counts toward the $5,000 limit; the $1,000 pilot deposit doesn't."],["When can you withdraw money from a Trump account?","Not until the growth period ends on December 31 of the year before the child turns 18. After that, traditional IRA rules generally apply: withdrawals are taxed except for after-tax contributions, and a 10% additional tax can apply to early withdrawals unless an exception fits."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li>A <strong>Trump account</strong> is a new tax-advantaged investment account for children under 18, created by the 2025 tax law. It invests in low-cost U.S. stock index funds, and the money is locked up until the year the child turns 18.</li>
+<li>It's in the news because SpaceX and Elon Musk began putting two SpaceX shares into millions of children's accounts on December 21, 2026.</li>
+<li>Children born from 2025 through 2028 can get a one-time $1,000 from the Treasury, but a parent has to claim the account and elect the money.</li>
+</ul></div>
+
+<p>If "Trump account" kept popping up in your feed this week, here's why. On Monday, December 21, SpaceX shares started landing in children's accounts. A SpaceX notice reviewed by <a href="https://news.bloomberglaw.com/esg/musk-spacex-begin-trump-account-gift-that-could-top-20-billion" target="_blank" rel="noopener">Bloomberg</a> showed two shares worth a combined $308. A week earlier, the <a href="https://content.govdelivery.com/accounts/USTREAS/bulletins/436461b" target="_blank" rel="noopener">Treasury Department said</a> 70 million accounts had been created for eligible children.</p>
+
+<h2>What is a Trump account?</h2>
+<p>A Trump account is an investment account opened for a child and managed by a parent or guardian. Treasury describes it as a tax-advantaged account for children under 18, set up under the 2025 tax law it calls the "Working Families Tax Cuts."</p>
+<p>Think of it as a starter retirement-style account: money is invested in stocks while the child is young and can't come out until they're nearly an adult.</p>
+
+<h2>Who is eligible for a Trump account and the $1,000?</h2>
+<p>According to the <a href="https://www.irs.gov/trumpaccounts" target="_blank" rel="noopener">IRS</a>, a child can have an account if they have a valid Social Security number and don't turn 18 before the end of the year the account is set up. Starting October 1, 2026, Treasury opened accounts automatically for eligible children.</p>
+<p>The $1,000 is separate. It is a one-time deposit for U.S. citizens with valid Social Security numbers born from January 1, 2025, through December 31, 2028. It isn't automatic, even if the account was opened for you: a parent must file Form 4547 and choose the $1,000 pilot program option, through the Trump Accounts app, the Trump Accounts website or their IRS online account.</p>
+<p>A parent or guardian also has to claim the account in the official app before anyone can manage it or add money. Treasury Secretary Scott Bessent said more than 9 million accounts had been claimed, the <a href="https://www.washingtontimes.com/news/2026/dec/21/2-spacex-shares-arrive-millions-trump-accounts-children/" target="_blank" rel="noopener">Associated Press reported</a> on December 21.</p>
+
+<h2>How does a Trump account work?</h2>
+<p>The rules come from <a href="https://www.irs.gov/pub/irs-drop/n-25-68.pdf" target="_blank" rel="noopener">IRS Notice 2025-68</a>. Here are the main ones:</p>
+<ul>
+<li><strong>Contributions started July 4, 2026.</strong></li>
+<li><strong>The limit is $5,000 a year.</strong> It covers money from family, friends and the child for 2026 and 2027, with inflation adjustments after that.</li>
+<li><strong>Employers can chip in.</strong> An employer can contribute up to $2,500 a year per employee, and that counts toward the $5,000 limit.</li>
+<li><strong>Some deposits don't count against the cap.</strong> The $1,000 pilot money and broad "general contributions" from governments or 501(c)(3) charities to a whole group of children are exempt from the limit.</li>
+<li><strong>Investments are limited.</strong> Until the growth period ends, the money generally has to sit in a mutual fund or ETF that tracks the S&P 500 or another index of mostly U.S. companies, uses no leverage and charges no more than 0.1% a year in fees. If you're new to these, here's <a href="/investing/index-funds-vs-etfs-whats-the-difference/">how index funds and ETFs differ</a>.</li>
+</ul>
+<p>Donated company stock, like the SpaceX shares, is a newer twist. Treasury rules issued September 30 allowed share donations, which typically must be held at least five years, AP reported. Treasury acknowledged such gifts add "increased portfolio concentration" risk, according to AP.</p>
+
+<h2>When can money be withdrawn from a Trump account?</h2>
+<p>Not for a long time. The "growth period" runs until the end of the calendar year before the child turns 18. In the IRS's example, a child born October 1, 2025, has a growth period that ends December 31, 2042. Until then, withdrawals generally aren't allowed, even for hardship. Narrow exceptions include rollovers.</p>
+<p>After the growth period, the account generally follows traditional IRA rules. That means withdrawals are taxed, except for the part that came from after-tax money, and a 10% additional tax can apply to early withdrawals unless an exception fits. Our guide to <a href="/investing/roth-ira-vs-traditional-ira-simply-explained/">Roth vs. traditional IRAs</a> explains how those rules work.</p>
+
+<h2>Are Trump accounts taxable?</h2>
+<p>Contributions aren't tax-deductible, so families don't get a tax break when they put money in. The trade-off is that investment growth isn't taxed while it stays in the account. Money a parent or the child puts in counts as "basis," which isn't taxed again when it comes out. The $1,000 pilot deposit, employer money and general contributions don't create basis, so they are taxed when withdrawn, along with the earnings.</p>
+
+<h2>What it means for your family</h2>
+<ul>
+<li><strong>Claim the free money first.</strong> If your child was born from 2025 through 2028, claiming the account and electing the $1,000 costs nothing.</li>
+<li><strong>Time does the heavy lifting.</strong> Money invested at birth can compound for about 17 years before the growth period ends. Try our <a href="/compound-calculator/">compound interest calculator</a> to see how small deposits can add up, and keep in mind that stock returns aren't guaranteed.</li>
+<li><strong>Know the trade-offs.</strong> The money is locked up for years and later taxed like a traditional IRA, so it isn't a substitute for an <a href="/personal-finance/how-much-should-be-in-your-emergency-fund/">emergency fund</a> or near-term savings.</li>
+<li><strong>Watch for changes.</strong> Check <a href="https://www.irs.gov/trumpaccounts" target="_blank" rel="noopener">IRS.gov</a> for the latest guidance before you act.</li>
+</ul>
+
+<h2>The takeaway</h2>
+<p>A Trump account is a long-term, low-cost index fund account for kids, with a possible $1,000 head start for children born from 2025 through 2028. If you have an eligible child, the first step is simply claiming the account.</p>
+
+<p class="art-note">Figures and rules cited are from the IRS, the U.S. Treasury and news reports as of December 23, 2026, and will change. Contribution limits are adjusted for inflation after 2027. Investing involves risk, including possible loss of principal. This post is for education only and is not investment advice.</p>
+`},
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": {
     cat:"investing",
     title:"5 Questions I Ask Before Buying a Stock for the Long Term",
@@ -4012,6 +4070,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-trump-account-mean": ["roth-ira-vs-traditional-ira-simply-explained","index-funds-vs-etfs-whats-the-difference","how-to-build-a-three-fund-portfolio","compound"],
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": ["index-funds-vs-etfs-whats-the-difference","how-to-build-a-three-fund-portfolio","how-to-start-investing-with-100","compound"],
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": ["what-does-merger-mean","what-happens-when-the-fed-raises-interest-rates","how-much-should-be-in-your-emergency-fund","compound"],
   "what-does-merger-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","how-to-build-a-three-fund-portfolio","what-is-a-stock-market-correction-and-should-you-worry","compound"],
@@ -4396,6 +4455,7 @@ const TOOL_PAGES = {
    (a 1200x630 image in assets/posts/, shown uncropped).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-trump-account-mean": { id: "photo-1574607383476-f517f260d30b", alt: "A child's hands holding a few coins" },
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": { src: "/assets/posts/earnings-doubled-stock-still-100.jpg", credit: "Graphic by Daily Wealth Mindset", alt: "Buildings growing taller beside a $100 price tag, with the headline: Earnings doubled. Why is the stock still $100?" },
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": { id: "photo-1762427354051-a9bdb181ae3b", alt: "Desk with a calculator, charts and binders" },
   "what-does-merger-mean": { id: "photo-1637094408647-0d81d08f81b5", alt: "Hands holding two puzzle pieces outdoors" },
