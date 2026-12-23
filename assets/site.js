@@ -89,7 +89,7 @@ const ARTICLES = {
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": {
     cat:"investing",
     title:"5 Questions I Ask Before Buying a Stock for the Long Term",
-    by:'<a href="https://dailywealthmindset.com/?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=five_stock_questions&amp;utm_content=byline" target="_blank" rel="noopener" style="text-decoration:underline">Daily Wealth Mindset</a> (guest post)',
+    by:'<a href="https://dailywealthmindset.com/?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=five_stock_questions&amp;utm_content=byline" target="_blank" rel="noopener nofollow" style="text-decoration:underline">Daily Wealth Mindset</a> (guest post)',
     byName:"Daily Wealth Mindset", byUrl:"https://dailywealthmindset.com/",
     dek:"You buy a stock for $100 and the company doubles its earnings. Five years later, the stock could still be $100. Five questions to ask before you buy.",
     metaDesc:"What should you check before buying a stock? A guest post walks through 5 questions on earnings, customers, debt, P/E and what you already own.",
@@ -108,14 +108,14 @@ const ARTICLES = {
 <p>You could still be sitting on a $100 stock.</p>
 <p>That’s one of the tougher parts of long-term investing. You can spend hours researching a company, get the most important part of your research right and still wonder if you would’ve been better off buying an index fund.</p>
 <p>I’ll come back to that $100. Here are the five questions I ask before I buy a stock. I can usually answer the first without opening a financial statement.</p>
-<p>Want my next stock breakdown in your inbox? <strong><a href="https://dailywealthmindset.com/?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=five_stock_questions&amp;utm_content=opening_cta" target="_blank" rel="noopener">Subscribe to Daily Wealth Mindset for free</a>.</strong></p>
+<p>Want my next stock breakdown in your inbox? <strong><a href="https://dailywealthmindset.com/?utm_source=richwithreason&amp;utm_medium=referral&amp;utm_campaign=five_stock_questions&amp;utm_content=opening_cta" target="_blank" rel="noopener nofollow">Subscribe to Daily Wealth Mindset for free</a>.</strong></p>
 <h2>1. How does the company make money?</h2>
 <p>If my water heater breaks tonight, I’m probably going to Google “emergency plumber near me.” I won’t pay Google a dime. A plumber might.</p>
 <p>Suppose a local plumber pays $12 every time somebody clicks his ad. If it takes ten clicks to book a job, he’s spending $120 to get a customer. If it takes twenty, he’s spending $240.</p>
 <p>Now imagine Google makes it easier for me to see who’s actually available tonight. People who need help right away can skip the ads for businesses that are closed. Now it takes six clicks to book a job at $15 a click.</p>
 <p>His cost to book a job just fell to $90. Google earns more for each click. I get hot water.</p>
 <p>That’s the kind of detail I’m interested in when I look at Alphabet (GOOGL), Google’s parent company. If I’m going to own part of the business, I want to know why the person paying the bill would keep coming back.</p>
-<p>When I looked at <a href="https://dailywealthmindset.com/p/sergey-brin-google-ai-alphabet-stock" target="_blank" rel="noopener">how Google could make money from AI answers</a>, I started with two numbers in Alphabet’s quarterly filing. In the third quarter of 2026, paid clicks on Google Search and related properties rose 8% from a year earlier. The average price per click rose 4%.</p>
+<p>When I looked at <a href="https://dailywealthmindset.com/p/sergey-brin-google-ai-alphabet-stock" target="_blank" rel="noopener nofollow">how Google could make money from AI answers</a>, I started with two numbers in Alphabet’s quarterly filing. In the third quarter of 2026, paid clicks on Google Search and related properties rose 8% from a year earlier. The average price per click rose 4%.</p>
 <p>Those figures cover several products. They can’t tell me whether the plumber booked the job. But now I know who I’d like to talk to next. I’d learn a lot from a plumber who could show me what it cost him to land a customer a year ago and what it costs him today.</p>
 <h2>2. Could a loyal customer end up spending less?</h2>
 <p>If you asked a room full of designers whether they’d give up Photoshop, I’d bet quite a few would tell you they’d rather keep it.</p>
@@ -129,7 +129,7 @@ const ARTICLES = {
 <img src="/assets/posts/software-bill-shrinks-at-renewal.jpg" alt="Ten licenses at $50 each cost $500 a month. At renewal, eight licenses at $60 each cost $480 a month." width="1200" height="630" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:14px;margin:8px 0 20px">
 <p>A 20% price increase still leaves the software company collecting $20 less each month.</p>
 <p>Of course, if you’ve been turning down work for six months, those same tools might finally let you say yes to a few new clients. You could fill both openings, hire two more designers and find yourself paying for twelve licenses.</p>
-<p>That’s where my research into <a href="https://dailywealthmindset.com/p/adobe-stock-earnings-ai-competitive-moat" target="_blank" rel="noopener">Adobe’s competitive advantage</a> took me. I still care how difficult it would be for a customer to switch. I also want to know what happens to spending when a customer decides to stay.</p>
+<p>That’s where my research into <a href="https://dailywealthmindset.com/p/adobe-stock-earnings-ai-competitive-moat" target="_blank" rel="noopener nofollow">Adobe’s competitive advantage</a> took me. I still care how difficult it would be for a customer to switch. I also want to know what happens to spending when a customer decides to stay.</p>
 <p>Adobe’s Creativity subscription revenue grew 6% year over year in the fourth quarter of its 2026 fiscal year. I’d like to know how much of that growth came from existing customers increasing their budgets and how much came from new ones.</p>
 <p>If you use a product at work, you might already have a head start on this question. Who decides what your company pays for it? What would make them approve a bigger budget next year?</p>
 <h2>3. When does the company have to pay back its debt?</h2>
@@ -139,7 +139,7 @@ const ARTICLES = {
 <p>If you’ve ever had a fixed-rate mortgage, you already understand why the date matters. When <a href="/trending/what-happens-when-the-fed-raises-interest-rates/">the Federal Reserve raises interest rates</a>, the rate on your existing fixed-rate mortgage stays put. Start shopping for another house and you might find yourself doing some very different math.</p>
 <p>Costco pays $30 million a year in interest on that $1 billion. Suppose it borrows the same amount again at 5% when the debt comes due. Its annual interest bill on that borrowing would climb to $50 million.</p>
 <p>That’s an extra $20 million a year, even if the company sells exactly as many groceries and renews exactly as many memberships.</p>
-<p>When I <a href="https://dailywealthmindset.com/p/how-to-invest-when-interest-rates-rise" target="_blank" rel="noopener">compared Costco’s borrowing options</a>, I got more interested in a different possibility. What if Costco just paid it off?</p>
+<p>When I <a href="https://dailywealthmindset.com/p/how-to-invest-when-interest-rates-rise" target="_blank" rel="noopener nofollow">compared Costco’s borrowing options</a>, I got more interested in a different possibility. What if Costco just paid it off?</p>
 <p>Paying it off would save $50 million a year in interest compared with refinancing at 5%. I’d also like to know what Costco could do with that $1 billion if it kept the cash. How many new warehouses could it open? What could those locations earn over the next ten years?</p>
 <p>The 5% rate is an example. Costco has other choices, including paying off part of the debt and borrowing the rest.</p>
 <p>You can do this exercise with a company on your own watchlist. Open its latest annual report and search for “long-term debt.” Find the next big payment, the interest rate and the date it’s due. Then check the latest quarterly report to see if anything has changed.</p>
@@ -158,7 +158,7 @@ const ARTICLES = {
 <p>So why would somebody pay half as much for a dollar of earnings five years from now?</p>
 <p>Think back to that crowded Costco parking lot. Say a retailer has 50 stores and a long list of towns eager to get one. Five years later, it has 100 stores. To double again, it may need to put a second store in towns where it already does business.</p>
 <p>How many shoppers at the new store would’ve driven across town to the old one anyway?</p>
-<p>I had a similar question when I <a href="https://dailywealthmindset.com/p/nvidia-valuation-jensen-huang" target="_blank" rel="noopener">looked at Nvidia’s valuation</a>. I wanted to know what would convince a customer who bought chips for one data center to build another. How often was the equipment in use? What did customers pay to use it? Did the owner make enough to justify a second order?</p>
+<p>I had a similar question when I <a href="https://dailywealthmindset.com/p/nvidia-valuation-jensen-huang" target="_blank" rel="noopener nofollow">looked at Nvidia’s valuation</a>. I wanted to know what would convince a customer who bought chips for one data center to build another. How often was the equipment in use? What did customers pay to use it? Did the owner make enough to justify a second order?</p>
 <p>The $100 stock is fictional. With Nvidia (NVDA), or any business I expect to grow quickly, I want to understand where the next few years of growth might come from.</p>
 <p>Then I run the numbers again at a lower P/E. If the investment only looks appealing when the next buyer is every bit as excited as I am today, I’m happy to wait.</p>
 <h2>5. How much of this stock do I already own?</h2>
@@ -169,7 +169,7 @@ const ARTICLES = {
 <p><strong>Your first direct purchase would’ve more than doubled your exposure.</strong></p>
 <img src="/assets/posts/procter-gamble-in-schd.jpg" alt="Of the $989 in P&amp;G, about $489 comes from a $10,000 SCHD holding at the December 15, 2026 weight of 4.89%. Another $500 comes from P&amp;G shares bought directly." width="1200" height="630" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:14px;margin:8px 0 20px">
 <p>In this example, nearly half the P&amp;G investment was already in the fund.</p>
-<p>Something caught my eye when I <a href="https://dailywealthmindset.com/p/schd-4-percent-cap" target="_blank" rel="noopener">reviewed SCHD’s holdings</a>. The index the fund follows has a 4% limit on individual stocks. How could P&amp;G be above it?</p>
+<p>Something caught my eye when I <a href="https://dailywealthmindset.com/p/schd-4-percent-cap" target="_blank" rel="noopener nofollow">reviewed SCHD’s holdings</a>. The index the fund follows has a 4% limit on individual stocks. How could P&amp;G be above it?</p>
 <p>The index applies that limit when it resets the weights. Prices keep moving afterward. A company can become a bigger piece of the fund without anyone buying another share.</p>
 <p>That’s why I’d pull up the fund’s latest list of holdings. Multiply the percentage next to the stock by the amount you have in the fund. Do that for each fund that owns it, then add the current value of the shares you hold directly.</p>
 <p>I might be perfectly happy doubling my exposure to P&amp;G. I’d just like to know I’m making that decision.</p>
@@ -180,7 +180,7 @@ const ARTICLES = {
 <p>Now imagine the stock drops 20% tomorrow. You’ve got something to go back to besides the price you paid.</p>
 <p>Is the thing you were worried about actually happening? Or do you have a chance to buy the same business you liked yesterday for less money?</p>
 <p>I’d rather spend a few minutes answering that question today than five years wondering why I paid that $100.</p>
-<p><a href="https://dailywealthmindset.com/" target="_blank" rel="noopener">Daily Wealth Mindset</a> is a free newsletter about long-term investing, everyday money habits and building more freedom into your week.</p>
+<p><a href="https://dailywealthmindset.com/" target="_blank" rel="noopener nofollow">Daily Wealth Mindset</a> is a free newsletter about long-term investing, everyday money habits and building more freedom into your week.</p>
 <p class="art-note">This is a guest post, and the views in it are the author's own. It's part of an article exchange in which Daily Wealth Mindset and Rich With Reason each wrote an article for the other's site. This article is for educational purposes only and is not investment advice. The $100 stock, plumber, design agency and 5% refinancing rate are made-up examples. Company and fund figures are from Alphabet, Adobe, Costco and Schwab as of the dates shown and will change. Investing involves risk, including loss of principal. Past performance doesn't guarantee future results.</p>
 `
   },
@@ -4682,7 +4682,7 @@ function renderContact(){
 }
 
 // Legal pages: Privacy Policy, Terms of Use, Disclaimer and Disclosures
-const LEGAL_UPDATED = "December 19, 2026";
+const LEGAL_UPDATED = "December 23, 2026";
 const LEGAL = {
   privacy: { h1:"Privacy Policy", dek:"What information Rich With Reason collects, why, and the choices you have.", body:`
 <p>Rich With Reason (richwithreason.com) is owned and operated by its founder ("Rich With Reason," "we," "us"). This policy explains what information we collect when you visit the site, subscribe to The Weekly Reason or email us, and how we use it. We keep it short and plain on purpose.</p>
@@ -4693,7 +4693,7 @@ const LEGAL = {
 <li><strong>Emails you send us.</strong> If you write to us, we receive your email address, your message and anything else you choose to include.</li>
 <li><strong>Usage data.</strong> We use Google Analytics (loaded through Google Tag Manager) to understand how the site is used. It uses cookies and similar technology to collect information such as the pages you view, which calculators you use, how you arrived at the site, your device and browser type, and your approximate location (city or region level). Google processes your IP address to provide this service.</li>
 <li><strong>Newsletter activity.</strong> Like most email newsletters, The Weekly Reason is sent through Wix, which can record whether an email was opened and which links were clicked. We use this only to see which topics are useful.</li>
-<li><strong>Photos.</strong> Article photos load from Unsplash (images.unsplash.com), which receives your IP address and basic browser details when an image loads, like any website you visit.</li>
+<li><strong>Photos.</strong> Most article photos load from Unsplash (images.unsplash.com), which receives your IP address and basic browser details when an image loads, like any website you visit. A few graphics, such as those supplied by guest authors, are hosted with the site itself.</li>
 <li><strong>Server logs.</strong> Our hosting provider, GitHub Pages, may log your IP address and basic request details for security and to keep the site running.</li>
 <li><strong>Browser storage.</strong> To send your newsletter signup, the site stores a short-lived visitor token from our email provider, Wix, in your browser's local storage. The calculators also keep the numbers you entered in your browser's session storage for a moment when you move from one calculator to another, so they can be filled in for you; that data stays in your browser and is cleared when you close the tab. Neither is used to track you across other sites.</li>
 </ul>
@@ -4757,7 +4757,7 @@ const LEGAL = {
 <p>Our calculators give estimates based on the numbers you enter and simplified assumptions, such as steady returns. Results are hypothetical, aren't guaranteed and may differ from what a bank, lender or investment actually produces.</p>
 
 <h2>Our content</h2>
-<p>The text, graphics, logo, calculators and design of Rich With Reason are owned by Rich With Reason and protected by copyright and other laws. Article photos come from Unsplash, are used under the free Unsplash License and belong to their photographers; they aren't covered by the permissions below. Guest posts are written by the outside author named on the post, who may own the rights to them, so the permissions below don't cover them either. You're welcome to read, print and share links to our guides for your own personal, non-commercial use, and to quote a short excerpt with credit and a link back. Please don't copy, republish, sell or create derivative works from substantial parts of the site, or scrape or harvest its content, including to train AI models, without our written permission.</p>
+<p>The text, graphics, logo, calculators and design of Rich With Reason are owned by Rich With Reason and protected by copyright and other laws. Most article photos come from Unsplash, are used under the free Unsplash License and belong to their photographers; they aren't covered by the permissions below. Guest posts, including any graphics the guest author supplied, are by the outside author named on the post, who may own the rights to them, so the permissions below don't cover them either. You're welcome to read, print and share links to our guides for your own personal, non-commercial use, and to quote a short excerpt with credit and a link back. Please don't copy, republish, sell or create derivative works from substantial parts of the site, or scrape or harvest its content, including to train AI models, without our written permission.</p>
 <p>"Rich With Reason," "The Weekly Reason" and "Buzzword Brief" are names we use for this site and its features. Other company, product and fund names mentioned on the site belong to their owners and are used only to identify them. A mention doesn't mean that company endorses us or that we endorse it.</p>
 
 <h2>Links to other sites</h2>
