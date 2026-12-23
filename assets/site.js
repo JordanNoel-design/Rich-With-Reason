@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-22",
-  "term": "GDP (gross domestic product)",
-  "def": "The total value of all the final goods and services a country produces over a period. It is the main scorecard for whether the economy is growing or shrinking.",
-  "why": "The government's final estimate of third-quarter GDP comes out Wednesday, Dec. 23, after the last estimate showed the economy grew at a 4.3% annual rate.",
+  "date": "2026-12-23",
+  "term": "Credit rating",
+  "def": "A grade from an agency like S&P, Moody's or Fitch on how likely a company or government is to pay back what it borrows. A higher rating means less risk of default; a downgrade means the agency sees more risk.",
+  "why": "S&P Global Ratings cut Nvidia's long-term credit rating one notch to AA- from AA on Tuesday, citing management oversight failures, and kept a negative outlook.",
   "source": {
-    "name": "Fox Business",
-    "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally"
+    "name": "Reuters via MarketScreener",
+    "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
