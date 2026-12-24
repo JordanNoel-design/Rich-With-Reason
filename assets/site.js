@@ -3,13 +3,13 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-23",
-  "term": "Credit rating",
-  "def": "A grade from an agency like S&P, Moody's or Fitch on how likely a company or government is to pay back what it borrows. A higher rating means less risk of default; a downgrade means the agency sees more risk.",
-  "why": "S&P Global Ratings cut Nvidia's long-term credit rating one notch to AA- from AA on Tuesday, citing management oversight failures, and kept a negative outlook.",
+  "date": "2026-12-24",
+  "term": "Trade truce",
+  "def": "A temporary deal between countries to hold off on new tariffs and other trade restrictions for a set time, so they can keep negotiating instead of escalating a trade fight.",
+  "why": "Treasury Secretary Scott Bessent said Wednesday the US and China agreed to extend their trade truce six months, through July 10, 2027; the old deal was set to expire Jan. 10.",
   "source": {
-    "name": "Reuters via MarketScreener",
-    "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
   },
   "link": "/trending/",
   "linkText": "More trending money news"
