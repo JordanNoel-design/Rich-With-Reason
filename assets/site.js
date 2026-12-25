@@ -69,7 +69,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["5 Questions I Ask Before Buying a Stock for the Long Term","What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'lockup expiration' mean?","5 Questions I Ask Before Buying a Stock for the Long Term","What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -86,6 +86,69 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-lockup-expiration-mean": {
+    cat:"investing",
+    title:"What does 'lockup expiration' mean?",
+    dek:"Insiders at newly public companies can't sell their shares right away. Here's what a lockup period is, what happens when it expires, what the research says about stock prices, and what it means for your money.",
+    metaDesc:"What is a lockup period, and what happens when it expires? How IPO lockups work, what research says about the stock price and what it means for you.",
+    date:"Dec 25, 2026", read:"5 min read",
+    seo:"What Is a Lockup Period? IPO Lockup Expiration Explained",
+    faq:[["What is a lockup period?", "A lockup period is a set time after an IPO when company insiders, such as founders, employees and early investors, agree not to sell their shares. The agreement is usually signed with the IPO underwriter before the company goes public."], ["How long is a lockup period?", "Most lockups last 180 days, according to the SEC. Some also limit how many shares can be sold within a given period, and some companies release insider shares in stages."], ["What happens when a lockup period expires?", "Insiders become free to sell their shares, which can add supply to the market. A study of 1,948 lockups published in the Journal of Finance in 2001 found an average three-day abnormal return of about -1.5% around expiration and a permanent 40% increase in trading volume."], ["Is a lockup period required by law?", "Federal law doesn't require one, but a company that has a lockup must disclose its terms in its registration documents, including the prospectus. Some states require lockups under their blue-sky laws, according to the SEC."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li>A <strong>lockup</strong> is a promise by company insiders not to sell their shares for a set time after an IPO. Most last 180 days, according to the <a href="https://www.sec.gov/answers/lockup.htm" target="_blank" rel="noopener">SEC</a>.</li>
+<li>A <strong>lockup expiration</strong> is the day that promise ends and those shares can be sold on the open market.</li>
+<li>It's in the news because Anthropic, which went public in November, is releasing its insiders' shares in stages, with the next release scheduled for January 5, 2027, <a href="https://pro.thestreet.com/stock-market-today/companies-are-issuing-stock-at-the-fastest-pace-since-1993-the-last-two-times-the-sp-500-went-nowhere-for-a-year" target="_blank" rel="noopener">TheStreet reported</a>.</li>
+</ul></div>
+
+<p>If you've seen "lockup expiration" all over the market headlines this month, it's because a very large new stock is working through one. Up to 303 million Anthropic shares, about 2.2% of the stock, became eligible for sale by December 15, <a href="https://whbl.com/2026/12/14/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo/" target="_blank" rel="noopener">Reuters reported</a>, citing company filings and LSEG data. More releases follow in stages through November 2027. Here's what it means and why it can move a stock.</p>
+
+<h2>What is a lockup period?</h2>
+<p>When a private company goes public, its early owners usually already hold most of its shares. That group includes founders, employees, their friends and family, and venture capital investors. A lockup agreement, signed with the underwriter before the IPO, bars those insiders from selling for a set period so their shares don't flood the market right away, the <a href="https://www.sec.gov/answers/lockup.htm" target="_blank" rel="noopener">SEC explains</a>.</p>
+<ul>
+<li><strong>How long it lasts:</strong> most lockups run 180 days, and some also limit how many shares can be sold within a given period.</li>
+<li><strong>Is it the law?</strong> Federal law doesn't require a lockup. But if a company has one, U.S. securities laws require it to disclose the terms in its registration documents, including the prospectus. Some states require lockups under their "blue-sky" laws.</li>
+<li><strong>Where to find the date:</strong> the company's prospectus, which you can look up for free in the SEC's EDGAR database, according to <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/initial-public-offerings-lockup-agreements" target="_blank" rel="noopener">Investor.gov</a>.</li>
+</ul>
+
+<h2>What happens when a lockup period expires?</h2>
+<p>On the expiration date, the locked-up shares become eligible to trade. That doesn't mean they all get sold. Each insider decides whether to sell, hold or sell gradually.</p>
+<p>The worry is simple supply and demand. A stock that trades with a relatively small number of shares available can suddenly face a much larger pool of potential sellers. Investor.gov notes that a stock's price may fall in anticipation of insiders selling once the lockup ends.</p>
+<p>Some companies, including Anthropic, use a staggered schedule instead of one big date. Insiders can sell a slice of their holdings at each step, which spreads the new supply over months. Reuters reported that Anthropic's largest shareholders, including its co-founders, stay locked up until late 2027.</p>
+
+<h2>Do stocks go down after a lockup expires?</h2>
+<p>On average, research says there's a small dip, not a crash.</p>
+<ul>
+<li><strong>A study of 1,948 lockups</strong> by Laura Field and Gordon Hanka, published in the <a href="https://ideas.repec.org/a/bla/jfinan/v56y2001i2p471-500.html" target="_blank" rel="noopener">Journal of Finance in 2001</a>, found a three-day abnormal return of about -1.5% around expiration. "Abnormal" means compared with what the stock would normally be expected to do.</li>
+<li><strong>Trading volume jumps.</strong> The same study found a permanent 40% increase in average trading volume after lockups ended.</li>
+<li><strong>Venture-backed companies see bigger effects.</strong> Field and Hanka found both the price drop and the volume increase were much larger when venture capital firms backed the company.</li>
+<li><strong>Other research agrees.</strong> A <a href="https://archive.nyu.edu/bitstream/2451/27072/2/wpa99054.pdf" target="_blank" rel="noopener">study by Eli Ofek and Matthew Richardson</a> of NYU, which looked mainly at IPOs from 1996 to 1998, found a 1% to 3% drop in the stock price and a 40% increase in volume.</li>
+</ul>
+<p>Those are averages. A single stock can move much more around its own unlock, depending on earnings, the wider market and how many insiders sell.</p>
+
+<h2>Why do companies have lockup periods?</h2>
+<p>The main goal, according to the <a href="https://www.sec.gov/answers/lockup.htm" target="_blank" rel="noopener">SEC</a>, is to keep insiders' shares from hitting the market too soon after the offering. That gives a new stock time to find its footing with buyers, and it shows new investors that the people who know the business best aren't selling on day one. For insiders, the lockup is part of the trade-off of going public: their shares become easy to sell, just not right away.</p>
+
+<h2>What it means for everyday investors</h2>
+<ul>
+<li><strong>Check the calendar before you buy a new stock.</strong> If you're thinking about a recent IPO, look up when its lockups end. Here's <a href="/trending/how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price/">how an IPO works and who gets the IPO price</a>.</li>
+<li><strong>Don't read too much into one day.</strong> A dip on an unlock date often reflects new supply, not a change in the business.</li>
+<li><strong>You may already own it.</strong> Big IPO stocks can join major indexes quickly. Reuters reported Anthropic was set to join the Nasdaq-100 under fast-track rules, so many index fund owners hold a small slice. A diversified mix, like a <a href="/investing/how-to-build-a-three-fund-portfolio/">three-fund portfolio</a>, keeps any one stock's swings in proportion.</li>
+<li><strong>If you work at a company that just went public,</strong> plan before your own lockup ends. Think about taxes, how much of your wealth sits in one stock, and whether selling gradually, the mirror image of <a href="/investing/dollar-cost-averaging-explained/">dollar-cost averaging</a>, fits your goals.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Prospectus:</strong> the official document a company files with the SEC that describes its business, risks and IPO terms, including any lockup.</li>
+<li><strong>Float:</strong> the number of a company's shares that are actually available to trade.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>A lockup expiration is the day insiders are first allowed to sell shares they've held since before an IPO. Research shows the average stock dips slightly and trades more heavily around that date, but no stock is guaranteed to fall. If you own or are eyeing a newly public company, know its unlock dates, keep your position sized sensibly, and stick to your long-term plan.</p>
+
+<p class="art-note">Figures cited are from the SEC, Investor.gov, published academic research and news reports as of December 25, 2026. Lockup schedules and share counts can change; check the company's prospectus on SEC EDGAR for the official terms. Investing involves risk, including possible loss of principal. This post is for education only and is not investment advice.</p>
+`},
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": {
     cat:"investing",
     title:"5 Questions I Ask Before Buying a Stock for the Long Term",
@@ -4012,6 +4075,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-lockup-expiration-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","what-does-circular-financing-mean","how-to-build-a-three-fund-portfolio","compound"],
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": ["index-funds-vs-etfs-whats-the-difference","how-to-build-a-three-fund-portfolio","how-to-start-investing-with-100","compound"],
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": ["what-does-merger-mean","what-happens-when-the-fed-raises-interest-rates","how-much-should-be-in-your-emergency-fund","compound"],
   "what-does-merger-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","how-to-build-a-three-fund-portfolio","what-is-a-stock-market-correction-and-should-you-worry","compound"],
@@ -4396,6 +4460,7 @@ const TOOL_PAGES = {
    (a 1200x630 image in assets/posts/, shown uncropped).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-lockup-expiration-mean": { id: "photo-1643810064714-7c80c7bf68e8", alt: "Hourglass with sand on a black background" },
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": { src: "/assets/posts/earnings-doubled-stock-still-100.jpg", credit: "Graphic by Daily Wealth Mindset", alt: "Buildings growing taller beside a $100 price tag, with the headline: Earnings doubled. Why is the stock still $100?" },
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": { id: "photo-1762427354051-a9bdb181ae3b", alt: "Desk with a calculator, charts and binders" },
   "what-does-merger-mean": { id: "photo-1637094408647-0d81d08f81b5", alt: "Hands holding two puzzle pieces outdoors" },
