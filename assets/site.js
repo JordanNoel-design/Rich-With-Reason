@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-24",
-  "term": "Trade truce",
-  "def": "A temporary deal between countries to hold off on new tariffs and other trade restrictions for a set time, so they can keep negotiating instead of escalating a trade fight.",
-  "why": "Treasury Secretary Scott Bessent said Wednesday the US and China agreed to extend their trade truce six months, through July 10, 2027; the old deal was set to expire Jan. 10.",
+  "date": "2026-12-25",
+  "term": "Jobless claims",
+  "def": "Jobless claims are the weekly count of people filing for unemployment benefits for the first time. Fewer claims usually means fewer layoffs, so economists watch it as an early read on the job market.",
+  "why": "The Labor Department said Dec. 23 that initial jobless claims held at 181,000 in the week ending Dec. 19, and the four-week average fell to 184,500.",
   "source": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+    "name": "U.S. Department of Labor",
+    "url": "https://www.dol.gov/ui/data.pdf"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/trending/what-the-latest-jobs-report-means-for-your-wallet/",
+  "linkText": "Related: What the latest jobs report means for your wallet"
 };
 /* BUZZWORD:END */
 

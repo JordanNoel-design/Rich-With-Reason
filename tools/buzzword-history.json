@@ -188,5 +188,10 @@
     "date": "2026-12-24",
     "term": "Trade truce",
     "source": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+  },
+  {
+    "date": "2026-12-25",
+    "term": "Jobless claims",
+    "source": "https://www.dol.gov/ui/data.pdf"
   }
 ]
