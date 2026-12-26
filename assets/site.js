@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-25",
-  "term": "Jobless claims",
-  "def": "Jobless claims are the weekly count of people filing for unemployment benefits for the first time. Fewer claims usually means fewer layoffs, so economists watch it as an early read on the job market.",
-  "why": "The Labor Department said Dec. 23 that initial jobless claims held at 181,000 in the week ending Dec. 19, and the four-week average fell to 184,500.",
+  "date": "2026-12-26",
+  "term": "Mortgage rate",
+  "def": "The interest rate a lender charges on a home loan. A higher rate means a bigger monthly payment and more interest paid over time; a fixed rate stays the same for the life of the loan.",
+  "why": "Freddie Mac said the average 30-year fixed mortgage rate rose to 7.21% as of Dec. 24, 2026, up from 7.15% a week earlier and 6.18% a year ago.",
   "source": {
-    "name": "U.S. Department of Labor",
-    "url": "https://www.dol.gov/ui/data.pdf"
+    "name": "Freddie Mac",
+    "url": "https://www.freddiemac.com/pmms"
   },
-  "link": "/trending/what-the-latest-jobs-report-means-for-your-wallet/",
-  "linkText": "Related: What the latest jobs report means for your wallet"
+  "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
+  "linkText": "Related: What happens when the Fed raises rates"
 };
 /* BUZZWORD:END */
 

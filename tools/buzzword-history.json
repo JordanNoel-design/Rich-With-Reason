@@ -193,5 +193,10 @@
     "date": "2026-12-25",
     "term": "Jobless claims",
     "source": "https://www.dol.gov/ui/data.pdf"
+  },
+  {
+    "date": "2026-12-26",
+    "term": "Mortgage rate",
+    "source": "https://www.freddiemac.com/pmms"
   }
 ]
