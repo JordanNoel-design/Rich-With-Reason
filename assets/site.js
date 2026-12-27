@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-26",
-  "term": "Mortgage rate",
-  "def": "The interest rate a lender charges on a home loan. A higher rate means a bigger monthly payment and more interest paid over time; a fixed rate stays the same for the life of the loan.",
-  "why": "Freddie Mac said the average 30-year fixed mortgage rate rose to 7.21% as of Dec. 24, 2026, up from 7.15% a week earlier and 6.18% a year ago.",
+  "date": "2026-12-27",
+  "term": "Tax-loss harvesting",
+  "def": "Selling an investment for less than you paid to lock in a loss that can cancel out taxes on your gains. If losses top gains, up to $3,000 a year ($1,500 if married filing separately) can reduce your other income.",
+  "why": "Investors are rushing to sell losing stocks before Dec. 31, Bloomberg reports; Wealthfront realized $93.8 million in client losses through Dec. 21, versus a 2026 monthly average of $47 million.",
   "source": {
-    "name": "Freddie Mac",
-    "url": "https://www.freddiemac.com/pmms"
+    "name": "Bloomberg News (via Financial Advisor)",
+    "url": "https://www.fa-mag.com/news/hunting-tax-savings--investors-rush-to-sell-tech-stocks-at-a-loss-before-year-end-89685.html"
   },
-  "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
-  "linkText": "Related: What happens when the Fed raises rates"
+  "link": "/trending/",
+  "linkText": "More trending money news"
 };
 /* BUZZWORD:END */
 
