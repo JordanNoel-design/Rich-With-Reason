@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-27",
-  "term": "Tax-loss harvesting",
-  "def": "Selling an investment for less than you paid to lock in a loss that can cancel out taxes on your gains. If losses top gains, up to $3,000 a year ($1,500 if married filing separately) can reduce your other income.",
-  "why": "Investors are rushing to sell losing stocks before Dec. 31, Bloomberg reports; Wealthfront realized $93.8 million in client losses through Dec. 21, versus a 2026 monthly average of $47 million.",
+  "date": "2026-12-28",
+  "term": "Required minimum distribution (RMD)",
+  "def": "The smallest amount the IRS says you must withdraw each year from most retirement accounts, like traditional IRAs and 401(k)s, starting at age 73. Roth IRAs don't require them while the owner is alive.",
+  "why": "Dec. 31 is the IRS deadline for most 2026 RMDs; missing one can mean a 25% excise tax on the amount not withdrawn (10% if it's taken out within 2 years).",
   "source": {
-    "name": "Bloomberg News (via Financial Advisor)",
-    "url": "https://www.fa-mag.com/news/hunting-tax-savings--investors-rush-to-sell-tech-stocks-at-a-loss-before-year-end-89685.html"
+    "name": "IRS",
+    "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/investing/roth-ira-vs-traditional-ira-simply-explained/",
+  "linkText": "Related: Roth IRA vs. traditional IRA"
 };
 /* BUZZWORD:END */
 
