@@ -364,3 +364,26 @@
   .fin-table th:last-child,.fin-table td:last-child{text-align:right;white-space:nowrap}
   .fin-table thead th{background:var(--green-tint);border-bottom:2px solid var(--green)}
   .fin-cap{font-size:.85rem;color:var(--ink-soft);margin-top:4px}
+
+  /* Weekly Buzzword Quiz */
+  .quiz-page{padding:40px 0 10px}
+  .quiz-page .wrap{max-width:820px}
+  .qz-q{border:1px solid var(--line);background:var(--white);border-radius:var(--radius);padding:20px 22px;margin:0 0 16px}
+  .qz-q legend{font-family:var(--serif);font-size:1.15rem;line-height:1.3;padding:0;margin-bottom:12px;float:left;width:100%}
+  .qz-n{display:block;font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:6px}
+  .qz-c{display:flex;gap:10px;align-items:flex-start;clear:both;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;margin-top:8px;cursor:pointer;font-size:.98rem}
+  .qz-c:hover{border-color:var(--green)}
+  .qz-c input{margin-top:4px;accent-color:var(--green)}
+  .qz-c.is-answer{border-color:var(--green);background:var(--green-tint)}
+  .qz-c.is-miss{border-color:#b3261e;background:#fbeceb}
+  .qz-exp{margin-top:12px;font-size:.93rem;color:var(--ink-soft)}
+  .qz-exp a{color:var(--green);text-decoration:underline}
+  .qz-q.right .qz-verdict{color:var(--green)} .qz-q.wrong .qz-verdict{color:#b3261e}
+  .qz-err{color:#b3261e;font-weight:600;margin:0 0 12px}
+  .qz-score{text-align:center;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;margin:8px 0 18px}
+  .qz-score .big{font-family:var(--serif);font-size:2.4rem;color:var(--green)}
+  .qz-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+  .qz-actions .btn-ghost{color:var(--green)}
+  .qz-nl{border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:18px}
+  .qz-nl h3{margin-bottom:6px} .qz-nl .fine{font-size:.8rem;color:var(--ink-soft)}
+  .qz-empty{font-size:1.05rem}

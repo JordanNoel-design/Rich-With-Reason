@@ -88,6 +88,19 @@ Buzzword of the Day:
 - `link`: the closest published Rich With Reason guide (clean URL), otherwise `/trending/`.
 - The daily update needs no approval: set it, build, commit, push, update the project copy, sync the Wix copy.
 
+Weekly Buzzword Quiz (/buzzword-quiz/):
+- The page reads `QUIZ` in `assets/site.js`. Change it only with `node tools/set-quiz.mjs <file.json>`
+  (fields: date = the Sunday it goes up, week like "Dec 21 to 27, 2026", and exactly 5 questions, each
+  with term, q, choices (4), answer (0-3), explain, source {name, url}). It logs each week to
+  `tools/quiz-history.json`.
+- Every question is about one Buzzword of the Day from the 7 days ending that Sunday (set-quiz.mjs
+  checks this against `tools/buzzword-history.json`). One question per term, 5 different terms.
+- Each answer and explanation must match a primary source you opened (IRS, Fed, BLS, BEA, SEC/Investor.gov,
+  CFPB, Treasury, DOL and the like), linked as its `source`. Never invent numbers; label figures that
+  change with their date. Never cite or link CNN. Exactly one choice is right; the others must be
+  clearly wrong, not arguable. Plain English, no emojis, politically neutral.
+- A new week's quiz goes up as a pull request for the owner's review; it is live only once merged.
+
 SEO (a priority for every article):
 - Target a specific question people type into Google (e.g. "how long does a late payment stay on
   your credit report"), not a broad topic. Research what people are actually asking before writing.
