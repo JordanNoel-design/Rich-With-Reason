@@ -14,12 +14,20 @@ import vm from "node:vm";
 import crypto from "node:crypto";
 
 const SITE = "https://richwithreason.com";
+
+// Google AdSense publisher ID, like "pub-1234567890123456" (from AdSense > Account > Settings).
+// Leave it empty until the AdSense account exists. When it's set, every page gets Google's
+// <meta name="google-adsense-account"> tag (so AdSense can confirm the site is ours) and the
+// build writes ads.txt. This does not add the ad code itself, so no ads show from this alone.
+const ADSENSE_PUB = "";
+if (ADSENSE_PUB && !/^pub-\d{16}$/.test(ADSENSE_PUB)) throw new Error(`ADSENSE_PUB "${ADSENSE_PUB}" should look like pub- and 16 digits`);
 const js = fs.readFileSync("assets/site.js", "utf8");
 const css = fs.readFileSync("assets/site.css", "utf8");
 const ver = s => crypto.createHash("sha1").update(s).digest("hex").slice(0, 8);
 const shell = fs.readFileSync("tools/shell.html", "utf8")
   .replace(/\/assets\/site\.js(\?v=\w+)?/, `/assets/site.js?v=${ver(js)}`)
-  .replace(/\/assets\/site\.css(\?v=\w+)?/, `/assets/site.css?v=${ver(css)}`);
+  .replace(/\/assets\/site\.css(\?v=\w+)?/, `/assets/site.css?v=${ver(css)}`)
+  .replace("<meta charset=\"UTF-8\">", m => ADSENSE_PUB ? `${m}\n<meta name="google-adsense-account" content="ca-${ADSENSE_PUB}">` : m);
 
 // ---- Run site.js against a tiny fake page to capture what it renders for a given path ----
 function renderPath(pathname) {
@@ -179,4 +187,6 @@ for (const [from, to] of Object.entries(REDIRECTS || {})) {
 const today = new Date().toISOString().slice(0, 10);
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+if (ADSENSE_PUB) write("ads.txt", `google.com, ${ADSENSE_PUB}, DIRECT, f08c47fec0942fa0\n`);
+else if (fs.existsSync("ads.txt")) fs.unlinkSync("ads.txt");
 console.log(`Built ${n} pages, 404.html, sitemap.xml (${urls.length} URLs)`);

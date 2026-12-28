@@ -4199,7 +4199,7 @@ const TOOL_KEYS = Object.keys(TOOLS);
 const STATIC_PAGES = [
   {path:"about", page:"about", title:"About — Rich With Reason", desc:"Rich With Reason is a free personal finance site started by a Temple University finance grad working in private equity accounting to make finance digestible."},
   {path:"contact", page:"contact", title:"Contact — Rich With Reason", desc:"Contact Rich With Reason with questions about a post, topic ideas, corrections, partnerships or press requests at richwreason@gmail.com. Every email is read."},
-  {path:"privacy", page:"legal", title:"Privacy Policy — Rich With Reason", desc:"How Rich With Reason collects, uses and protects your information, including newsletter signups and site analytics, who we share it with and your choices."},
+  {path:"privacy", page:"legal", title:"Privacy Policy — Rich With Reason", desc:"How Rich With Reason collects, uses and protects your information, including newsletter signups, site analytics and ads, who we share it with and your choices."},
   {path:"terms", page:"legal", title:"Terms of Use — Rich With Reason", desc:"Terms of use for Rich With Reason's guides, calculators and The Weekly Reason newsletter, including why everything here is education, not financial advice."},
   {path:"disclaimer", page:"legal", title:"Disclaimer and Disclosures — Rich With Reason", desc:"Rich With Reason is for education only and is not financial advice. Read our full disclaimer and advertising disclosures."},
   {path:"calculators", page:"tools", title:"Free Money Calculators — Rich With Reason", desc:"Free, simple money calculators with no sign-up: see compound interest growth, your debt payoff date, your emergency fund size and when you'd hit $1 million."},
@@ -4682,7 +4682,7 @@ function renderContact(){
 }
 
 // Legal pages: Privacy Policy, Terms of Use, Disclaimer and Disclosures
-const LEGAL_UPDATED = "December 23, 2026";
+const LEGAL_UPDATED = "December 28, 2026";
 const LEGAL = {
   privacy: { h1:"Privacy Policy", dek:"What information Rich With Reason collects, why, and the choices you have.", body:`
 <p>Rich With Reason (richwithreason.com) is owned and operated by its founder ("Rich With Reason," "we," "us"). This policy explains what information we collect when you visit the site, subscribe to The Weekly Reason or email us, and how we use it. We keep it short and plain on purpose.</p>
@@ -4692,6 +4692,7 @@ const LEGAL = {
 <li><strong>Newsletter signups.</strong> When you subscribe, we collect your email address and, if you choose to give them, your first name and the topics you're interested in.</li>
 <li><strong>Emails you send us.</strong> If you write to us, we receive your email address, your message and anything else you choose to include.</li>
 <li><strong>Usage data.</strong> We use Google Analytics (loaded through Google Tag Manager) to understand how the site is used. It uses cookies and similar technology to collect information such as the pages you view, which calculators you use, how you arrived at the site, your device and browser type, and your approximate location (city or region level). Google processes your IP address to provide this service.</li>
+<li><strong>Advertising.</strong> Ads on Rich With Reason are served by Google through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet. When an ad loads, Google receives your IP address, details about your device and browser and the page you're viewing.</li>
 <li><strong>Newsletter activity.</strong> Like most email newsletters, The Weekly Reason is sent through Wix, which can record whether an email was opened and which links were clicked. We use this only to see which topics are useful.</li>
 <li><strong>Photos.</strong> Most article photos load from Unsplash (images.unsplash.com), which receives your IP address and basic browser details when an image loads, like any website you visit. A few graphics, such as those supplied by guest authors, are hosted with the site itself.</li>
 <li><strong>Server logs.</strong> Our hosting provider, GitHub Pages, may log your IP address and basic request details for security and to keep the site running.</li>
@@ -4708,10 +4709,10 @@ const LEGAL = {
 </ul>
 
 <h2>Who we share it with</h2>
-<p><strong>We do not sell your personal information, and we don't share it for cross-context behavioral advertising.</strong> We don't run ads on the site. We use a small number of service providers who process information for us:</p>
+<p><strong>We don't sell your personal information for money.</strong> When ads appear on the site, Google and its partners collect information through cookies, as described above, to choose and measure ads, including personalized ads. Some state privacy laws treat that kind of advertising as a "sale" or "sharing" of personal information or as "targeted advertising"; see Your choices below to opt out. We use a small number of service providers who process information for us:</p>
 <ul>
 <li><strong>Wix</strong>, which stores newsletter subscribers and sends The Weekly Reason.</li>
-<li><strong>Google</strong>, for Google Analytics and Google Tag Manager, the fonts used on the site (Google Fonts, which receives your IP address when the fonts load) and our Gmail inbox.</li>
+<li><strong>Google</strong>, for Google AdSense, which serves the ads on the site, Google Analytics and Google Tag Manager, the fonts used on the site (Google Fonts, which receives your IP address when the fonts load) and our Gmail inbox.</li>
 <li><strong>GitHub</strong>, which hosts the site.</li>
 <li><strong>Unsplash</strong>, which serves the photos on our articles.</li>
 </ul>
@@ -4722,14 +4723,15 @@ const LEGAL = {
 <li><strong>Unsubscribe</strong> from The Weekly Reason at any time using the link at the bottom of every email.</li>
 <li><strong>Access, correct or delete</strong> your information by emailing <a href="mailto:richwreason@gmail.com">richwreason@gmail.com</a>. We'll respond within a reasonable time, and within any deadline the law in your state sets.</li>
 <li><strong>Analytics.</strong> You can block or delete cookies in your browser settings, or install Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</li>
+<li><strong>Personalized ads.</strong> You can opt out of personalized advertising from Google by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google's Ads Settings</a>. You can also opt out of some other third-party vendors' use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info</a>. If you opt out, you'll still see ads, but they won't be based on your interests.</li>
 <li><strong>Do Not Track.</strong> Browsers handle Do Not Track signals inconsistently, so the site doesn't currently respond to them. The choices above still apply.</li>
 </ul>
 
 <h2>State privacy rights</h2>
-<p>Depending on where you live, including California, you may have the right to know what personal information we hold about you, to get a copy, to correct it, to delete it and to opt out of its sale or sharing. We don't sell or share personal information, but you can use any of these rights by emailing us. We won't treat you differently for doing so.</p>
+<p>Depending on where you live, including California, you may have the right to know what personal information we hold about you, to get a copy, to correct it, to delete it and to opt out of its sale or sharing. We don't sell personal information for money. To opt out of personalized ads, use the ad choices under Your choices above. You can use any of these rights by emailing us, and we won't treat you differently for doing so.</p>
 
 <h2>How long we keep it</h2>
-<p>We keep subscriber information until you unsubscribe or ask us to delete it. We keep emails as long as needed to respond and keep a record of the conversation. Google Analytics data is kept according to the retention setting in our account, after which Google deletes it.</p>
+<p>We keep subscriber information until you unsubscribe or ask us to delete it. We keep emails as long as needed to respond and keep a record of the conversation. Google Analytics data is kept according to the retention setting in our account, after which Google deletes it. Google keeps advertising data under its own privacy policy.</p>
 
 <h2>Children</h2>
 <p>Rich With Reason is written for adults and isn't directed to children under 13. We don't knowingly collect personal information from children under 13. If you believe a child has given us information, email us and we'll delete it.</p>
@@ -4738,7 +4740,7 @@ const LEGAL = {
 <p>We use reputable providers and reasonable safeguards to protect information, but no website or email service is completely secure.</p>
 
 <h2>Visitors outside the United States</h2>
-<p>Rich With Reason is run from the United States, and information is processed there by us and our providers.</p>
+<p>Rich With Reason is run from the United States, and information is processed there by us and our providers. If you visit from the European Economic Area, the United Kingdom or Switzerland, a consent message from Google asks for your choice before ad cookies are used for personalized ads.</p>
 
 <h2>Changes and contact</h2>
 <p>If we change this policy, we'll update the date at the top of this page. Questions? Email <a href="mailto:richwreason@gmail.com">richwreason@gmail.com</a>.</p>
@@ -4761,7 +4763,7 @@ const LEGAL = {
 <p>"Rich With Reason," "The Weekly Reason" and "Buzzword Brief" are names we use for this site and its features. Other company, product and fund names mentioned on the site belong to their owners and are used only to identify them. A mention doesn't mean that company endorses us or that we endorse it.</p>
 
 <h2>Links to other sites</h2>
-<p>We link to news reports, government sites and other resources so you can check our sources and learn more. We don't control those sites and aren't responsible for their content, accuracy or privacy practices.</p>
+<p>We link to news reports, government sites and other resources so you can check our sources and learn more. We don't control those sites and aren't responsible for their content, accuracy or privacy practices. The same goes for the ads on the site, which Google chooses and serves: we don't control the advertisers or their sites, and an ad isn't an endorsement or recommendation from us.</p>
 
 <h2>Questions and messages you send</h2>
 <p>If you send us a question, idea or other message, you allow us to use it, edited for length and clarity, to create guides or newsletter content. We won't publish your name or identifying details without your permission.</p>
@@ -4793,8 +4795,9 @@ const LEGAL = {
 <p>Rates, contribution limits, fees and other figures are accurate to the best of our knowledge as of the date shown on each guide, and they change often. Calculator results are estimates based on simplified assumptions. Always confirm current terms with the bank, lender, insurer or official source.</p>
 
 <h2>How Rich With Reason makes money</h2>
-<p>Right now, Rich With Reason doesn't earn money from affiliate links, ads, sponsored posts or paid placements, and no company pays us to mention or rank its products. When we name a bank, fund, card or app, it's to give a real-world example, not an endorsement.</p>
-<p>If that ever changes, we'll follow the Federal Trade Commission's endorsement guidelines: affiliate links and sponsored content will be clearly labeled on the page where they appear, and compensation will never change what we say about a product.</p>
+<p>Rich With Reason is free to read and shows display ads served by Google AdSense, which help support the site. Google chooses which ads appear, sometimes based on the page you're reading or your interests. We don't pick individual advertisers, advertisers have no say in what we write, and an ad isn't an endorsement or recommendation from us. You can learn about your ad choices in our <a href="/privacy/">Privacy Policy</a>.</p>
+<p>Rich With Reason doesn't earn money from affiliate links, sponsored posts or paid placements, and no company pays us to mention or rank its products. When we name a bank, fund, card or app, it's to give a real-world example, not an endorsement.</p>
+<p>If we ever add affiliate links or sponsored content, we'll follow the Federal Trade Commission's endorsement guidelines: they will be clearly labeled on the page where they appear, and compensation will never change what we say about a product.</p>
 
 <h2>Views are the author's own</h2>
 <p>Rich With Reason is written by its founder, except guest posts. Opinions on the site are the author's own and don't represent the views of any employer or other organization.</p>
