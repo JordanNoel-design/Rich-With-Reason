@@ -16,6 +16,98 @@ const BUZZWORD = {
 };
 /* BUZZWORD:END */
 
+/* ============ WEEKLY BUZZWORD QUIZ ============
+   The /buzzword-quiz/ page: 5 questions on the week's Buzzwords of the Day, posted every Sunday.
+   Set it with `node tools/set-quiz.mjs <file.json>`. Don't hand-edit between the markers. */
+/* QUIZ:START */
+const QUIZ = {
+  "date": "2026-12-27",
+  "week": "Dec 21 to 27, 2026",
+  "questions": [
+    {
+      "term": "Tax-loss harvesting",
+      "q": "Your investment losses this year are bigger than your gains. How much of the extra loss can most people use to cut their other taxable income for the year?",
+      "choices": [
+        "$1,000",
+        "$3,000",
+        "$10,000",
+        "There's no limit"
+      ],
+      "answer": 1,
+      "explain": "Up to $3,000 a year ($1,500 if married filing separately). Any loss above that carries forward to later years.",
+      "source": {
+        "name": "IRS Topic 409",
+        "url": "https://www.irs.gov/taxtopics/tc409"
+      }
+    },
+    {
+      "term": "Mortgage rate",
+      "q": "You take out a 30-year fixed-rate mortgage. What happens to your interest rate over the life of the loan?",
+      "choices": [
+        "It resets every year",
+        "It moves with the Fed's rate",
+        "It stays the same",
+        "It drops as you pay down the loan"
+      ],
+      "answer": 2,
+      "explain": "A fixed rate doesn't change for the life of the loan. An adjustable-rate mortgage is the kind whose rate can change.",
+      "source": {
+        "name": "CFPB",
+        "url": "https://www.consumerfinance.gov/about-us/blog/mortgage-moves-what-kind-of-mortgage-will-you-get/"
+      }
+    },
+    {
+      "term": "Jobless claims",
+      "q": "The weekly initial jobless claims number counts which people?",
+      "choices": [
+        "Everyone who is out of work",
+        "People applying for unemployment benefits for the first time",
+        "People who found a new job that week",
+        "People who stopped looking for work"
+      ],
+      "answer": 1,
+      "explain": "An initial claim is a first-time application for unemployment benefits. Economists watch it as an early read on layoffs.",
+      "source": {
+        "name": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/agencies/eta/ui-modernization/language-portfolio/ui-lexicon-resource"
+      }
+    },
+    {
+      "term": "Credit rating",
+      "q": "A rating agency downgrades a company's credit rating. What is the agency saying?",
+      "choices": [
+        "The company's stock will fall",
+        "The company has gone bankrupt",
+        "It sees a higher risk the company won't repay its debt",
+        "The company owes more in taxes"
+      ],
+      "answer": 2,
+      "explain": "A credit rating grades a borrower's ability to pay what it owes. A lower rating means a higher estimated risk of default, but no rating is a guarantee.",
+      "source": {
+        "name": "Investor.gov (SEC)",
+        "url": "https://www.investor.gov/news-alerts/investor-bulletins/investor-bulletin-abcs-credit-ratings"
+      }
+    },
+    {
+      "term": "GDP (gross domestic product)",
+      "q": "What does GDP measure?",
+      "choices": [
+        "The value of final goods and services a country produces",
+        "The total value of the stock market",
+        "How much the government spends",
+        "The average household's income"
+      ],
+      "answer": 0,
+      "explain": "GDP measures the value of the final goods and services produced within the country. It's the main scorecard for whether the economy is growing or shrinking.",
+      "source": {
+        "name": "Bureau of Economic Analysis",
+        "url": "https://bea.gov/help/glossary/gross-domestic-product-gdp"
+      }
+    }
+  ]
+};
+/* QUIZ:END */
+
 /* Category icons: simple line icons that take the surrounding text colour. */
 const svgIcon = d => `<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON = {
@@ -4202,6 +4294,7 @@ const STATIC_PAGES = [
   {path:"privacy", page:"legal", title:"Privacy Policy — Rich With Reason", desc:"How Rich With Reason collects, uses and protects your information, including newsletter signups and site analytics, who we share it with and your choices."},
   {path:"terms", page:"legal", title:"Terms of Use — Rich With Reason", desc:"Terms of use for Rich With Reason's guides, calculators and The Weekly Reason newsletter, including why everything here is education, not financial advice."},
   {path:"disclaimer", page:"legal", title:"Disclaimer and Disclosures — Rich With Reason", desc:"Rich With Reason is for education only and is not financial advice. Read our full disclaimer and advertising disclosures."},
+  {path:"buzzword-quiz", page:"quiz", title:"Weekly Buzzword Quiz: Test Your Money Know-How — Rich With Reason", desc:"Take Rich With Reason's free weekly Buzzword Quiz: 5 quick questions on the week's finance buzzwords, with every answer explained and sourced."},
   {path:"calculators", page:"tools", title:"Free Money Calculators — Rich With Reason", desc:"Free, simple money calculators with no sign-up: see compound interest growth, your debt payoff date, your emergency fund size and when you'd hit $1 million."},
   {path:"compound-calculator", page:"tool", tool:"compound", title:"Free Compound Interest Calculator With Monthly Contributions", desc:"Free compound interest calculator with monthly deposits and daily, monthly or yearly compounding. See your future balance and how much of it is interest."},
   {path:"debt-payoff-calculator", page:"tool", tool:"debt", title:"Debt Payoff Calculator: When Will I Be Debt-Free? — Rich With Reason", desc:"Free debt payoff calculator: enter your balance, APR and monthly payment to see your debt-free date, total interest and how much paying extra saves."},
@@ -4504,7 +4597,7 @@ function buzzHtml(){
           <p>The money word everyone's using, explained in 30 seconds.</p>
           <div class="def"><strong>What it means:</strong> ${esc(b.def)}</div>
           <p class="buzz-why"><strong>Why it's buzzing:</strong> ${esc(b.why)}${b.source&&b.source.url?` <a href="${esc(b.source.url)}" target="_blank" rel="noopener">(${esc(b.source.name)})</a>`:""}</p>
-          <a href="${esc(b.link||"/trending/")}" class="link-more" style="display:inline-block;margin-top:14px">${esc(b.linkText||"More trending money news")} →</a>`;
+          <div style="display:flex;gap:22px;flex-wrap:wrap;margin-top:14px"><a href="${esc(b.link||"/trending/")}" class="link-more">${esc(b.linkText||"More trending money news")} →</a><a href="/buzzword-quiz/" class="link-more">Take the weekly Buzzword Quiz →</a></div>`;
 }
 function renderBuzz(){ const el=$("#buzzCard"); if(el) el.innerHTML = buzzHtml(); }
 renderBuzz();
@@ -4911,6 +5004,70 @@ function renderToolPage(key){
   </article>`;
 }
 
+// Weekly Buzzword Quiz page (/buzzword-quiz/)
+const qEsc = t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+function renderQuiz(){
+  const Q=QUIZ;
+  const hero = `
+  <div class="art-hero about-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="/">Home</a> › Buzzword Quiz</div>
+      <div class="eyebrow" style="color:var(--gold);margin-top:14px">New every Sunday${Q?` · ${qEsc(Q.week)}`:""}</div>
+      <h1>The weekly Buzzword Quiz</h1>
+      <p class="dek">Five quick questions on this week's Buzzwords of the Day. Pick an answer for each, then check how you did. Every answer is explained, with its source.</p>
+    </div>
+  </div>`;
+  if(!Q || !Q.questions || !Q.questions.length){
+    $("#page-quiz").innerHTML = hero + `<section class="quiz-page"><div class="wrap"><p class="qz-empty">This week's quiz is on its way. In the meantime, see today's <a href="/" class="link-more">Buzzword of the Day →</a></p></div></section>`;
+    return;
+  }
+  const n=Q.questions.length;
+  $("#page-quiz").innerHTML = hero + `
+  <section class="quiz-page"><div class="wrap">
+    <form class="quiz" id="quizForm" novalidate>
+      ${Q.questions.map((x,i)=>`<fieldset class="qz-q" data-i="${i}">
+        <legend><span class="qz-n">Question ${i+1} of ${n} · ${qEsc(x.term)}</span>${qEsc(x.q)}</legend>
+        ${x.choices.map((c,j)=>`<label class="qz-c"><input type="radio" name="q${i}" value="${j}"><span>${qEsc(c)}</span></label>`).join("")}
+        <div class="qz-exp" hidden><strong class="qz-verdict"></strong> ${qEsc(x.explain)} <a href="${qEsc(x.source.url)}" target="_blank" rel="noopener">(${qEsc(x.source.name)})</a></div>
+      </fieldset>`).join("")}
+      <p class="qz-err" id="quizErr" hidden>Pick an answer for every question first.</p>
+      <button class="btn btn-primary" type="submit">Check my answers</button>
+    </form>
+    <div class="qz-result" id="quizResult" hidden></div>
+    <p class="art-note">The quiz is for education only and isn't financial, tax or investment advice. Nothing you pick is saved or sent anywhere.</p>
+  </div></section>`;
+  const f=$("#quizForm"); if(f && f.addEventListener) f.addEventListener("submit", quizSubmit);
+}
+function quizSubmit(e){
+  e.preventDefault();
+  const f=e.currentTarget, Q=QUIZ, n=Q.questions.length;
+  const picks=Q.questions.map((_,i)=>{ const c=f.querySelector(`input[name="q${i}"]:checked`); return c ? +c.value : null; });
+  const err=$("#quizErr");
+  if(picks.includes(null)){ err.hidden=false; const i=picks.indexOf(null); f.querySelector(`.qz-q[data-i="${i}"]`).scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  err.hidden=true;
+  let score=0;
+  Q.questions.forEach((x,i)=>{
+    const fs=f.querySelector(`.qz-q[data-i="${i}"]`), ok=picks[i]===x.answer; if(ok) score++;
+    fs.classList.add(ok?"right":"wrong");
+    fs.querySelectorAll(".qz-c").forEach((l,j)=>{ if(j===x.answer) l.classList.add("is-answer"); if(j===picks[i] && !ok) l.classList.add("is-miss"); l.querySelector("input").disabled=true; });
+    fs.querySelector(".qz-verdict").textContent = ok ? "Correct." : `The answer: ${x.choices[x.answer]}.`;
+    fs.querySelector(".qz-exp").hidden=false;
+  });
+  f.querySelector("button[type=submit]").remove();
+  const msg = score===n ? "A perfect week. You know your money words." : score>=n-1 ? "So close. One more and it's a perfect week." : score>=Math.ceil(n/2) ? "Solid. The answers below explain the ones you missed." : "Every buzzword you missed is explained below, so next week's a fresh start.";
+  const share = "https://x.com/intent/post?text="+encodeURIComponent(`I got ${score}/${n} on this week's Buzzword Quiz from @RichWithReason. Can you beat it?`)+"&url="+encodeURIComponent("https://richwithreason.com/buzzword-quiz/");
+  const r=$("#quizResult");
+  r.innerHTML = `<div class="qz-score"><div class="big">${score} of ${n}</div><p>${msg}</p>
+      <div class="qz-actions"><a class="btn btn-primary" href="${share}" target="_blank" rel="noopener">Share your score on X</a><button class="btn btn-ghost" type="button" id="quizAgain">Take it again</button></div></div>
+    <div class="box side-nl qz-nl"><h3>Get next Sunday's quiz in your inbox</h3><p>The Weekly Reason is a free five-minute Sunday email: the week's buzzwords, a new quiz and the best of the blog.</p>
+      <form class="side-form" novalidate><input type="email" placeholder="Email address" aria-label="Email address"><button class="btn btn-primary" type="submit">Subscribe free</button></form>
+      <div class="fine">Free. Unsubscribe anytime. See our <a href="/privacy/">Privacy Policy</a>.</div></div>`;
+  r.hidden=false;
+  r.querySelector(".side-form").addEventListener("submit", sideSubmit);
+  r.querySelector("#quizAgain").addEventListener("click", ()=>{ renderQuiz(); window.scrollTo({top:0,behavior:"smooth"}); });
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+}
+
 // Router
 function route(){
   const [slug, aslug] = location.pathname.split("/").filter(Boolean);
@@ -4918,7 +5075,7 @@ function route(){
   document.querySelectorAll(".menu a").forEach(a=>a.classList.toggle("active",a.dataset.slug===navSlug));
   $("#menu").classList.remove("open");
   const sp = !aslug && STATIC_PAGES.find(p=>p.path===slug);
-  if(sp){ ({about:renderAbout, contact:renderContact, legal:renderLegal, tools:renderToolsHub, tool:p=>renderToolPage(p.tool)})[sp.page](sp); show(sp.page); setMeta(sp.title, sp.desc); }
+  if(sp){ ({about:renderAbout, contact:renderContact, legal:renderLegal, tools:renderToolsHub, tool:p=>renderToolPage(p.tool), quiz:renderQuiz})[sp.page](sp); show(sp.page); setMeta(sp.title, sp.desc); }
   else if(bySlug[slug] && aslug){ const t = renderArticle(bySlug[slug], aslug), A = ARTICLES[aslug]||{}; show("art"); setMeta(withBrand(A.seo||t), A.metaDesc||A.dek); }
   else if(bySlug[slug]){ renderCat(bySlug[slug]); show("cat"); fitSticky(); setMeta(bySlug[slug].name+" — Rich With Reason", bySlug[slug].metaDesc||bySlug[slug].blurb); }
   else {
