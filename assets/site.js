@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-28",
-  "term": "Required minimum distribution (RMD)",
-  "def": "The smallest amount the IRS says you must withdraw each year from most retirement accounts, like traditional IRAs and 401(k)s, starting at age 73. Roth IRAs don't require them while the owner is alive.",
-  "why": "Dec. 31 is the IRS deadline for most 2026 RMDs; missing one can mean a 25% excise tax on the amount not withdrawn (10% if it's taken out within 2 years).",
+  "date": "2026-12-29",
+  "term": "Geopolitical risk",
+  "def": "The chance that wars, military strikes, sanctions or other tensions between countries hurt the economy and markets. When it rises, investors often get more cautious and businesses may hold back on investing.",
+  "why": "U.S. stocks slipped Dec. 28 as investors weighed a U.S. strike on Cuba and a chip export controls bill; the S&P 500 closed down 0.16%.",
   "source": {
-    "name": "IRS",
-    "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
   },
-  "link": "/investing/roth-ira-vs-traditional-ira-simply-explained/",
-  "linkText": "Related: Roth IRA vs. traditional IRA"
+  "link": "/trending/what-is-a-stock-market-correction-and-should-you-worry/",
+  "linkText": "Related: What a market correction is"
 };
 /* BUZZWORD:END */
 
