@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-27",
-  "term": "Tax-loss harvesting",
-  "def": "Selling an investment for less than you paid to lock in a loss that can cancel out taxes on your gains. If losses top gains, up to $3,000 a year ($1,500 if married filing separately) can reduce your other income.",
-  "why": "Investors are rushing to sell losing stocks before Dec. 31, Bloomberg reports; Wealthfront realized $93.8 million in client losses through Dec. 21, versus a 2026 monthly average of $47 million.",
+  "date": "2026-12-28",
+  "term": "Required minimum distribution (RMD)",
+  "def": "The smallest amount the IRS says you must withdraw each year from most retirement accounts, like traditional IRAs and 401(k)s, starting at age 73. Roth IRAs don't require them while the owner is alive.",
+  "why": "Dec. 31 is the IRS deadline for most 2026 RMDs; missing one can mean a 25% excise tax on the amount not withdrawn (10% if it's taken out within 2 years).",
   "source": {
-    "name": "Bloomberg News (via Financial Advisor)",
-    "url": "https://www.fa-mag.com/news/hunting-tax-savings--investors-rush-to-sell-tech-stocks-at-a-loss-before-year-end-89685.html"
+    "name": "IRS",
+    "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/investing/roth-ira-vs-traditional-ira-simply-explained/",
+  "linkText": "Related: Roth IRA vs. traditional IRA"
 };
 /* BUZZWORD:END */
 
@@ -37,7 +37,7 @@ const CATS = [
    metaDesc:"The money stories and buzzwords people are searching right now, explained in plain English: fresh takes on the headlines plus the most-read posts on the site.",
    intro:"The most-read posts on Rich With Reason, plus fresh takes on the money headlines and buzzwords people are searching right now — updated every week.",
    sub:["This Week","Buzzword Brief","Money News","Most Read","Reader Questions"],
-   posts:["Warren Buffett dies at 96: what it means for investors","What is a stock market correction, and should you worry?","How does an IPO work, and can you buy at the IPO price?","How a Banker Would Read Your Household Finances: 8 Company Terms Explained","What happens when the Fed raises interest rates?","What is a soft landing in economics?","The 3-account system that makes saving automatic","Are high-yield savings rates still worth it?","What the latest jobs report means for your wallet","'Loud budgeting' explained","Reader Q: Should I pay off debt or invest first?"],
+   posts:["Warren Buffett dies at 96: what it means for investors","What is a stock market correction, and should you worry?","How does an IPO work, and can you buy at the IPO price?","How I Broke Into Private Equity: An Untraditional Path Into an Industry I Knew Little About","How a Banker Would Read Your Household Finances: 8 Company Terms Explained","What happens when the Fed raises interest rates?","What is a soft landing in economics?","The 3-account system that makes saving automatic","Are high-yield savings rates still worth it?","What the latest jobs report means for your wallet","'Loud budgeting' explained","Reader Q: Should I pay off debt or invest first?"],
    terms:[["Soft landing","When an economy slows without falling into recession."],["Loud budgeting","Openly saying no to spending that doesn't fit your goals."],["Recession","A significant, widespread decline in economic activity."]]},
   {slug:"personal-finance", name:"Personal Finance", ico:ICON["personal-finance"], color:"#7a4b12", tint:"#fbf3dd",
    blurb:"Budgeting, saving and everyday money habits that add up.",
@@ -86,6 +86,111 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": {
+    cat:"trending",
+    title:"How I Broke Into Private Equity: An Untraditional Path Into an Industry I Knew Little About",
+    dek:"You don’t need the perfect résumé, an investment banking background, or connections to get your foot in the door. Sometimes you just need someone to give you an opportunity and the willingness to make the most of it.",
+    metaDesc:"No investment banking background? How one finance grad got into private equity through fund accounting, and what to learn before you apply.",
+    date:"Dec 28, 2026", read:"10 min read",
+    seo:"How to Break Into Private Equity Without Investment Banking",
+    faq:[["Can you get into private equity without investment banking experience?", "Yes. Investment banking is one path, but not the only one. Fund accounting, fund administration, investor relations, treasury, compliance and fund operations are other places to start."], ["What does a private equity fund accountant do?", "Fund accountants help track a fund's financial activity: capital contributions, distributions, management fees, expenses, investment valuations and financial reporting. Depending on the role, they also work with partnership agreements, investor allocations and distribution waterfalls."], ["What is a capital call in private equity?", "A capital call is a fund's request for its investors to pay in part of the money they already committed. The part of a commitment that hasn't been called yet is known as the unfunded commitment."], ["What should you learn before applying for a private equity job?", "Start with the three financial statements, debits and credits, Excel, and the difference between debt and equity. Then research private equity itself and the different roles within it."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li>Investment banking is one way into private equity, but it isn’t the only way</li>
+<li>Fund accounting is an overlooked entry point that shows you how funds operate and how capital moves</li>
+<li>Build a finance and accounting foundation, stay curious, and apply even if you don’t meet every qualification</li>
+</ul></div>
+<p>When people think about breaking into Private Equity, they often picture investment bankers, Ivy League graduates, years of financial modeling experience, and an extensive network of industry connections.</p>
+<p>That’s certainly one path into the industry, but it’s not the only one.</p>
+<p>I know because I didn’t take the traditional route.</p>
+<p>I went to a top business school, had some relevant internship experience, and graduated with a foundation in finance and accounting. But I wasn’t coming out of school with an investment banking background or years of experience working with private funds. I didn’t have some special connection who opened the door for me, either.</p>
+<p>What I did have was a basic understanding of finance, a willingness to learn, and an open mind.</p>
+<p>Looking back, I was fortunate to get the opportunity. Luck was certainly on my side. But getting hired was only the beginning. What I did after walking through that door ultimately shaped my career.</p>
+<p>I want to share how I got started, what I learned along the way, and what I’d tell someone today who is interested in building a career in Private Equity.</p>
+<h2>Getting the Opportunity</h2>
+<p>I’ll be honest: interviewing wasn’t necessarily my strongest skill.</p>
+<p>I didn’t walk into the interview knowing everything about Private Equity. I wasn’t particularly polished, and I certainly didn’t have an answer for every technical question that came my way.</p>
+<p>Instead, I tried to be open and honest with the interview team. I didn’t pretend to know something I didn’t. I explained my background, what I understood about finance and accounting, and my willingness to learn.</p>
+<p>I had attended a strong business school and completed internships that gave me some exposure to finance. That experience helped me develop a foundation, but I still had a lot to learn.</p>
+<p>I think sometimes people put too much pressure on themselves to check every box before applying for a job. They see a job description asking for experience with certain systems, investment structures, or financial processes and immediately count themselves out.</p>
+<p>My experience taught me that you don’t always need to know everything before getting an opportunity. You need to demonstrate that you have a foundation to build on and the attitude to keep developing.</p>
+<p>I was fortunate that the interview team saw something in me and gave me a chance.</p>
+<p>And that’s an important part of my story. I didn’t have some extraordinary strategy for getting into Private Equity. I applied, interviewed, was honest about what I knew, and got an opportunity.</p>
+<p>Sometimes luck gets you in the room. What you do afterward is what matters.</p>
+<h2>The Learning Curve Was Real</h2>
+<p>Once I started, I quickly realized that understanding finance in a classroom and applying it in the real world are two very different things.</p>
+<p>Private Equity fund accounting has a learning curve, especially when you’re new to the industry.</p>
+<p>There are capital calls, distributions, management fees, fund expenses, investment activity, financial statements, partnership agreements, and different fund structures to understand. On top of that, every organization has its own processes, systems, and expectations.</p>
+<p>I spent a tremendous amount of time learning the job during those first few years.</p>
+<p>I wasn’t afraid to ask questions, and I wasn’t afraid to spend extra time figuring something out. There were plenty of times I worked overtime because I wanted to understand my responsibilities, get comfortable with the work, and make myself someone my team could depend on.</p>
+<p>I wanted to establish myself.</p>
+<p>My mindset was that I had been given an opportunity that I didn’t want to take for granted. I knew there were other people who would have loved to be in my position, and I wanted to make sure I was making the most of it.</p>
+<p>One thing I learned early is that there’s a difference between knowing how to complete a task and understanding why you’re completing it.</p>
+<p>For example, processing a capital call is one thing. Understanding why the capital is being called, how it affects an investor’s unfunded commitment, and how that activity flows through the fund’s financial statements is another.</p>
+<p>I started looking beyond the individual assignments and trying to understand the bigger picture.</p>
+<p>That mindset made a difference in how quickly I developed.</p>
+<h2>Become a Student of the Industry</h2>
+<p>A lot of my learning didn’t happen at my desk during normal working hours.</p>
+<p>I made an effort to stay informed about what was happening in the financial world. I started reading The Wall Street Journal, researching topics online, and looking up terminology whenever I came across something I didn’t understand.</p>
+<p>If someone mentioned an investment strategy I wasn’t familiar with, I’d research it. If I came across a fund structure that was new to me, I’d try to understand how it worked. If I didn’t understand why something was being accounted for a certain way, I’d look into it.</p>
+<p>I didn’t want to be someone who simply knew how to follow a process. I wanted to understand the business I was working in.</p>
+<p>That curiosity became one of the most valuable habits I developed.</p>
+<p>Private Equity is much broader than most people realize. When people hear the term, they usually think about investment professionals sourcing deals, <a href="/investing/what-does-merger-mean/">acquiring businesses</a>, and generating returns.</p>
+<p>But there’s an entire operational and financial infrastructure behind those investments.</p>
+<p>That’s where fund accounting comes in.</p>
+<p>Fund accountants help track the financial activity of investment funds, including capital contributions, distributions, management fees, expenses, investment valuations, and financial reporting. Depending on the role, you’re also working with partnership agreements, investor allocations, and distribution waterfalls.</p>
+<p>You’re essentially helping maintain the financial records that tell the story of what is happening inside a fund.</p>
+<p>I think fund accounting is an overlooked entry point into the industry. You may not be on the investment team making acquisition decisions, but you’re gaining exposure to how funds operate, how capital moves, and how investors participate in the business.</p>
+<p>And that knowledge can become extremely valuable as your career develops.</p>
+<p>My advice is simple: never stop being curious. If you don’t understand something, look it up. If someone explains something to you, take the time to understand it beyond what you need for that particular assignment.</p>
+<p>You don’t have to know everything, but you should always be learning something.</p>
+<h2>Your Career Is an Investment, Too</h2>
+<p>As I became more comfortable with my responsibilities, I started taking on additional work and looking for ways to improve.</p>
+<p>I wanted to become more than someone who could complete an assigned task. I wanted to become someone who understood the process, could identify issues, communicate effectively, and take ownership.</p>
+<p>Over time, I was fortunate enough to receive multiple promotions.</p>
+<p>I don’t attribute that growth to one particular moment. It was the accumulation of learning, experience, taking on additional responsibilities, and consistently trying to get better.</p>
+<p>There were things I understood when I first started that eventually became second nature. There were also entirely new areas of the business that I had to learn as I progressed.</p>
+<p>That’s something I think people need to understand about building a career in finance: the learning never really stops.</p>
+<p>You might start with a basic understanding of accounting, but eventually you’ll need to understand fund structures, investment strategies, financial reporting, and how different transactions affect investors.</p>
+<p>You might start by completing assignments, but eventually you’ll be expected to review work, solve problems, communicate with different teams, and take responsibility for more complex processes.</p>
+<p>The expectations change as you grow.</p>
+<p>I also think there’s a misconception that career progression happens simply because you’ve been somewhere for a certain number of years. Time and experience matter, but they don’t automatically make you better at your job.</p>
+<p>You have to be intentional about developing yourself.</p>
+<h2>Be Willing to Put in the Work</h2>
+<p>This is probably the part that some people won’t agree with, but I’ll share my perspective anyway.</p>
+<p>If you’re serious about building a career in a competitive industry like Private Equity, you need to be willing to put in more than the bare minimum, particularly early in your career.</p>
+<p>I’m not saying you need to work 80 hours a week forever or sacrifice your entire personal life for a job. That’s not sustainable, and it’s not the point.</p>
+<p>But I do think there’s value in being willing to stay late to understand something, spend an extra hour developing a skill, or research a topic outside your normal responsibilities.</p>
+<p>I certainly didn’t approach my first few years as a typical 9-to-5 where my learning stopped the moment I logged off.</p>
+<p>I wanted to understand the industry. I wanted to become better at my job. I wanted to create opportunities for myself.</p>
+<p>Sometimes that meant putting in additional hours at work. Other times it meant reading the WSJ, researching financial concepts, or simply taking the time to understand something I had encountered during the day.</p>
+<p>Those small investments in yourself add up.</p>
+<p>The reality is that nobody is going to care about your professional development as much as you do. Your employer may provide training and opportunities, but ultimately, it’s up to you to take advantage of them.</p>
+<p>Don’t confuse being busy with getting better. Focus on developing skills that make you more valuable.</p>
+<h2>What I’d Tell Someone Trying to Break Into Private Equity Today</h2>
+<p>If I were starting over today, I’d focus on building a strong foundation in finance and accounting before worrying about the more complicated aspects of the industry.</p>
+<p>Understand the <a href="/trending/how-a-banker-would-read-your-household-finances-8-company-terms-explained/">three financial statements</a>. Learn debits and credits. Become comfortable with Excel. Understand the difference between debt and equity, how investments generate returns, and how financial transactions affect a business.</p>
+<p>From there, I’d start researching Private Equity and the different roles within the industry.</p>
+<p>And don’t limit yourself to investment banking or investment associate positions.</p>
+<p>There are opportunities in fund accounting, fund administration, investor relations, treasury, compliance, and fund operations. These roles provide different perspectives on the industry and can be excellent places to start.</p>
+<p>I’d also encourage people to network with professionals already working in the space. You don’t need to approach every conversation looking for a job. Sometimes just asking someone about their career path or what they do day to day can provide insight you won’t find in a job description.</p>
+<p>Most importantly, apply even if you don’t meet every single qualification.</p>
+<p>You might not have the perfect résumé. You might not have worked at a recognizable financial institution. You might not have a connection who can get your application noticed.</p>
+<p>Apply anyway.</p>
+<p>Be honest about your experience, demonstrate that you understand the fundamentals, and make it clear that you’re willing to learn.</p>
+<p>You never know which opportunity will be the one that gets you started.</p>
+<h2>Final Thoughts</h2>
+<p>When I look back at how I got into Private Equity, I realize how much of my career has been shaped by simply being willing to learn.</p>
+<p>I didn’t start with extensive industry knowledge. I didn’t have everything figured out. I had a finance foundation, some relevant experience, an open mind, and an opportunity that I was fortunate enough to receive.</p>
+<p>What followed was a lot of learning, some long days, plenty of questions, and a commitment to continually improving.</p>
+<p>I’ve been fortunate to earn multiple promotions along the way, but I still approach my career with the same mindset: there’s always something new to learn.</p>
+<p>If you’re interested in breaking into Private Equity, don’t convince yourself that you need to have the perfect background before taking the first step.</p>
+<p>Find an entry point. Build your foundation. Be curious. Take ownership of your work. And when someone gives you an opportunity, make the most of it.</p>
+<p>You don’t need someone to hand you an entire career. Sometimes you just need someone to give you your first opportunity. What you do with it is up to you.</p>
+<p class="art-note">This article reflects my personal experience working in Private Equity fund accounting and my own professional perspectives. It is for educational purposes only and is not investment advice.</p>
+`
+  },
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": {
     cat:"investing",
     title:"5 Questions I Ask Before Buying a Stock for the Long Term",
@@ -4012,6 +4117,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": ["how-a-banker-would-read-your-household-finances-8-company-terms-explained","what-does-merger-mean","how-to-start-investing-with-100","compound"],
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": ["index-funds-vs-etfs-whats-the-difference","how-to-build-a-three-fund-portfolio","how-to-start-investing-with-100","compound"],
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": ["what-does-merger-mean","what-happens-when-the-fed-raises-interest-rates","how-much-should-be-in-your-emergency-fund","compound"],
   "what-does-merger-mean": ["how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price","how-to-build-a-three-fund-portfolio","what-is-a-stock-market-correction-and-should-you-worry","compound"],
@@ -4396,6 +4502,7 @@ const TOOL_PAGES = {
    (a 1200x630 image in assets/posts/, shown uncropped).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": { id: "photo-1705507367127-c90cc471517d", alt: "Looking up at tall office buildings in New York's Financial District" },
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": { src: "/assets/posts/earnings-doubled-stock-still-100.jpg", credit: "Graphic by Daily Wealth Mindset", alt: "Buildings growing taller beside a $100 price tag, with the headline: Earnings doubled. Why is the stock still $100?" },
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": { id: "photo-1762427354051-a9bdb181ae3b", alt: "Desk with a calculator, charts and binders" },
   "what-does-merger-mean": { id: "photo-1637094408647-0d81d08f81b5", alt: "Hands holding two puzzle pieces outdoors" },

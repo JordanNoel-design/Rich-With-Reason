@@ -19,7 +19,7 @@ const SITE = "https://richwithreason.com";
 // Leave it empty until the AdSense account exists. When it's set, every page gets Google's
 // <meta name="google-adsense-account"> tag (so AdSense can confirm the site is ours) and the
 // build writes ads.txt. This does not add the ad code itself, so no ads show from this alone.
-const ADSENSE_PUB = "";
+const ADSENSE_PUB = "pub-2142878914414971";
 if (ADSENSE_PUB && !/^pub-\d{16}$/.test(ADSENSE_PUB)) throw new Error(`ADSENSE_PUB "${ADSENSE_PUB}" should look like pub- and 16 digits`);
 const js = fs.readFileSync("assets/site.js", "utf8");
 const css = fs.readFileSync("assets/site.css", "utf8");
