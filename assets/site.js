@@ -69,7 +69,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
-   posts:["5 Questions I Ask Before Buying a Stock for the Long Term","What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
+   posts:["What does 'Santa Claus rally' mean?","5 Questions I Ask Before Buying a Stock for the Long Term","What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
    blurb:"Life, health, auto and home coverage — protect what you've built.",
@@ -86,6 +86,80 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-santa-claus-rally-mean": {
+    cat:"investing",
+    title:"What does 'Santa Claus rally' mean?",
+    dek:"Wall Street is watching the calendar this week. Here's what the Santa Claus rally is, when it starts and ends, how often it shows up, what happens when it doesn't, and what it means for your money.",
+    metaDesc:"What is the Santa Claus rally? When it starts and ends, how often stocks rise in the window since 1950, what a missed rally means, and what to do about it.",
+    date:"Dec 30, 2026", read:"6 min read",
+    seo:"What Is the Santa Claus Rally? When It Starts and What It Means",
+    faq:[["What is the Santa Claus rally?","The Santa Claus rally is the tendency of the S&P 500 to rise over the last five trading days of December and the first two trading days of January. Yale Hirsch first published it in the 1973 Stock Trader's Almanac."],["When does the Santa Claus rally start and end?","It starts on the fifth-to-last trading day of the year and ends on the second trading day of January. For 2026, that window runs from December 24, 2026, through January 5, 2027, because markets are closed on Christmas and New Year's Day."],["How often does the Santa Claus rally happen?","LPL Financial found that from 1950 through 2025 the S&P 500 rose in this seven-day window 78% of the time, with an average gain of 1.3%. A typical seven-day stretch averaged 0.3% and rose 58% of the time."],["What happens if there is no Santa Claus rally?","Historically, returns afterward have been weaker but still positive on average. LPL found the S&P 500 averaged a 6.1% gain in the year after a negative Santa Claus rally, versus 10.4% after a positive one, and it gained over 20% in 2024 despite a down rally."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li>The <strong>Santa Claus rally</strong> is the stock market's habit of rising over the last five trading days of December and the first two trading days of January.</li>
+<li>From 1950 through 2025, the S&P 500 rose in that window 78% of the time, with an average gain of 1.3%, according to LPL Financial.</li>
+<li>This year's window runs from December 24 to January 5. The last three windows all ended with losses, so traders are watching closely.</li>
+</ul></div>
+
+<p>If "Santa Claus rally" is all over the market headlines this week, there's a reason. On December 30, <a href="https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/" target="_blank" rel="noopener">Fortune reported</a> that traders are "on edge as seasonal rally falters." Stocks have been pressured by higher bond yields and a Federal Reserve that <a href="https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/" target="_blank" rel="noopener">raised rates this month</a>. Here's what the term means and how much weight to give it.</p>
+
+<h2>What is the Santa Claus rally?</h2>
+<p>The Santa Claus rally is a seasonal pattern, not a law of nature. It describes the tendency of the S&P 500 to gain over a specific seven-day stretch around the holidays. Yale Hirsch spotted it and first published it in the 1973 edition of the Stock Trader's Almanac, <a href="https://stocktradersalmanac.com/Alert/20260105.aspx" target="_blank" rel="noopener">according to the Almanac</a>, which his son Jeffrey Hirsch now runs.</p>
+<p>Hirsch also left traders a rhyme that still gets quoted every December: "If Santa Claus should fail to call, bears may come to Broad and Wall." A bear market is a long, deep slide in stock prices, and Broad and Wall is the Manhattan street corner where the New York Stock Exchange stands.</p>
+
+<h2>When does the Santa Claus rally start and end?</h2>
+<p>The window covers the last five trading days of the year plus the first two trading days of the new year. It's measured from the close on the day before the window opens.</p>
+<p>This year, markets are closed on Friday, December 25, and Friday, January 1. That makes the trading days December 24, 28, 29, 30 and 31, then January 4 and 5. <a href="https://www.forbes.com/sites/antoniopequenoiv/2026/12/25/whats-santa-giving-wall-street-his-rally-could-determine-how-history-sees-2026-stock-market/" target="_blank" rel="noopener">Forbes noted</a> that this year's window ends January 5.</p>
+
+<h2>How often does the Santa Claus rally happen?</h2>
+<p>More often than not. <a href="https://www.lpl.com/research/blog/will-the-santa-claus-rally-spark-a-bullish-start-to-2026.html" target="_blank" rel="noopener">LPL Financial's research</a> on data from 1950 through 2025 found:</p>
+<ul>
+<li><strong>Average gain in the window:</strong> 1.3% for the S&P 500.</li>
+<li><strong>How often it rose:</strong> 78% of the time.</li>
+<li><strong>A typical seven-day stretch, for comparison:</strong> an average gain of 0.3%, rising 58% of the time.</li>
+</ul>
+<p>Lately, though, Santa has been a no-show. The 2025-26 window ended with the S&P 500 down 0.11%, from 6,909.79 on December 23, 2025, to 6,902.05 on January 5, 2026, the <a href="https://stocktradersalmanac.com/Alert/20260105.aspx" target="_blank" rel="noopener">Stock Trader's Almanac reported</a>. The two windows before that were also negative.</p>
+
+<h2>Why does the Santa Claus rally happen?</h2>
+<p>Nobody knows for sure, and there's no single accepted explanation. <a href="https://www.chase.com/personal/investments/learning-and-insights/article/santa-claus-rally-december-is-usually-strong-month-for-stock-market" target="_blank" rel="noopener">Chase</a> lists a few common theories:</p>
+<ul>
+<li><strong>Tax timing.</strong> Some investors hold off on selling winners until January, which pushes their capital gains taxes into the next year.</li>
+<li><strong>Quieter news.</strong> Companies tend to release fewer negative announcements around the holidays.</li>
+<li><strong>Cash coming back.</strong> Money freed up by year-end tax-loss selling may be reinvested before the new year.</li>
+</ul>
+
+<h2>What happens if there's no Santa Claus rally?</h2>
+<p>A missed rally sounds ominous, but the record is mixed. <a href="https://www.lpl.com/research/blog/will-the-santa-claus-rally-spark-a-bullish-start-to-2026.html" target="_blank" rel="noopener">LPL found</a> that from 1950 through 2025:</p>
+<ul>
+<li><strong>After a positive Santa Claus rally:</strong> January averaged a 1.4% gain, and the following year averaged 10.4%.</li>
+<li><strong>After a negative one:</strong> January averaged a 0.1% loss, and the following year averaged 6.1%.</li>
+</ul>
+<p>Recent years show why one week is a weak forecast. The <a href="https://stocktradersalmanac.com/Alert/20260105.aspx" target="_blank" rel="noopener">Almanac noted</a> that 2024 began after a down rally and the S&P 500 still gained over 20% that year. In 2025, a down rally was followed by a tariff-driven selloff, and the index fell 18.9% from its February closing high to its April 8 closing low.</p>
+
+<h2>Where this year's rally stands</h2>
+<p>The window started well. The S&P 500 closed at 7,378.44 on December 23, <a href="https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854" target="_blank" rel="noopener">the AP reported</a>, then rose 0.7% on Christmas Eve. It has slipped since. On December 29 it closed at 7,393.40, about 0.2% above its December 23 close, as the 10-year Treasury yield rose to 5.06%, <a href="https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/" target="_blank" rel="noopener">the AP reported</a>. Four trading days remain, and Fed meeting minutes are due December 30.</p>
+
+<h2>What it means for everyday investors</h2>
+<ul>
+<li><strong>Don't trade on the calendar.</strong> A pattern that misses about one year in five, and has missed three years running, is not a plan. Seven trading days barely register in a decades-long retirement account.</li>
+<li><strong>Keep investing on schedule.</strong> Steady contributions, like <a href="/investing/dollar-cost-averaging-explained/">dollar-cost averaging</a>, take the guesswork out of timing.</li>
+<li><strong>Stay diversified.</strong> A simple <a href="/investing/how-to-build-a-three-fund-portfolio/">three-fund portfolio</a> spreads your risk so one rough week matters less.</li>
+<li><strong>Know what a real drop looks like.</strong> Read up on <a href="/trending/what-is-a-stock-market-correction-and-should-you-worry/">what a stock market correction is</a> before reacting to holiday headlines.</li>
+</ul>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>January barometer:</strong> the idea that how the S&P 500 does in January hints at how it will do for the whole year.</li>
+<li><strong>January effect:</strong> the theory that stocks, especially smaller ones, tend to rise in January.</li>
+<li><strong>Tax-loss harvesting:</strong> selling investments at a loss to offset taxable gains, which many investors do in December.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>The Santa Claus rally is a real historical pattern: since 1950, the S&P 500 has usually risen over the last five trading days of December and the first two of January. But it's a tendency, not a promise. It has failed three years in a row, and the years that followed were a mix of strong gains and sharp drops. The best gift you can give your portfolio is a steady plan that doesn't depend on one week.</p>
+
+<p class="art-note">Figures cited are from LPL Financial, the Stock Trader's Almanac, the Associated Press and other news reports as of December 30, 2026, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+`},
   "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": {
     cat:"trending",
     title:"How I Broke Into Private Equity: An Untraditional Path Into an Industry I Knew Little About",
@@ -4117,6 +4191,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-santa-claus-rally-mean": ["what-does-vix-mean","dollar-cost-averaging-explained","how-to-build-a-three-fund-portfolio","compound"],
   "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": ["how-a-banker-would-read-your-household-finances-8-company-terms-explained","what-does-merger-mean","how-to-start-investing-with-100","compound"],
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": ["index-funds-vs-etfs-whats-the-difference","how-to-build-a-three-fund-portfolio","how-to-start-investing-with-100","compound"],
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": ["what-does-merger-mean","what-happens-when-the-fed-raises-interest-rates","how-much-should-be-in-your-emergency-fund","compound"],
@@ -4502,6 +4577,7 @@ const TOOL_PAGES = {
    (a 1200x630 image in assets/posts/, shown uncropped).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-santa-claus-rally-mean": { id: "photo-1765886663894-c4ad88738a6c", alt: "Giant red Christmas ornaments stacked in front of city buildings" },
   "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": { id: "photo-1705507367127-c90cc471517d", alt: "Looking up at tall office buildings in New York's Financial District" },
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": { src: "/assets/posts/earnings-doubled-stock-still-100.jpg", credit: "Graphic by Daily Wealth Mindset", alt: "Buildings growing taller beside a $100 price tag, with the headline: Earnings doubled. Why is the stock still $100?" },
   "how-a-banker-would-read-your-household-finances-8-company-terms-explained": { id: "photo-1762427354051-a9bdb181ae3b", alt: "Desk with a calculator, charts and binders" },
