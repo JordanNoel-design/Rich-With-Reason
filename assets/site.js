@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-29",
-  "term": "Geopolitical risk",
-  "def": "The chance that wars, military strikes, sanctions or other tensions between countries hurt the economy and markets. When it rises, investors often get more cautious and businesses may hold back on investing.",
-  "why": "U.S. stocks slipped Dec. 28 as investors weighed a U.S. strike on Cuba and a chip export controls bill; the S&P 500 closed down 0.16%.",
+  "date": "2026-12-30",
+  "term": "Death cross",
+  "def": "A chart signal that appears when a stock's or index's average price over the last 50 days falls below its average over the last 200 days. Traders read it as a warning of a longer slide, though it often shows up after prices have already dropped.",
+  "why": "The S&P 500 and the Dow both flashed a death cross on Dec. 29; the last one came in April 2025, after the 'Liberation Day' tariffs, Benzinga reported.",
   "source": {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    "name": "Yahoo Finance (Benzinga)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html"
   },
-  "link": "/trending/what-is-a-stock-market-correction-and-should-you-worry/",
-  "linkText": "Related: What a market correction is"
+  "link": "/trending/",
+  "linkText": "More trending money news"
 };
 /* BUZZWORD:END */
 
