@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-30",
-  "term": "Death cross",
-  "def": "A chart signal that appears when a stock's or index's average price over the last 50 days falls below its average over the last 200 days. Traders read it as a warning of a longer slide, though it often shows up after prices have already dropped.",
-  "why": "The S&P 500 and the Dow both flashed a death cross on Dec. 29; the last one came in April 2025, after the 'Liberation Day' tariffs, Benzinga reported.",
+  "date": "2026-12-31",
+  "term": "Neutral rate",
+  "def": "The interest rate level that neither speeds up nor slows down the economy. When the Fed's rate is above it, borrowing costs act as a brake on spending and inflation; when it's below, they give the economy a push.",
+  "why": "Fed minutes released Dec. 30 show several officials raised their neutral rate estimates, citing strong investment demand and productivity growth, after a quarter-point hike to 4% to 4.25%.",
   "source": {
-    "name": "Yahoo Finance (Benzinga)",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html"
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
+  "linkText": "Related: What happens when the Fed raises rates?"
 };
 /* BUZZWORD:END */
 
