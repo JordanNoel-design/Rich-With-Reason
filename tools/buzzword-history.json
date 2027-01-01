@@ -223,5 +223,10 @@
     "date": "2026-12-31",
     "term": "Neutral rate",
     "source": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+  },
+  {
+    "date": "2027-01-01",
+    "term": "Minimum wage",
+    "source": "https://fox29.com/news/16-states-boosting-minimum-wage"
   }
 ]

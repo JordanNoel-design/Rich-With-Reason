@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2026-12-31",
-  "term": "Neutral rate",
-  "def": "The interest rate level that neither speeds up nor slows down the economy. When the Fed's rate is above it, borrowing costs act as a brake on spending and inflation; when it's below, they give the economy a push.",
-  "why": "Fed minutes released Dec. 30 show several officials raised their neutral rate estimates, citing strong investment demand and productivity growth, after a quarter-point hike to 4% to 4.25%.",
+  "date": "2027-01-01",
+  "term": "Minimum wage",
+  "def": "The lowest hourly pay employers can legally give most workers. The federal minimum is $7.25 an hour, and when a state or city sets a higher rate, that higher rate applies.",
+  "why": "Sixteen states raise their minimum wages on Jan. 1, and an Economic Policy Institute analysis cited by FOX 29 says about 6.6 million workers will get a raise.",
   "source": {
-    "name": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    "name": "FOX 29",
+    "url": "https://fox29.com/news/16-states-boosting-minimum-wage"
   },
-  "link": "/trending/what-happens-when-the-fed-raises-interest-rates/",
-  "linkText": "Related: What happens when the Fed raises rates?"
+  "link": "/trending/",
+  "linkText": "More trending money news"
 };
 /* BUZZWORD:END */
 
