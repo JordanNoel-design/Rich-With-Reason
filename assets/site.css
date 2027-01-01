@@ -367,3 +367,20 @@
   .fin-table th:last-child,.fin-table td:last-child{text-align:right;white-space:nowrap}
   .fin-table thead th{background:var(--green-tint);border-bottom:2px solid var(--green)}
   .fin-cap{font-size:.85rem;color:var(--ink-soft);margin-top:4px}
+
+  /* Wealth Builder spreadsheet page + home page band */
+  .wb-actions{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;margin-top:26px} .wb-actions span{font-size:.88rem;opacity:.9}
+  .wb-shot{max-width:1000px;margin:40px auto 0;padding:0 24px}
+  .wb-shot img{width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);background:var(--white)}
+  .wb-shot figcaption{font-size:.82rem;color:#5a6961;margin-top:10px;text-align:center}
+  .wb-tabs td{vertical-align:top} .wb-tabs td:first-child{min-width:130px}
+  .wb-again{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;margin:32px 0 0}
+  .article .wb-again a.btn{color:var(--ink);text-decoration:none}
+  .wb-cta{margin:0 0 22px}
+  .wb-home{padding:24px 0 40px}
+  .wb-band{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:var(--green-dark);color:#fff;border-radius:24px;padding:44px 48px 0;overflow:hidden}
+  .wb-band>div{padding-bottom:44px} .wb-band .eyebrow{color:var(--gold)} .wb-band h2{margin:8px 0 12px} .wb-band p{color:#cfe3d8;margin-bottom:22px}
+  .wb-thumb{align-self:end;height:290px;overflow:hidden;border-radius:12px 12px 0 0;background:var(--white)}
+  .wb-thumb img{width:100%;min-width:520px;max-width:none;height:auto}
+  @media(max-width:860px){.wb-band{grid-template-columns:1fr;gap:0;padding:32px 24px 0} .wb-band>div{padding-bottom:28px} .wb-thumb{height:190px}}
+  @media(max-width:560px){.wb-cta{flex-wrap:wrap} .wb-cta .go{margin-left:60px}}

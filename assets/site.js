@@ -29,6 +29,7 @@ const ICON = {
   "debt": svgIcon('<rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/>'),
   "emergency": svgIcon('<path d="M3 12a9 9 0 0 1 18 0z"/><path d="M12 12v6a2 2 0 0 0 4 0"/><path d="M12 3v0"/>'),
   "millionaire": svgIcon('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>'),
+  "sheet": svgIcon('<rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9.5h17M3.5 14.7h17M9.5 9.5V20"/>'),
   "mail": svgIcon('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'),
 };
 // "top" = the three guides shown first on a topic page ("Popular"), picked from Search Console:
@@ -4463,12 +4464,33 @@ const STATIC_PAGES = [
   {path:"privacy", page:"legal", title:"Privacy Policy — Rich With Reason", desc:"How Rich With Reason collects, uses and protects your information, including newsletter signups, site analytics and ads, who we share it with and your choices."},
   {path:"terms", page:"legal", title:"Terms of Use — Rich With Reason", desc:"Terms of use for Rich With Reason's guides, calculators and The Weekly Reason newsletter, including why everything here is education, not financial advice."},
   {path:"disclaimer", page:"legal", title:"Disclaimer and Disclosures — Rich With Reason", desc:"Rich With Reason is for education only and is not financial advice. Read our full disclaimer and advertising disclosures."},
-  {path:"calculators", page:"tools", title:"Free Money Calculators — Rich With Reason", desc:"Free, simple money calculators with no sign-up: see compound interest growth, your debt payoff date, your emergency fund size and when you'd hit $1 million."},
+  {path:"calculators", page:"tools", title:"Free Money Calculators and Tools — Rich With Reason", desc:"Free money calculators and a free Excel wealth tracker, no sign-up: see compound growth, your debt payoff date, your emergency fund size and your net worth."},
+  {path:"wealth-builder", page:"download", title:"Free Net Worth Tracker Spreadsheet for Excel (2027)", desc:"Free Excel download: track your income, spending, savings rate, net worth, debt payoff, dividends and financial independence in one simple monthly check-in.", image:"/assets/img/wealth-builder-share.png", imageAlt:"The free Rich With Reason Wealth Builder spreadsheet, shown with example numbers"},
   {path:"compound-calculator", page:"tool", tool:"compound", title:"Free Compound Interest Calculator With Monthly Contributions", desc:"Free compound interest calculator with monthly deposits and daily, monthly or yearly compounding. See your future balance and how much of it is interest."},
   {path:"debt-payoff-calculator", page:"tool", tool:"debt", title:"Debt Payoff Calculator: When Will I Be Debt-Free? — Rich With Reason", desc:"Free debt payoff calculator: enter your balance, APR and monthly payment to see your debt-free date, total interest and how much paying extra saves."},
   {path:"emergency-fund-calculator", page:"tool", tool:"emergency", title:"Emergency Fund Calculator: How Much Do I Need? — Rich With Reason", desc:"Free emergency fund calculator: find out how much you need for 3 to 12 months of expenses and how long it will take to save it."},
   {path:"millionaire-calculator", page:"tool", tool:"millionaire", title:"How Long Until I'm a Millionaire? Calculator — Rich With Reason", desc:"Free millionaire calculator: see the age you'd reach $1 million based on your savings, monthly investing and expected return."},
 ];
+
+/* The free Wealth Builder spreadsheet (/wealth-builder/). The workbook is in /downloads/. */
+const WEALTH_BUILDER = {
+  slug:"wealth-builder", file:"/downloads/Rich-With-Reason-Wealth-Builder.xlsx", name:"Wealth Builder spreadsheet", icon:"sheet",
+  blurb:"A free Excel workbook that tracks your savings rate, net worth, debt payoff and path to financial independence.",
+  tabs:[
+    ["Monthly Tracker","Start here. Enter your income, spending, account balances and debt once a month. It works out what you kept, your savings rate and your net worth, and charts your net worth across the year."],
+    ["Investments and Dividends","Optional. See the gain or loss on up to 10 investments or accounts, and log the dividends you reinvest or take as cash."],
+    ["Debt Payoff","Optional. List up to 10 debts to see roughly how long each will take to pay off, the interest left to pay and which one has the highest rate."],
+    ["Financial Independence","Optional. Turn your yearly spending into an investment target, then see how far along you are and about how many years are left."],
+    ["Business","Optional. Keep side hustle or business money separate from your personal money, month by month."],
+  ],
+  faq:[
+    ["Is the Wealth Builder really free?","Yes. There is no cost and no sign-up. Click the download button and the Excel file saves to your device."],
+    ["Does it work in Google Sheets?","It was built for Microsoft Excel. It uses standard formulas and no macros, so you can also upload it to Google Drive and open it with Google Sheets, though some formatting may look a little different."],
+    ["Can Rich With Reason see the numbers I enter?","No. The spreadsheet is a file on your own device, and nothing you type into it is sent to us. Keep it somewhere safe, and leave out account numbers and passwords."],
+    ["How is the savings rate calculated?","It is your total income minus living expenses and debt payments, divided by your total income. If $5,200 comes in and $3,500 goes out, you kept $1,700, which is a savings rate of about 33%."],
+    ["Can I use it again next year?","Yes. Save a blank copy before you start. Next year, open the blank copy and change the year at the top of the Monthly Tracker, and the month labels on every tab update."],
+  ],
+};
 
 /* Explainer text and common questions for each calculator page. */
 const TOOL_PAGES = {
@@ -4949,7 +4971,7 @@ function renderContact(){
 }
 
 // Legal pages: Privacy Policy, Terms of Use, Disclaimer and Disclosures
-const LEGAL_UPDATED = "December 28, 2026";
+const LEGAL_UPDATED = "January 1, 2027";
 const LEGAL = {
   privacy: { h1:"Privacy Policy", dek:"What information Rich With Reason collects, why, and the choices you have.", body:`
 <p>Rich With Reason (richwithreason.com) is owned and operated by its founder ("Rich With Reason," "we," "us"). This policy explains what information we collect when you visit the site, subscribe to The Weekly Reason or email us, and how we use it. We keep it short and plain on purpose.</p>
@@ -4958,7 +4980,7 @@ const LEGAL = {
 <ul>
 <li><strong>Newsletter signups.</strong> When you subscribe, we collect your email address and, if you choose to give them, your first name and the topics you're interested in.</li>
 <li><strong>Emails you send us.</strong> If you write to us, we receive your email address, your message and anything else you choose to include.</li>
-<li><strong>Usage data.</strong> We use Google Analytics (loaded through Google Tag Manager) to understand how the site is used. It uses cookies and similar technology to collect information such as the pages you view, which calculators you use, how you arrived at the site, your device and browser type, and your approximate location (city or region level). Google processes your IP address to provide this service.</li>
+<li><strong>Usage data.</strong> We use Google Analytics (loaded through Google Tag Manager) to understand how the site is used. It uses cookies and similar technology to collect information such as the pages you view, which calculators you use, which files you download, how you arrived at the site, your device and browser type, and your approximate location (city or region level). Google processes your IP address to provide this service.</li>
 <li><strong>Advertising.</strong> Ads on Rich With Reason are served by Google through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet. When an ad loads, Google receives your IP address, details about your device and browser and the page you're viewing.</li>
 <li><strong>Newsletter activity.</strong> Like most email newsletters, The Weekly Reason is sent through Wix, which can record whether an email was opened and which links were clicked. We use this only to see which topics are useful.</li>
 <li><strong>Photos.</strong> Most article photos load from Unsplash (images.unsplash.com), which receives your IP address and basic browser details when an image loads, like any website you visit. A few graphics, such as those supplied by guest authors, are hosted with the site itself.</li>
@@ -5022,8 +5044,8 @@ const LEGAL = {
 <h2>Accuracy</h2>
 <p>We work hard to keep guides accurate and to note the date of figures like rates, limits and fees. Financial rules and numbers change often, though, and we can't promise that everything is complete, current or error-free. Always confirm important details with the provider or an official source. If you spot a mistake, please <a href="/contact/">let us know</a>.</p>
 
-<h2>Calculators</h2>
-<p>Our calculators give estimates based on the numbers you enter and simplified assumptions, such as steady returns. Results are hypothetical, aren't guaranteed and may differ from what a bank, lender or investment actually produces.</p>
+<h2>Calculators and spreadsheets</h2>
+<p>Our calculators and downloadable spreadsheets give estimates based on the numbers you enter and simplified assumptions, such as steady returns. Results are hypothetical, aren't guaranteed and may differ from what a bank, lender or investment actually produces.</p>
 
 <h2>Our content</h2>
 <p>The text, graphics, logo, calculators and design of Rich With Reason are owned by Rich With Reason and protected by copyright and other laws. Most article photos come from Unsplash, are used under the free Unsplash License and belong to their photographers; they aren't covered by the permissions below. Guest posts, including any graphics the guest author supplied, are by the outside author named on the post, who may own the rights to them, so the permissions below don't cover them either. You're welcome to read, print and share links to our guides for your own personal, non-commercial use, and to quote a short excerpt with credit and a link back. Please don't copy, republish, sell or create derivative works from substantial parts of the site, or scrape or harvest its content, including to train AI models, without our written permission.</p>
@@ -5151,13 +5173,51 @@ function renderToolsHub(){
     <div class="wrap">
       <div class="crumbs"><a href="/">Home</a> › Tools</div>
       <div class="eyebrow" style="color:var(--gold);margin-top:14px">Free money tools</div>
-      <h1>Money calculators</h1>
-      <p class="dek">Simple, free calculators that answer the money questions people ask most. No sign-up, nothing to download.</p>
+      <h1>Money calculators and tools</h1>
+      <p class="dek">Simple, free calculators that answer the money questions people ask most. No sign-up. There's also a free spreadsheet if you'd rather keep track in Excel.</p>
     </div>
   </div>
   <section>
-    <div class="wrap"><div class="cats tools-grid">${TOOL_KEYS.map(k=>{const t=TOOLS[k]; return `<a class="cat" href="/${t.slug}/"><div class="ico" style="background:var(--green-tint);color:var(--green)">${ICON[t.icon]}</div><h3>${t.name}</h3><p>${t.blurb}</p><span class="go">Open the calculator →</span></a>`;}).join("")}</div></div>
+    <div class="wrap"><a class="tool-cta wb-cta" href="/${WEALTH_BUILDER.slug}/"><span class="ico" style="color:var(--green)">${ICON[WEALTH_BUILDER.icon]}</span><span><b>Free download: ${WEALTH_BUILDER.name}</b><small>${WEALTH_BUILDER.blurb}</small></span><span class="go">Get it free →</span></a>
+    <div class="cats tools-grid">${TOOL_KEYS.map(k=>{const t=TOOLS[k]; return `<a class="cat" href="/${t.slug}/"><div class="ico" style="background:var(--green-tint);color:var(--green)">${ICON[t.icon]}</div><h3>${t.name}</h3><p>${t.blurb}</p><span class="go">Open the calculator →</span></a>`;}).join("")}</div></div>
   </section>`;
+}
+
+// Free spreadsheet page (/wealth-builder/)
+function renderDownload(){
+  const w=WEALTH_BUILDER, btn=`<a class="btn btn-gold" href="${w.file}" download data-download="wealth-builder">Download the free Excel file</a>`;
+  $("#page-download").innerHTML = `
+  <div class="art-hero about-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="/">Home</a> › <a href="/calculators/">Tools</a> › ${w.name}</div>
+      <div class="eyebrow" style="color:var(--gold);margin-top:14px">Free download</div>
+      <h1>The Wealth Builder: a free net worth and savings rate tracker</h1>
+      <p class="dek">One simple Excel workbook for your whole financial picture. Check in once a month and see what you kept, what you own, what you owe and how far you've come.</p>
+      <div class="wb-actions">${btn}<span>Excel (.xlsx), 24 KB. No sign-up, no macros.</span></div>
+    </div>
+  </div>
+  <figure class="wb-shot"><img src="/assets/img/wealth-builder-preview.webp" width="1400" height="1180" alt="The Monthly Tracker tab with example numbers: income, spending, savings rate, net worth and a chart of net worth by month"><figcaption>The Monthly Tracker tab, filled in with made-up example numbers. Your download starts blank.</figcaption></figure>
+  <article class="article">
+    <h2>What it tracks</h2>
+    <p>Only the first tab matters each month. The other four are there if you want them.</p>
+    <table class="weights wb-tabs"><thead><tr><th>Tab</th><th>What it does</th></tr></thead><tbody>${w.tabs.map(([n,d])=>`<tr><td><strong>${n}</strong></td><td>${d}</td></tr>`).join("")}</tbody></table>
+    <h2>How to use it</h2>
+    <ol>
+      <li><strong>Download it and save a blank copy.</strong> You'll want a clean one for next year.</li>
+      <li><strong>Fill in the yellow cells only.</strong> Gray and green cells do the math for you.</li>
+      <li><strong>Enter your income and spending for the month.</strong> Use take-home pay, and leave out transfers between your own accounts.</li>
+      <li><strong>Enter your month-end balances.</strong> Add up your cash, investments, other assets and debts.</li>
+      <li><strong>Come back next month.</strong> One month is a snapshot. A few in a row show you the trend.</li>
+    </ol>
+    <h2>The two numbers to watch</h2>
+    <p><strong>Your savings rate</strong> is the share of your income you keep. If $5,200 comes in and $3,500 goes out, you kept $1,700, or about 33%. Here's <a href="/financial-freedom/why-your-savings-rate-matters-more-than-returns/">why your savings rate matters more than returns</a> when you're starting out.</p>
+    <p><strong>Your net worth</strong> is what you own minus what you owe. It can be negative, especially with student loans or credit card debt. What counts is the direction it moves over time.</p>
+    <div class="callout"><strong>Example:</strong> On the Financial Independence tab, $40,000 a year of spending and a 4% withdrawal rate gives a target of $1,000,000. Starting with $50,000 and investing $1,000 a month at an assumed 5% return after inflation, you'd get there in about 29 and a half years. Both percentages are examples you can change, and real returns won't be steady. Read more about <a href="/financial-freedom/the-4-rule-in-plain-english/">the 4% rule</a> and <a href="/financial-freedom/how-to-calculate-your-financial-independence-number/">how to find your number</a>.</div>
+    <div class="wb-again">${btn}<a href="#newsletter" data-scroll>Get The Weekly Reason, our free Sunday email →</a></div>
+    ${faqHTML(w.faq)}
+    <div class="more-tools"><b>More free tools</b>${TOOL_KEYS.map(k=>`<a href="/${TOOLS[k].slug}/">${TOOLS[k].name} →</a>`).join("")}</div>
+    <p class="art-note">The Wealth Builder is for education and personal, non-commercial use only. Its results are estimates based on the numbers and assumptions you enter; real results vary and aren't guaranteed. It doesn't calculate taxes. Investing involves risk, including possible loss of principal. This page and the spreadsheet aren't financial, investment or tax advice.</p>
+  </article>`;
 }
 
 // One calculator page
@@ -5176,7 +5236,7 @@ function renderToolPage(key){
   <section class="calc-page"><div class="wrap">${toolWidget(key, true)}</div></section>
   <article class="article">${c.body}
     ${faqHTML(c.faq)}
-    <div class="more-tools"><b>More free tools</b>${others}</div>
+    <div class="more-tools"><b>More free tools</b>${others}<a href="/${WEALTH_BUILDER.slug}/">${WEALTH_BUILDER.name} (Excel) →</a></div>
     <p class="art-note">Results are hypothetical estimates for education only and assume steady rates; real results vary and aren't guaranteed. Investing involves risk, including possible loss of principal, and past performance doesn't guarantee future results. This page isn't financial advice.</p>
   </article>`;
 }
@@ -5184,11 +5244,11 @@ function renderToolPage(key){
 // Router
 function route(){
   const [slug, aslug] = location.pathname.split("/").filter(Boolean);
-  const navSlug = (slug==="calculators" || TOOL_KEYS.some(k=>TOOLS[k].slug===slug)) ? "calculators" : slug;
+  const navSlug = (slug==="calculators" || slug===WEALTH_BUILDER.slug || TOOL_KEYS.some(k=>TOOLS[k].slug===slug)) ? "calculators" : slug;
   document.querySelectorAll(".menu a").forEach(a=>a.classList.toggle("active",a.dataset.slug===navSlug));
   $("#menu").classList.remove("open");
   const sp = !aslug && STATIC_PAGES.find(p=>p.path===slug);
-  if(sp){ ({about:renderAbout, contact:renderContact, legal:renderLegal, tools:renderToolsHub, tool:p=>renderToolPage(p.tool)})[sp.page](sp); show(sp.page); setMeta(sp.title, sp.desc); }
+  if(sp){ ({about:renderAbout, contact:renderContact, legal:renderLegal, tools:renderToolsHub, download:renderDownload, tool:p=>renderToolPage(p.tool)})[sp.page](sp); show(sp.page); setMeta(sp.title, sp.desc); }
   else if(bySlug[slug] && aslug){ const t = renderArticle(bySlug[slug], aslug), A = ARTICLES[aslug]||{}; show("art"); setMeta(withBrand(A.seo||t), A.metaDesc||A.dek); }
   else if(bySlug[slug]){ renderCat(bySlug[slug]); show("cat"); fitSticky(); setMeta(bySlug[slug].name+" — Rich With Reason", bySlug[slug].metaDesc||bySlug[slug].blurb); }
   else {
@@ -5223,6 +5283,8 @@ document.addEventListener("click",e=>{
   const a = e.target.closest("[data-scroll]");
   if(a){ e.preventDefault(); $("#newsletter").scrollIntoView({behavior:"smooth"}); $("#menu").classList.remove("open"); }
   const l = e.target.closest("a[href^='/']");
+  // File downloads are left to the browser.
+  if(l && l.hasAttribute("download")){ try { (window.dataLayer=window.dataLayer||[]).push({event:"tool_download", tool:l.dataset.download}); } catch(_){} return; }
   if(l && !a && !l.target && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button===0){
     e.preventDefault();
     if(l.getAttribute("href")!==location.pathname) history.pushState(null,"",l.getAttribute("href"));

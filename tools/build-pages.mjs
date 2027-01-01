@@ -103,8 +103,8 @@ function write(rel, html) {
 
 // Topic and article data, for the list of pages to build.
 const ctx = {};
-vm.runInNewContext(js.slice(0, js.indexOf("const bySlug")) + "\nthis.CATS = CATS; this.ARTICLES = ARTICLES; this.STATIC_PAGES = STATIC_PAGES; this.TOOLS = TOOLS; this.TOOL_PAGES = TOOL_PAGES; this.PHOTOS = PHOTOS; this.REDIRECTS = typeof REDIRECTS === \"undefined\" ? {} : REDIRECTS;", ctx);
-const { CATS, ARTICLES, STATIC_PAGES, TOOLS, TOOL_PAGES, PHOTOS, REDIRECTS } = ctx;
+vm.runInNewContext(js.slice(0, js.indexOf("const bySlug")) + "\nthis.CATS = CATS; this.ARTICLES = ARTICLES; this.STATIC_PAGES = STATIC_PAGES; this.TOOLS = TOOLS; this.TOOL_PAGES = TOOL_PAGES; this.WEALTH_BUILDER = WEALTH_BUILDER; this.PHOTOS = PHOTOS; this.REDIRECTS = typeof REDIRECTS === \"undefined\" ? {} : REDIRECTS;", ctx);
+const { CATS, ARTICLES, STATIC_PAGES, TOOLS, TOOL_PAGES, WEALTH_BUILDER, PHOTOS, REDIRECTS } = ctx;
 // Article share image: its Unsplash photo cropped to 1200x630 (the size social sites expect).
 const shareImg = s => PHOTOS[s] && PHOTOS[s].src ? SITE + PHOTOS[s].src : PHOTOS[s] ? `https://images.unsplash.com/${PHOTOS[s].id}?auto=format&fit=crop&w=1200&h=630&q=80` : null;
 const slugify = t => t.toLowerCase().replace(/&/g, " and ").replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
@@ -143,8 +143,12 @@ for (const p of STATIC_PAGES) {
     ld.push({ "@context": "https://schema.org", "@type": "WebApplication", name: t.name, url: SITE + path, description: p.desc,
       applicationCategory: "FinanceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, author: AUTHOR },
       crumbs([["Home", "/"], ["Tools", "/calculators/"], [t.name, path]]), ...faqLd(TOOL_PAGES[p.tool].faq));
+  } else if (p.page === "download") {
+    ld.push({ "@context": "https://schema.org", "@type": "DigitalDocument", name: "Rich With Reason Wealth Builder", url: SITE + path, description: p.desc,
+      encodingFormat: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", isAccessibleForFree: true, author: AUTHOR, publisher: PUBLISHER },
+      crumbs([["Home", "/"], ["Tools", "/calculators/"], [WEALTH_BUILDER.name, path]]), ...faqLd(WEALTH_BUILDER.faq));
   } else ld.push(crumbs([["Home", "/"], [p.title.split(" — ")[0], path]]));
-  write(`${p.path}/index.html`, build({ pathname: path, desc: p.desc, page: p.page, ld }));
+  write(`${p.path}/index.html`, build({ pathname: path, desc: p.desc, page: p.page, ld, image: p.image ? SITE + p.image : undefined, imageAlt: p.imageAlt }));
   urls.push(SITE + path); n++;
 }
 for (const c of CATS) {
