@@ -45,7 +45,7 @@ const CATS = [
    intro:"Start here if you're new. Budgeting, emergency funds, taxes and everyday money habits — explained step by step, with no judgment and no jargon.",
    sub:["Budgeting","Emergency Fund","Taxes","Saving Money","Money Habits"],
    steps:[["Track one month of spending","You can't change what you can't see.","/personal-finance/the-50-30-20-budget-explained-with-examples/"],["Build a starter emergency fund","Aim for $1,000, then 3–6 months of expenses.","/personal-finance/how-much-should-be-in-your-emergency-fund/"],["Choose a budget style","50/30/20, zero-based or pay-yourself-first.","/trending/the-3-account-system-that-makes-saving-automatic/"],["Set one money goal","Specific, dated and automated.","/personal-finance/sinking-funds-the-stress-free-way-to-save/"]],
-   posts:["How much does Thanksgiving cost in 2026?","The 50/30/20 budget, explained with examples","How much should be in your emergency fund?","Sinking funds: the stress-free way to save","Tax refunds vs. adjusting your withholding","20 painless ways to cut monthly bills","How to talk about money with your partner"],
+   posts:["What does 'Saver's Match' mean?","How much does Thanksgiving cost in 2026?","The 50/30/20 budget, explained with examples","How much should be in your emergency fund?","Sinking funds: the stress-free way to save","Tax refunds vs. adjusting your withholding","20 painless ways to cut monthly bills","How to talk about money with your partner"],
    terms:[["Net worth","What you own minus what you owe."],["Sinking fund","Saving monthly for a known future expense."],["Zero-based budget","Every dollar gets a job before the month begins."]]},
   {slug:"financial-freedom", name:"Financial Freedom", ico:ICON["financial-freedom"], color:"#0f5b3f", tint:"#e7f2ec",
    blurb:"FIRE, side income and the path to choosing how you spend your time.",
@@ -86,6 +86,72 @@ const CATS = [
    dashes, e.g. "how-to-build-credit-with-no-credit-history"). Any card whose title has
    no entry here opens a "coming soon" page instead of a dead link. */
 const ARTICLES = {
+  "what-does-savers-match-mean": {
+    cat:"personal-finance",
+    title:"What does 'Saver's Match' mean?",
+    dek:"A new federal retirement match starts with 2027 contributions, and it could add up to $1,000 a year to your account. Here's what the Saver's Match is, who qualifies, how to claim it and how it differs from the Saver's Credit.",
+    metaDesc:"What is the Saver's Match? The new federal program adds up to $1,000 a year to eligible savers' retirement accounts. Who qualifies, income limits and how to claim it.",
+    date:"Jan 1, 2027", read:"6 min read",
+    seo:"What Is the Saver's Match? The $1,000 Retirement Match Explained",
+    faq:[["What is the Saver's Match?","The Saver's Match is a federal program that deposits up to $1,000 a year into the retirement account of an eligible low- or moderate-income saver. It matches 50% of the first $2,000 contributed, starting with contributions made for 2027."],["Who qualifies for the Saver's Match?","You must be at least 18, not a full-time student and not claimed as a dependent. For 2027, the match phases out completely at modified adjusted gross income of $35,500 for single filers, $53,250 for heads of household and $71,000 for married couples filing jointly, according to the IRS."],["How do you claim the Saver's Match?","You claim it for 2027 contributions on your 2027 federal tax return, filed in 2028, using the new Form 8880-A. The IRS deposits the match into the retirement plan or IRA you designate, not into your refund."],["Does a Roth IRA qualify for the Saver's Match?","Yes, contributions to a Roth IRA count toward the match, the IRS says. But the Congressional Research Service notes the match itself must be deposited into a traditional, pre-tax account."]],
+    body:`
+<div class="tldr"><b>The short version</b>
+<ul>
+<li>The <strong>Saver's Match</strong> is a new federal program that adds up to $1,000 a year to the retirement account of an eligible low- or moderate-income saver.</li>
+<li>It matches 50% of the first $2,000 you contribute, and it counts contributions made for 2027 onward. You claim it on your 2027 tax return, filed in 2028.</li>
+<li>It replaces the Saver's Credit, a tax break that only helped people who owed income tax. The match goes into your account even if you owe little or no tax.</li>
+</ul></div>
+
+<p>If "Saver's Match" keeps popping up in your feed, there's a reason. It starts with contributions made for 2027, which means January 1 is day one. The IRS sent out a <a href="https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027" target="_blank" rel="noopener">reminder on December 3</a> and a <a href="https://content.govdelivery.com/accounts/USIRS/bulletins/436c146" target="_blank" rel="noopener">tax tip on December 17</a>, and <a href="https://kiplinger.com/taxes/big-federal-tax-changes-to-know-for-2027" target="_blank" rel="noopener">Kiplinger</a> put it first on its list of big federal tax changes for 2027. Here's what it means and whether it could put money in your pocket.</p>
+
+<h2>What is the Saver's Match?</h2>
+<p>The Saver's Match is a government matching contribution for retirement savers. It works a lot like an employer 401(k) match, except the U.S. Treasury pays it. According to the <a href="https://www.irs.gov/retirement-plans/savers-match" target="_blank" rel="noopener">IRS</a>, the match is 50% of the first $2,000 you put into a qualifying retirement plan or IRA each year, so the most you can get is $1,000 per person. For married couples filing jointly, the match is figured separately for each eligible spouse.</p>
+<p>It was created by the SECURE 2.0 Act of 2022, the <a href="https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027" target="_blank" rel="noopener">IRS says</a>, and it has been scheduled to start in 2027 ever since.</p>
+
+<h2>Who qualifies for the Saver's Match?</h2>
+<p>You need to be at least 18 by the end of the year, not a full-time student, not claimed as a dependent on someone else's return, and generally a U.S. resident, <a href="https://www.irs.gov/retirement-plans/savers-match" target="_blank" rel="noopener">per the IRS</a>. Your income also has to fall under these limits, based on modified adjusted gross income (MAGI) for 2027:</p>
+<ul>
+<li><strong>Single or married filing separately:</strong> full match up to $20,500; partial match from $20,501 to $35,499; no match at $35,500 or more.</li>
+<li><strong>Head of household:</strong> full match up to $30,750; partial match from $30,751 to $53,249; no match at $53,250 or more.</li>
+<li><strong>Married filing jointly:</strong> full match up to $41,000; partial match from $41,001 to $70,999; no match at $71,000 or more.</li>
+</ul>
+<p>In the partial range, the match shrinks as your income rises. The IRS says these limits will be adjusted for inflation after 2027. There's no minimum contribution.</p>
+
+<h2>How does the Saver's Match work?</h2>
+<p>The steps are simple:</p>
+<ul>
+<li><strong>Contribute.</strong> Put your own money into a 401(k), 403(b), governmental 457(b) or an IRA during 2027. Traditional and Roth contributions both count, <a href="https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027" target="_blank" rel="noopener">the IRS says</a>.</li>
+<li><strong>Claim it.</strong> When you file your 2027 return in 2028, you attach the new Form 8880-A to your Form 1040.</li>
+<li><strong>Get the deposit.</strong> The match goes into the retirement plan or IRA you designate, not into your tax refund.</li>
+</ul>
+<p>One detail matters for Roth savers. The <a href="https://www.everycrsreport.com/files/2025-09-04_IF11159_872d41ab671a9ad933a2f10478e4699bd8f6a45b.html" target="_blank" rel="noopener">Congressional Research Service</a> explains that while Roth contributions qualify, the match itself must be deposited into a traditional (pre-tax) account. If you only have a Roth, you may need a traditional account to receive it. The IRS says that starting in 2027, TrumpIRA.gov will list financial institutions that offer IRAs able to accept the match. Not sure which account type fits you? See our guide to <a href="/investing/roth-ira-vs-traditional-ira-simply-explained/">Roth vs. traditional IRAs</a>.</p>
+
+<h2>Saver's Match vs. Saver's Credit: what's the difference?</h2>
+<p>The old Saver's Credit also rewarded retirement saving, but it was a nonrefundable tax credit. It could only lower a tax bill you already had, so many low-income workers got little or nothing from it, according to the <a href="https://www.everycrsreport.com/files/2025-09-04_IF11159_872d41ab671a9ad933a2f10478e4699bd8f6a45b.html" target="_blank" rel="noopener">Congressional Research Service</a>. CRS found that only 5.7% of taxpayers claimed it, with an average credit of $191.</p>
+<p>The Saver's Match fixes that by paying into your account whether or not you owe tax. It replaces the Saver's Credit for retirement plan and IRA contributions, though the credit stays in place for contributions to ABLE accounts, <a href="https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027" target="_blank" rel="noopener">the IRS says</a>. Contributions made for 2026 don't qualify for the match.</p>
+<p>How many people could it help? The <a href="https://www.pew.org/zh/research-and-analysis/fact-sheets/2024/04/federal-savers-match-could-benefit-millions-of-low-to-moderate-income-americans" target="_blank" rel="noopener">Pew Charitable Trusts</a> wrote in 2024 that preliminary estimates show nearly 22 million Americans could benefit.</p>
+
+<h2>What it means for your money</h2>
+<ul>
+<li><strong>Check your income.</strong> If your 2027 income could land under the limits above, this is close to free money for saving you may already be doing.</li>
+<li><strong>Do the math.</strong> Saving about $167 a month adds up to $2,000 a year, enough for the full $1,000 match. Saving $1,000 earns up to $500.</li>
+<li><strong>Treat it as long-term money.</strong> The IRS warns that withdrawals before age 59&frac12; may face extra taxes and restrictions, so only put in what you can leave alone. Build your <a href="/personal-finance/how-much-should-be-in-your-emergency-fund/">emergency fund</a> too.</li>
+<li><strong>Remember it's separate from your employer's match.</strong> If your job offers a 401(k) match, you can get both.</li>
+</ul>
+<p>A bigger savings habit matters more than any single perk. Here's <a href="/financial-freedom/why-your-savings-rate-matters-more-than-returns/">why your savings rate matters more than returns</a>.</p>
+
+<h2>Related buzzwords</h2>
+<ul>
+<li><strong>Saver's Credit:</strong> the older, nonrefundable tax credit for retirement saving that the match mostly replaces.</li>
+<li><strong>SECURE 2.0:</strong> the 2022 retirement law that created the Saver's Match.</li>
+<li><strong>Employer match:</strong> money your employer adds to your 401(k) when you contribute.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>The Saver's Match is the government's version of a 401(k) match: save up to $2,000 for 2027 and, if your income qualifies, Uncle Sam adds up to $1,000 to your retirement account. You won't see the money until you file in 2028, but the saving that counts starts now.</p>
+
+<p class="art-note">Figures cited are from the IRS, the Congressional Research Service and the Pew Charitable Trusts as of January 1, 2027, and the income limits change with inflation after 2027. Rules could change as the IRS finalizes guidance and Form 8880-A. This post is for education only and is not investment advice.</p>
+`},
   "what-does-santa-claus-rally-mean": {
     cat:"investing",
     title:"What does 'Santa Claus rally' mean?",
@@ -4191,6 +4257,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
    Three hand-picked related articles for each post (ARTICLES keys), plus an optional calculator.
    Add an entry for every new article. */
 const RELATED = {
+  "what-does-savers-match-mean": ["roth-ira-vs-traditional-ira-simply-explained","tax-refunds-vs-adjusting-your-withholding","why-your-savings-rate-matters-more-than-returns","compound"],
   "what-does-santa-claus-rally-mean": ["what-does-vix-mean","dollar-cost-averaging-explained","how-to-build-a-three-fund-portfolio","compound"],
   "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": ["how-a-banker-would-read-your-household-finances-8-company-terms-explained","what-does-merger-mean","how-to-start-investing-with-100","compound"],
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": ["index-funds-vs-etfs-whats-the-difference","how-to-build-a-three-fund-portfolio","how-to-start-investing-with-100","compound"],
@@ -4577,6 +4644,7 @@ const TOOL_PAGES = {
    (a 1200x630 image in assets/posts/, shown uncropped).
    Never use Unsplash+ (plus.unsplash.com) or premium photos. Images load from Unsplash's CDN. */
 const PHOTOS = {
+  "what-does-savers-match-mean": { id: "photo-1634906344426-2ba0e7c91b09", alt: "Man sitting at a table with a jar of coins" },
   "what-does-santa-claus-rally-mean": { id: "photo-1765886663894-c4ad88738a6c", alt: "Giant red Christmas ornaments stacked in front of city buildings" },
   "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": { id: "photo-1705507367127-c90cc471517d", alt: "Looking up at tall office buildings in New York's Financial District" },
   "5-questions-i-ask-before-buying-a-stock-for-the-long-term": { src: "/assets/posts/earnings-doubled-stock-still-100.jpg", credit: "Graphic by Daily Wealth Mindset", alt: "Buildings growing taller beside a $100 price tag, with the headline: Earnings doubled. Why is the stock still $100?" },
