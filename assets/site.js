@@ -31,12 +31,16 @@ const ICON = {
   "millionaire": svgIcon('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>'),
   "mail": svgIcon('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'),
 };
+// "top" = the three guides shown first on a topic page ("Popular"), picked from Search Console:
+// most Google clicks first, then most Google impressions. Titles must also be in "posts".
+// "posts" stays newest first, so new articles still go at the front of that list.
 const CATS = [
   {slug:"trending", name:"Trending Posts", ico:ICON["trending"], color:"#b3401f", tint:"#fbe9e3",
    blurb:"The money stories and buzzwords everyone's searching this week.",
    metaDesc:"The money stories and buzzwords people are searching right now, explained in plain English: fresh takes on the headlines plus the most-read posts on the site.",
    intro:"The most-read posts on Rich With Reason, plus fresh takes on the money headlines and buzzwords people are searching right now — updated every week.",
    sub:["This Week","Buzzword Brief","Money News","Most Read","Reader Questions"],
+   top:["How does an IPO work, and can you buy at the IPO price?","What happens when the Fed raises interest rates?","The 3-account system that makes saving automatic"],
    posts:["Warren Buffett dies at 96: what it means for investors","What is a stock market correction, and should you worry?","How does an IPO work, and can you buy at the IPO price?","How I Broke Into Private Equity: An Untraditional Path Into an Industry I Knew Little About","How a Banker Would Read Your Household Finances: 8 Company Terms Explained","What happens when the Fed raises interest rates?","What is a soft landing in economics?","The 3-account system that makes saving automatic","Are high-yield savings rates still worth it?","What the latest jobs report means for your wallet","'Loud budgeting' explained","Reader Q: Should I pay off debt or invest first?"],
    terms:[["Soft landing","When an economy slows without falling into recession."],["Loud budgeting","Openly saying no to spending that doesn't fit your goals."],["Recession","A significant, widespread decline in economic activity."]]},
   {slug:"personal-finance", name:"Personal Finance", ico:ICON["personal-finance"], color:"#7a4b12", tint:"#fbf3dd",
@@ -45,6 +49,7 @@ const CATS = [
    intro:"Start here if you're new. Budgeting, emergency funds, taxes and everyday money habits — explained step by step, with no judgment and no jargon.",
    sub:["Budgeting","Emergency Fund","Taxes","Saving Money","Money Habits"],
    steps:[["Track one month of spending","You can't change what you can't see.","/personal-finance/the-50-30-20-budget-explained-with-examples/"],["Build a starter emergency fund","Aim for $1,000, then 3–6 months of expenses.","/personal-finance/how-much-should-be-in-your-emergency-fund/"],["Choose a budget style","50/30/20, zero-based or pay-yourself-first.","/trending/the-3-account-system-that-makes-saving-automatic/"],["Set one money goal","Specific, dated and automated.","/personal-finance/sinking-funds-the-stress-free-way-to-save/"]],
+   top:["Sinking funds: the stress-free way to save","20 painless ways to cut monthly bills","Tax refunds vs. adjusting your withholding"],
    posts:["What does 'Saver's Match' mean?","How much does Thanksgiving cost in 2026?","The 50/30/20 budget, explained with examples","How much should be in your emergency fund?","Sinking funds: the stress-free way to save","Tax refunds vs. adjusting your withholding","20 painless ways to cut monthly bills","How to talk about money with your partner"],
    terms:[["Net worth","What you own minus what you owe."],["Sinking fund","Saving monthly for a known future expense."],["Zero-based budget","Every dollar gets a job before the month begins."]]},
   {slug:"financial-freedom", name:"Financial Freedom", ico:ICON["financial-freedom"], color:"#0f5b3f", tint:"#e7f2ec",
@@ -53,6 +58,7 @@ const CATS = [
    intro:"Financial freedom means your money supports the life you want — not the other way around. Explore FIRE, passive income, side hustles and the mindset shifts that get you there sooner.",
    sub:["FIRE Movement","Side Hustles","Passive Income","Mindset","Early Retirement"],
    steps:[["Find your freedom number","Annual expenses × 25 — your starting target.","/financial-freedom/how-to-calculate-your-financial-independence-number/"],["Raise your savings rate","The single biggest lever on your timeline.","/financial-freedom/why-your-savings-rate-matters-more-than-returns/"],["Add a second income stream","Even $300/month changes the math.","/financial-freedom/12-side-hustles-you-can-start-this-weekend/"],["Invest the gap automatically","Make progress the default.","/compound-calculator/"]],
+   top:["Passive income ideas that actually work","The 4% rule in plain English","What is FIRE? Lean, Fat and Coast explained"],
    posts:["What is FIRE? Lean, Fat and Coast explained","The 4% rule in plain English","12 side hustles you can start this weekend","How to calculate your financial independence number","Passive income ideas that actually work","Why your savings rate matters more than returns"],
    terms:[["FIRE","Financial Independence, Retire Early."],["Savings rate","The share of your income you keep and invest."],["Coast FI","Having enough invested that growth alone covers retirement."]]},
   {slug:"banking-credit", name:"Banking & Credit", ico:ICON["banking-credit"], color:"#1d4e89", tint:"#e6eef8",
@@ -61,6 +67,7 @@ const CATS = [
    intro:"Your bank account and credit score quietly shape the price you pay for almost everything. Learn how to pick the right accounts, build credit from scratch, and use cards without paying a cent in interest.",
    sub:["Credit Scores","Credit Cards","Savings Accounts","Checking","Debt Payoff"],
    steps:[["Know your score","Where to check it for free and what the number means.","/banking-credit/how-credit-scores-are-actually-calculated/"],["Pick a high-yield savings account","Stop letting your emergency fund earn almost nothing.","/banking-credit/high-yield-savings-vs-money-market-accounts/"],["Use one card, pay it in full","The simplest way to build credit without debt.","/banking-credit/how-to-build-credit-with-no-credit-history/"],["Automate your bills","Never pay a late fee again.","/banking-credit/overdraft-fees-how-to-avoid-them-for-good/"]],
+   top:["How to build credit with no credit history","High-yield savings vs. money market accounts","Overdraft fees: how to avoid them for good"],
    posts:["What does 'buy now, pay later' mean?","How credit scores are actually calculated","High-yield savings vs. money market accounts","Balance transfer cards: when they're worth it","Debt snowball vs. avalanche: which wins?","How to build credit with no credit history","Overdraft fees: how to avoid them for good"],
    terms:[["APR","The yearly cost of borrowing, including interest."],["Credit utilization","How much of your available credit you're using — keep it under 30%."],["APY","What your savings actually earn in a year with compounding."]]},
   {slug:"investing", name:"Investing", ico:ICON["investing"], color:"#3b3a8f", tint:"#ecebfa",
@@ -69,6 +76,7 @@ const CATS = [
    intro:"Investing doesn't have to be complicated. Learn how index funds, 401(k)s and IRAs work, how to think about risk, and how to build a simple portfolio you can stick with.",
    sub:["Index Funds","Retirement (401k/IRA)","Stocks","ETFs","Beginner Investing"],
    steps:[["Grab any employer match","It's an instant return on your money.","/trending/reader-q-should-i-pay-off-debt-or-invest-first/"],["Open a Roth or traditional IRA","Know the difference before you choose.","/investing/roth-ira-vs-traditional-ira-simply-explained/"],["Pick a low-cost index fund","Broad, diversified and cheap.","/investing/index-funds-vs-etfs-whats-the-difference/"],["Invest on autopilot","Dollar-cost averaging beats market timing.","/investing/dollar-cost-averaging-explained/"]],
+   top:["What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Dollar-cost averaging, explained"],
    posts:["What does 'Santa Claus rally' mean?","5 Questions I Ask Before Buying a Stock for the Long Term","What does 'merger' mean?","What does 'crypto winter' mean?","What does 'post-quantum cryptography' mean?","What does 'AI bubble' mean?","Nvidia brings back Jensen Huang: what it means for investors","What does 'VIX' mean?","What does 'circular financing' mean?","Index funds vs. ETFs: what's the difference?","Roth IRA vs. traditional IRA, simply explained","How to start investing with $100","What is an expense ratio and why it matters","Dollar-cost averaging, explained","How to build a three-fund portfolio"],
    terms:[["Index fund","A fund that tracks a market index like the S&P 500."],["Expense ratio","The yearly fee a fund charges, as a % of your investment."],["Diversification","Spreading money across investments to reduce risk."]]},
   {slug:"insurance", name:"Insurance", ico:ICON["insurance"], color:"#0e6b73", tint:"#e3f3f4",
@@ -77,6 +85,7 @@ const CATS = [
    intro:"Insurance protects everything else you're building. Understand what coverage you actually need, how to compare policies, and where people commonly overpay.",
    sub:["Life Insurance","Health Insurance","Auto Insurance","Home & Renters","Disability"],
    steps:[["List what you need to protect","Income, home, car, family.","/insurance/how-much-life-insurance-is-enough/"],["Learn the key terms","Premium, deductible, out-of-pocket max.","/insurance/hsa-vs-fsa-explained/"],["Compare at least three quotes","Prices vary more than you'd think.","/insurance/how-to-lower-your-car-insurance-premium/"],["Review coverage every year","Life changes; your policy should too.","/insurance/disability-insurance-the-coverage-most-people-skip/"]],
+   top:["How to lower your car insurance premium","Why renters insurance is the best deal in finance","Term vs. whole life insurance: which do you need?"],
    posts:["Term vs. whole life insurance: which do you need?","How much life insurance is enough?","Why renters insurance is the best deal in finance","How to lower your car insurance premium","HSA vs. FSA explained","Disability insurance: the coverage most people skip"],
    terms:[["Premium","What you pay for coverage, monthly or yearly."],["Deductible","What you pay before insurance kicks in."],["Term life","Coverage for a set period, usually 10–30 years."]]},
 ];
@@ -155,9 +164,9 @@ const ARTICLES = {
   "what-does-santa-claus-rally-mean": {
     cat:"investing",
     title:"What does 'Santa Claus rally' mean?",
-    dek:"Wall Street is watching the calendar this week. Here's what the Santa Claus rally is, when it starts and ends, how often it shows up, what happens when it doesn't, and what it means for your money.",
+    dek:"Wall Street watches the calendar every December. Here's what the Santa Claus rally is, when it starts and ends, how often it shows up, what happens when it doesn't, and what it means for your money.",
     metaDesc:"What is the Santa Claus rally? When it starts and ends, how often stocks rise in the window since 1950, what a missed rally means, and what to do about it.",
-    date:"Dec 30, 2026", read:"6 min read",
+    date:"Dec 30, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is the Santa Claus Rally? When It Starts and What It Means",
     faq:[["What is the Santa Claus rally?","The Santa Claus rally is the tendency of the S&P 500 to rise over the last five trading days of December and the first two trading days of January. Yale Hirsch first published it in the 1973 Stock Trader's Almanac."],["When does the Santa Claus rally start and end?","It starts on the fifth-to-last trading day of the year and ends on the second trading day of January. For 2026, that window runs from December 24, 2026, through January 5, 2027, because markets are closed on Christmas and New Year's Day."],["How often does the Santa Claus rally happen?","LPL Financial found that from 1950 through 2025 the S&P 500 rose in this seven-day window 78% of the time, with an average gain of 1.3%. A typical seven-day stretch averaged 0.3% and rose 58% of the time."],["What happens if there is no Santa Claus rally?","Historically, returns afterward have been weaker but still positive on average. LPL found the S&P 500 averaged a 6.1% gain in the year after a negative Santa Claus rally, versus 10.4% after a positive one, and it gained over 20% in 2024 despite a down rally."]],
     body:`
@@ -204,7 +213,7 @@ const ARTICLES = {
 <p>Recent years show why one week is a weak forecast. The <a href="https://stocktradersalmanac.com/Alert/20260105.aspx" target="_blank" rel="noopener">Almanac noted</a> that 2024 began after a down rally and the S&P 500 still gained over 20% that year. In 2025, a down rally was followed by a tariff-driven selloff, and the index fell 18.9% from its February closing high to its April 8 closing low.</p>
 
 <h2>Where this year's rally stands</h2>
-<p>The window started well. The S&P 500 closed at 7,378.44 on December 23, <a href="https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854" target="_blank" rel="noopener">the AP reported</a>, then rose 0.7% on Christmas Eve. It has slipped since. On December 29 it closed at 7,393.40, about 0.2% above its December 23 close, as the 10-year Treasury yield rose to 5.06%, <a href="https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/" target="_blank" rel="noopener">the AP reported</a>. Four trading days remain, and Fed meeting minutes are due December 30.</p>
+<p>The window started well. The S&P 500 closed at 7,378.44 on December 23, <a href="https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854" target="_blank" rel="noopener">the AP reported</a>, then rose 0.7% on Christmas Eve. Then it slipped. On December 29 it closed at 7,393.40, about 0.2% above its December 23 close, as the 10-year Treasury yield rose to 5.06%, <a href="https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/" target="_blank" rel="noopener">the AP reported</a>. <strong>Update, January 1:</strong> Stocks fell again on December 30 and 31, and the S&P 500 <a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">closed the year at 7,265.61</a>. That's about 1.5% below its December 23 close, with two trading days left in the window, January 4 and 5.</p>
 
 <h2>What it means for everyday investors</h2>
 <ul>
@@ -224,7 +233,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>The Santa Claus rally is a real historical pattern: since 1950, the S&P 500 has usually risen over the last five trading days of December and the first two of January. But it's a tendency, not a promise. It has failed three years in a row, and the years that followed were a mix of strong gains and sharp drops. The best gift you can give your portfolio is a steady plan that doesn't depend on one week.</p>
 
-<p class="art-note">Figures cited are from LPL Financial, the Stock Trader's Almanac, the Associated Press and other news reports as of December 30, 2026, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+<p class="art-note">Figures cited are from LPL Financial, the Stock Trader's Almanac, the Associated Press and other news reports as of January 1, 2027, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "how-i-broke-into-private-equity-an-untraditional-path-into-an-industry-i-knew-little-about": {
     cat:"trending",
@@ -534,9 +543,9 @@ const ARTICLES = {
   "what-does-merger-mean": {
     cat:"investing",
     title:"What does 'merger' mean?",
-    dek:"Tesla and SpaceX just called off talks on a deal between two companies each worth more than $1.5 trillion. Here's what a merger is, how it differs from an acquisition, why deals fall apart and what happens to your shares.",
-    metaDesc:"What is a merger? Tesla and SpaceX just called off deal talks. See how a merger differs from an acquisition, why deals fall apart and what happens to shares.",
-    date:"Dec 11, 2026", read:"6 min read",
+    dek:"In December 2026, Tesla and SpaceX called off talks on a deal between two companies each worth more than $1.5 trillion. Here's what a merger is, how it differs from an acquisition, why deals fall apart and what happens to your shares.",
+    metaDesc:"What is a merger? Tesla and SpaceX called off deal talks. See how a merger differs from an acquisition, why deals fall apart and what happens to shares.",
+    date:"Dec 11, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is a Merger? What Happens to Your Shares, Explained",
     faq:[["What is a merger?","A merger is when two companies combine into one business. Shareholders typically receive shares in the combined company under a set formula, cash, or a mix of both."],["What is the difference between a merger and an acquisition?","In a merger, companies combine to create a new entity. In an acquisition, one company buys and absorbs the other and keeps its own structure, according to FINRA."],["What happens to my shares in a merger?","Depending on the deal's terms, your shares are exchanged for shares of the combined or buying company, cash, or both. Typically, holders of a majority of the target company's outstanding shares must approve the deal first, according to Investor.gov."],["Why did the Tesla and SpaceX merger talks end?","In SEC filings on December 7, 2026, Tesla said the two companies' special committees could not agree on terms, including valuation, and SpaceX said they could not agree on price and other terms."]],
     body:`
@@ -547,7 +556,7 @@ const ARTICLES = {
 <li>If you own a stock involved in a merger, you usually get a vote, and the deal can fall apart before it closes.</li>
 </ul></div>
 
-<p>The biggest tech and finance story of the week was a deal that didn't happen. On December 7, Tesla and SpaceX said they had ended talks about combining, and Tesla shares fell 12% after the announcement, <a href="https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock" target="_blank" rel="noopener">Reuters reported</a>. Here's what a merger is and what it means for your money.</p>
+<p>One of the biggest finance stories of late 2026 was a deal that didn't happen. On December 7, Tesla and SpaceX said they had ended talks about combining, and Tesla shares fell 12% after the announcement, <a href="https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock" target="_blank" rel="noopener">Reuters reported</a>. Here's what a merger is and what it means for your money.</p>
 
 <h2>What is a merger?</h2>
 <p>A merger is when two companies join to form one business. <a href="https://www.finra.org/investors/insights/how-mergers-acquisitions-impact-investors" target="_blank" rel="noopener">FINRA</a> describes it as companies that "combine to create a new entity," with the original shareholders receiving shares in the new firm under a "predetermined formula."</p>
@@ -605,18 +614,18 @@ const ARTICLES = {
 </ul>
 
 <h2>The bottom line</h2>
-<p>A merger combines two companies into one, and shareholders end up with new shares, cash or both. Tesla and SpaceX showed this week that big talks can end with no deal at all. For everyday investors, the lesson is to own a diversified mix and not bet on headlines.</p>
+<p>A merger combines two companies into one, and shareholders end up with new shares, cash or both. Tesla and SpaceX showed in December 2026 that big talks can end with no deal at all. For everyday investors, the lesson is to own a diversified mix and not bet on headlines.</p>
 
 <p class="art-note">Figures cited are from SEC filings, company announcements, FINRA, Investor.gov, the FTC and news reports as of December 11, 2026, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "what-does-crypto-winter-mean": {
     cat:"investing",
     title:"What does 'crypto winter' mean?",
-    dek:"Bitcoin's closing price has fallen about 65% from its 2025 high, and 'crypto winter' is the phrase everywhere. Here's what it means, how past crypto winters played out, how long they lasted and what it means for your money.",
-    metaDesc:"What is a crypto winter? Bitcoin's closing price is down about 65% from its 2025 high. Here's what it means and how long past crypto winters have lasted.",
-    date:"Dec 9, 2026", read:"6 min read",
+    dek:"Bitcoin's closing price fell about 65% from its 2025 high in December 2026, and 'crypto winter' was suddenly everywhere. Here's what it means, how past crypto winters played out, how long they lasted and what it means for your money.",
+    metaDesc:"What is a crypto winter? Bitcoin fell about 65% from its 2025 high in December 2026. Here's what it means and how long past crypto winters have lasted.",
+    date:"Dec 9, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is a Crypto Winter? How Long Does It Last?",
-    faq:[["What is a crypto winter?","A crypto winter is a long period when cryptocurrency prices fall sharply and stay down, trading slows and crypto businesses struggle. There is no official definition; it is the crypto version of a bear market."],["How long does a crypto winter last?","There is no set length. After bitcoin's December 2017 peak, its closing price did not top that high again until November 2020, and after its November 2021 peak it took until March 2024, based on Coinbase prices published by the St. Louis Fed."],["Are we in a crypto winter right now?","No one declares it officially, but many market watchers use the term now. On December 5, 2026, bitcoin closed at $43,063.24 on Coinbase, about 65% below its record close of $124,720.09 on October 5, 2025, according to St. Louis Fed (FRED) data."],["What causes a crypto winter?","Usually a shock to confidence, such as a major company failure, a fraud or a new worry about the technology, followed by heavy selling. The late-2026 slide deepened amid fears that quantum computers could one day break bitcoin's cryptography, Yahoo Finance reported."]],
+    faq:[["What is a crypto winter?","A crypto winter is a long period when cryptocurrency prices fall sharply and stay down, trading slows and crypto businesses struggle. There is no official definition; it is the crypto version of a bear market."],["How long does a crypto winter last?","There is no set length. After bitcoin's December 2017 peak, its closing price did not top that high again until November 2020, and after its November 2021 peak it took until March 2024, based on Coinbase prices published by the St. Louis Fed."],["Are we in a crypto winter right now?","No one declares it officially, but many market watchers use the term now. On December 5, 2026, bitcoin closed at $43,063.24 on Coinbase, about 65% below its record close of $124,720.09 on October 5, 2025, according to St. Louis Fed (FRED) data. It ended 2026 at $49,181.15, still about 61% below the record."],["What causes a crypto winter?","Usually a shock to confidence, such as a major company failure, a fraud or a new worry about the technology, followed by heavy selling. The late-2026 slide deepened amid fears that quantum computers could one day break bitcoin's cryptography, Yahoo Finance reported."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
@@ -625,7 +634,7 @@ const ARTICLES = {
 <li>Past crypto winters were brutal: bitcoin fell about 84% after its 2017 peak and about 77% after its 2021 peak, and each time it took two to three years to regain its old high.</li>
 </ul></div>
 
-<p>If "crypto winter" filled your feed this week, there's a reason. Bitcoin dropped sharply in early December as fears grew that future quantum computers could break the cryptography that protects it, <a href="https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html" target="_blank" rel="noopener">Yahoo Finance reported</a>. Here's what the phrase means, how a crypto winter unfolds and what it means for your money.</p>
+<p>"Crypto winter" filled a lot of feeds at the end of 2026. Bitcoin dropped sharply in early December as fears grew that future quantum computers could break the cryptography that protects it, <a href="https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html" target="_blank" rel="noopener">Yahoo Finance reported</a>. Here's what the phrase means, how a crypto winter unfolds and what it means for your money.</p>
 
 <h2>What is a crypto winter?</h2>
 <p>A crypto winter is a long stretch when cryptocurrency prices fall hard and stay down. Trading slows, new projects struggle to raise money, and some companies built on crypto shrink or fail.</p>
@@ -644,9 +653,9 @@ const ARTICLES = {
 <p>No one makes it official, but the numbers look wintry. Here's what daily Coinbase closing prices published by the <a href="https://fred.stlouisfed.org/series/CBBTCUSD" target="_blank" rel="noopener">Federal Reserve Bank of St. Louis</a> show:</p>
 <ul>
 <li>Bitcoin closed at a record $124,720.09 on October 5, 2025.</li>
-<li>It closed at $43,063.24 on December 5, 2026, its lowest close of the year and about 65% below that peak.</li>
+<li>It closed at $43,063.24 on December 5, 2026, about 65% below that peak.</li>
 <li>From its December 2 close to its December 5 close, it fell about 27%.</li>
-<li>Its December 7 close of $46,775.25 was still about 47% below its last close of 2025.</li>
+<li>It closed 2026 at <a href="https://fred.stlouisfed.org/series/CBBTCUSD" target="_blank" rel="noopener">$49,181.15</a> on December 31, up about 14% from that low but still about 61% below the record.</li>
 </ul>
 <p>The latest drop came as worries spread that quantum computers could one day crack the math behind bitcoin's digital signatures. (Here's <a href="/investing/what-does-post-quantum-cryptography-mean/">what post-quantum cryptography means</a>.) Developer Matt Corallo told <a href="https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html" target="_blank" rel="noopener">Yahoo Finance</a>, "We intend to draft a set of proposals by the end of January 2027."</p>
 
@@ -678,21 +687,21 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>A crypto winter is a long, cold stretch of falling prices and fading interest in crypto. Bitcoin's roughly 65% fall from its 2025 peak has put the phrase back in the headlines. Past winters lasted years, and there's no guarantee this one follows the same script. Keep crypto to money you can afford to lose, and keep the rest of your plan on track.</p>
 
-<p class="art-note">Prices are daily Coinbase closing prices published by the Federal Reserve Bank of St. Louis (FRED), as of December 7, 2026, and will change. Crypto assets are highly volatile, and you can lose all of your investment. Past performance, including how past crypto winters played out, doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+<p class="art-note">Prices are daily Coinbase closing prices published by the Federal Reserve Bank of St. Louis (FRED), as of December 31, 2026, and will change. Crypto assets are highly volatile, and you can lose all of your investment. Past performance, including how past crypto winters played out, doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "what-does-ai-bubble-mean": {
     cat:"investing",
     title:"What does 'AI bubble' mean?",
-    dek:"AI stocks just had their roughest stretch of the year, and 'AI bubble' is the phrase on everyone's lips. Here's what it means, how bubbles inflate and pop, what the Fed is saying, and what it means for your money.",
-    metaDesc:"What is the AI bubble? AI stocks just had their roughest stretch of the year. Here's what it means, how bubbles inflate and pop, and what it means for you.",
-    date:"Nov 27, 2026", read:"6 min read",
+    dek:"AI stocks had a brutal stretch in November 2026, and 'AI bubble' was the phrase on everyone's lips. Here's what it means, how bubbles inflate and pop, what the Fed is saying, and what it means for your money.",
+    metaDesc:"What is the AI bubble? AI stocks had a brutal stretch in November 2026. Here's what it means, how bubbles inflate and pop, and what it means for you.",
+    date:"Nov 27, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is the AI Bubble? Will It Burst? Explained Simply",
     faq:[["What is the AI bubble?", "It's the worry that prices of AI-linked stocks, such as chipmakers, cloud providers and AI software firms, have risen far beyond what those companies' future profits can justify, so they could fall sharply."], ["Is the AI bubble going to burst?", "No one knows for sure, and forecasters disagree. Bubbles are usually only confirmed after prices have already fallen, so it's safer to plan for big swings than to try to time them."], ["Is the AI bubble like the dot-com bubble?", "There are similarities, but Fed Governor Michael Barr said in November 2026 that the extra return investors demand for owning stocks is low, though not nearly as low as during the dot-com boom. In that era the Nasdaq lost 78.4% from its March 2000 peak to its 2002 low."], ["How can I protect my money from an AI bubble?", "Diversify across many investments, rebalance if one theme grows too large in your portfolio, and keep money you'll need soon out of stocks. The SEC's Investor.gov says diversification may help limit your losses."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li>The <strong>AI bubble</strong> is the worry that prices of AI-linked stocks have run far ahead of the profits those companies can realistically earn, so they could fall hard.</li>
-<li>It's in the news because AI stocks just had a brutal stretch: on November 20 the S&amp;P 500 fell 3.7% and slipped into a correction, and the Federal Reserve's latest survey found AI was the top-cited risk to the financial system.</li>
+<li>It's in the news because AI stocks had a brutal stretch: on November 20, 2026, the S&amp;P 500 fell 3.7% and slipped into a correction, and the Federal Reserve's latest survey found AI was the top-cited risk to the financial system.</li>
 <li>Nobody knows whether this is a bubble until afterward. Diversifying and keeping a plan matters more than guessing.</li>
 </ul></div>
 
@@ -746,17 +755,17 @@ const ARTICLES = {
   "how-much-does-thanksgiving-cost-in-2026": {
     cat:"personal-finance",
     title:"How much does Thanksgiving cost in 2026?",
-    dek:"Thanksgiving dinner costs more this year, mostly because of turkey, and then come Black Friday and Cyber Monday. Here's what the meal costs, what shoppers are expected to spend and how to keep the holiday on budget.",
+    dek:"Thanksgiving dinner cost more in 2026, mostly because of turkey, and then came a record Cyber Week. Here's what the meal cost, what shoppers spent and how to keep the holiday on budget.",
     metaDesc:"How much does Thanksgiving dinner cost in 2026? It's up this year, mostly because of turkey. See what the meal costs and how to keep the holiday on budget.",
-    date:"Nov 26, 2026", read:"5 min read",
+    date:"Nov 26, 2026", updated:"Jan 1, 2027", read:"5 min read",
     seo:"How Much Does Thanksgiving Dinner Cost in 2026?",
-    faq:[["How much does Thanksgiving dinner cost in 2026?","A classic Thanksgiving dinner for 10 costs $58.63 in 2026, or about $5.86 per person, according to the American Farm Bureau Federation's annual survey. That is up 6% from 2025 but more than 8% below the 2022 record."],["How much does a turkey cost for Thanksgiving 2026?","A 16-pound frozen turkey averages $23.68 in the Farm Bureau's 2026 survey, up $2.38, or 10%, from 2025. That is about $1.48 a pound, though some shoppers found sales as low as 69 cents a pound."],["Why is Thanksgiving dinner more expensive this year?","The Farm Bureau points to higher turkey prices from strong demand and tight inventories, plus costs beyond the farm such as fuel, record diesel prices, fertilizer and labor. About one-third of the menu items actually fell in price."],["How much will people spend on Black Friday 2026?","Adobe forecast in September that U.S. shoppers would spend $12.9 billion online on Black Friday 2026, up 9.2%, and $47.5 billion over Cyber Week from Thanksgiving through Cyber Monday. These are forecasts, not final totals."]],
+    faq:[["How much does Thanksgiving dinner cost in 2026?","A classic Thanksgiving dinner for 10 costs $58.63 in 2026, or about $5.86 per person, according to the American Farm Bureau Federation's annual survey. That is up 6% from 2025 but more than 8% below the 2022 record."],["How much does a turkey cost for Thanksgiving 2026?","A 16-pound frozen turkey averages $23.68 in the Farm Bureau's 2026 survey, up $2.38, or 10%, from 2025. That is about $1.48 a pound, though some shoppers found sales as low as 69 cents a pound."],["Why is Thanksgiving dinner more expensive this year?","The Farm Bureau points to higher turkey prices from strong demand and tight inventories, plus costs beyond the farm such as fuel, record diesel prices, fertilizer and labor. About one-third of the menu items actually fell in price."],["How much did people spend on Black Friday 2026?","U.S. shoppers spent $13.1 billion online on Black Friday 2026, up 11.1% from 2025, according to Adobe. Cyber Week, from Thanksgiving through Cyber Monday, totaled a record $48.6 billion, up 9.9%."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li>A classic Thanksgiving dinner for 10 costs <strong>$58.63</strong> in 2026, up 6% from last year, according to the American Farm Bureau Federation's annual survey. That's about $5.86 per person.</li>
 <li>Turkey is the big driver: a 16-pound frozen bird averages $23.68, up 10%.</li>
-<li>The shopping weekend adds more. Adobe forecast $47.5 billion in U.S. online spending from Thanksgiving through Cyber Monday, while the National Retail Federation expects slightly fewer shoppers than last year.</li>
+<li>The shopping weekend adds more. U.S. shoppers spent $48.6 billion online from Thanksgiving through Cyber Monday, up 9.9% from 2025, according to Adobe.</li>
 </ul></div>
 
 <p>Thanksgiving week can get pricey: a big meal, maybe travel, and then the deals of Black Friday and Cyber Monday. Here's what the numbers say about Thanksgiving spending in 2026, and how to keep the holiday from blowing up your budget.</p>
@@ -784,16 +793,16 @@ const ARTICLES = {
 <li><strong>South:</strong> $54.33</li>
 </ul>
 
-<h2>How much will people spend on Black Friday and Cyber Monday?</h2>
-<p>Once the plates are cleared, the shopping starts. In its September forecast, Adobe projected these U.S. online sales, <a href="https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record" target="_blank" rel="noopener">according to its announcement</a>:</p>
+<h2>How much did people spend on Black Friday and Cyber Monday?</h2>
+<p>Once the plates are cleared, the shopping starts. Adobe <a href="https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record" target="_blank" rel="noopener">reported these U.S. online sales</a>, which beat its September forecast of $47.5 billion for the week:</p>
 <ul>
-<li><strong>Thanksgiving Day:</strong> $6.9 billion, up 8.5% from last year.</li>
-<li><strong>Black Friday:</strong> $12.9 billion, up 9.2%.</li>
-<li><strong>Cyber Monday:</strong> $15.1 billion, up 6.2%.</li>
-<li><strong>Cyber Week</strong> (Thanksgiving through Cyber Monday): $47.5 billion, up 7.4%.</li>
+<li><strong>Thanksgiving Day:</strong> $7.1 billion, up 10.4% from 2025.</li>
+<li><strong>Black Friday:</strong> $13.1 billion, up 11.1%.</li>
+<li><strong>Cyber Monday:</strong> $15.6 billion, up 9.5%.</li>
+<li><strong>Cyber Week</strong> (Thanksgiving through Cyber Monday): $48.6 billion, up 9.9%.</li>
 </ul>
-<p>Adobe also expects shoppers to put $21.3 billion of November and December online spending on buy now, pay later plans, including $807 million on Black Friday alone. If you're tempted, read our guide to <a href="/banking-credit/what-does-buy-now-pay-later-mean/">how buy now, pay later works</a> first.</p>
-<p>The crowds may be a little smaller. The National Retail Federation <a href="https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend" target="_blank" rel="noopener">expects 182.7 million people</a> to shop from Thanksgiving through Cyber Monday, down slightly from 186.9 million last year. About 69% of them plan to shop on Black Friday and 36% on Cyber Monday. One reason: 60% of consumers had started holiday shopping by early November, NRF's survey of 7,956 adults found.</p>
+<p>Before the season, Adobe forecast that shoppers would put $21.3 billion of November and December online spending on buy now, pay later plans. If you're tempted, read our guide to <a href="/banking-credit/what-does-buy-now-pay-later-mean/">how buy now, pay later works</a> first.</p>
+<p>Before the weekend, the National Retail Federation <a href="https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend" target="_blank" rel="noopener">expected 182.7 million people</a> to shop from Thanksgiving through Cyber Monday, down slightly from 186.9 million in 2025. About 69% of them planned to shop on Black Friday and 36% on Cyber Monday. One reason: 60% of consumers had started holiday shopping by early November, NRF's survey of 7,956 adults found.</p>
 
 <h2>What it means for your wallet</h2>
 <ul>
@@ -813,7 +822,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>Thanksgiving dinner costs a bit more this year, mostly because of turkey, but it's still below its 2022 peak. The bigger budget risk is often the shopping weekend that follows. Decide your spending limit ahead of time, split the cooking, and let a sinking fund do the work for next year.</p>
 
-<p class="art-note">Figures are from the American Farm Bureau Federation, the National Retail Federation and Adobe as of November 26, 2026. Adobe's figures are forecasts made in September, and actual spending may differ. Prices vary by store and region. This post is for education only and is not investment advice.</p>
+<p class="art-note">Figures are from the American Farm Bureau Federation, the National Retail Federation and Adobe as of January 1, 2027. Adobe's Cyber Week figures are its reported online totals; its buy now, pay later figure and the NRF's shopper count are forecasts. Prices vary by store and region. This post is for education only and is not investment advice.</p>
 `},
   "what-does-buy-now-pay-later-mean": {
     cat:"banking-credit",
@@ -961,9 +970,9 @@ const ARTICLES = {
     cat:"banking-credit",
     title:"High-yield savings vs. money market accounts",
     dek:"They pay similar rates and carry the same insurance. The real difference is how you get your money out, and that should decide which one you open.",
-    date:"Nov 17, 2026", read:"5 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"5 min read",
     seo:"High-Yield Savings vs. Money Market Account: Which Is Better?",
-    faq:[["Is a money market account the same as a high-yield savings account?", "They're very similar. Both are insured bank deposits with variable rates. Money market accounts often add checks or a debit card and may need a higher minimum balance, while high-yield savings accounts usually have no minimum."], ["Are high-yield savings accounts safe?", "Yes, if the bank is FDIC-insured or the credit union is NCUA-insured. Your deposits are protected up to $250,000 per depositor, per institution, per ownership category."], ["Can you lose money in a money market account?", "Not in a money market account at an insured bank, which is a deposit protected by FDIC or NCUA insurance. A money market fund is different: it's an investment and isn't FDIC-insured, though it's generally low-risk."], ["How much interest will $10,000 earn in a high-yield savings account?", "At about 4% APY, roughly $400 in a year. At the national average savings rate of under 0.5%, the same $10,000 would earn less than $40."]],
+    faq:[["Is a money market account the same as a high-yield savings account?", "They're very similar. Both are insured bank deposits with variable rates. Money market accounts often add checks or a debit card and may need a higher minimum balance, while high-yield savings accounts usually have no minimum."], ["Are high-yield savings accounts safe?", "Yes, if the bank is FDIC-insured or the credit union is NCUA-insured. Your deposits are protected up to $250,000 per depositor, per institution, per ownership category."], ["Can you lose money in a money market account?", "Not in a money market account at an insured bank, which is a deposit protected by FDIC or NCUA insurance. A money market fund is different: it's an investment and isn't FDIC-insured, though it's generally low-risk."], ["How much interest will $10,000 earn in a high-yield savings account?", "At about 4% APY, roughly $400 in a year. At the national average savings rate of 0.43%, the same $10,000 would earn about $43."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
@@ -978,14 +987,14 @@ const ARTICLES = {
 <ul>
 <li><strong>They're both bank deposits.</strong> At an FDIC-insured bank or NCUA-insured credit union, each is protected up to $250,000 per depositor, per institution, per ownership category.</li>
 <li><strong>Their rates are variable.</strong> The rate can rise or fall at any time, usually following the Federal Reserve.</li>
-<li><strong>They pay far more than average.</strong> In November 2026, the best high-yield savings accounts pay roughly 4% to 4.4% APY, while the FDIC's national average for savings is about 0.38%. On $10,000, that's around $400 a year versus less than $40.</li>
+<li><strong>They pay far more than average.</strong> In January 2027, the best high-yield savings accounts pay roughly 4.25% to 4.6% APY, while the <a href="https://www.fdic.gov/national-rates-and-rate-caps" target="_blank" rel="noopener">FDIC's national average</a> for savings is 0.43%. On $10,000, that's more than $425 a year versus about $43.</li>
 </ul>
 
 <h2>Where they differ</h2>
 <table class="weights">
 <thead><tr><th></th><th>High-yield savings</th><th>Money market account</th></tr></thead>
 <tbody>
-<tr><td>Typical top rates (Nov 2026)</td><td>~4.0% to 4.4% APY</td><td>~3.8% to 4.0% APY</td></tr>
+<tr><td>Typical top rates (Jan 2027)</td><td>~4.25% to 4.6% APY</td><td>~4.0% to 4.25% APY</td></tr>
 <tr><td>Checks or debit card</td><td>Rarely</td><td>Often</td></tr>
 <tr><td>Minimum balance</td><td>Often $0</td><td>Often $1,000 or more for the best rate</td></tr>
 <tr><td>Rate tiers by balance</td><td>Sometimes</td><td>Common</td></tr>
@@ -1024,7 +1033,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>The difference between these two accounts is small. The difference between either one and a 0.4% savings account is huge. Pick the one that fits how you'll use the money, and then automate your deposits.</p>
 
-<p class="art-note">Rates quoted are approximate ranges for top accounts in November 2026 and change often. Always confirm the current APY and terms with the bank. This article is for education only and isn't financial advice.</p>
+<p class="art-note">Rates quoted are approximate ranges for top accounts as of January 1, 2027, and change often. Always confirm the current APY and terms with the bank. This article is for education only and isn't financial advice.</p>
 `},
   "balance-transfer-cards-when-theyre-worth-it": {
     cat:"banking-credit",
@@ -1401,14 +1410,14 @@ const ARTICLES = {
     title:"The 4% rule in plain English",
     dek:"It's the most famous number in retirement planning, and the most misunderstood. Here's what the 4% rule actually says, where it came from and how experts see it today.",
     metaDesc:"What is the 4% rule? Here's what retirement planning's most famous number actually says, where it came from and how experts see it today, in plain English.",
-    date:"Nov 17, 2026", read:"6 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is the 4% Rule for Retirement? Explained in Plain English",
-    faq:[["How does the 4% rule work?", "Withdraw 4% of your savings in your first year of retirement, then take the same dollar amount each year after, adjusted for inflation. Historically, that lasted at least 30 years in nearly every period studied."], ["Is the 4% rule still valid in 2026?", "It's still a reasonable starting point. Morningstar's estimate for 2026 retirees is 3.9%, while the rule's creator, Bill Bengen, now suggests 4.7% for a more diversified portfolio."], ["How much do I need to retire using the 4% rule?", "Multiply the yearly spending your portfolio must cover by 25. To withdraw $50,000 a year, you'd need about $1.25 million."], ["Does the 4% rule work for early retirement?", "It was built for 30-year retirements. If you retire in your 40s, many planners suggest a lower rate of about 3.25% to 3.5%, or staying flexible with spending."]],
+    faq:[["How does the 4% rule work?", "Withdraw 4% of your savings in your first year of retirement, then take the same dollar amount each year after, adjusted for inflation. Historically, that lasted at least 30 years in nearly every period studied."], ["Is the 4% rule still valid in 2027?", "It's still a reasonable starting point. Morningstar's estimate for 2027 retirees is 4.1%, up from 3.9% a year earlier, while the rule's creator, Bill Bengen, now suggests 4.7% for a more diversified portfolio."], ["How much do I need to retire using the 4% rule?", "Multiply the yearly spending your portfolio must cover by 25. To withdraw $50,000 a year, you'd need about $1.25 million."], ["Does the 4% rule work for early retirement?", "It was built for 30-year retirements. If you retire in your 40s, many planners suggest a lower rate of about 3.25% to 3.5%, or staying flexible with spending."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li>The 4% rule says you can withdraw about 4% of your savings in your first year of retirement, raise that dollar amount with inflation each year, and very likely not run out of money for 30 years.</li>
-<li>Its creator, Bill Bengen, now puts the number at 4.7%. Morningstar's 2026 estimate is 3.9%.</li>
+<li>Its creator, Bill Bengen, now puts the number at 4.7%. Morningstar's estimate for 2027 retirees is 4.1%.</li>
 <li>Treat it as a starting point for planning, not a guarantee.</li>
 </ul></div>
 
@@ -1429,16 +1438,16 @@ const ARTICLES = {
 <h2>Flip it around to find your target</h2>
 <p>If 4% of your savings is what you can spend, then you need about <strong>25 times</strong> your yearly spending to retire. Planning to spend $50,000 a year from your portfolio? Your target is about $1.25 million. That's where the popular "×25" rule comes from.</p>
 
-<h2>So is it 4%, 4.7% or 3.9%?</h2>
+<h2>So is it 4%, 4.7% or 4.1%?</h2>
 <p>The rule has been revisited many times, and today's experts land on slightly different numbers:</p>
 <table class="weights">
 <thead><tr><th>Source</th><th>Starting rate</th><th>Why it differs</th></tr></thead>
 <tbody>
 <tr><td>Original rule (1994)</td><td class="pct">4.0%</td><td>Historical worst case, simple stock and bond mix</td></tr>
 <tr><td>Bill Bengen (2025 update)</td><td class="pct">4.7%</td><td>Adds more asset classes for broader diversification</td></tr>
-<tr><td>Morningstar (2026 retirees)</td><td class="pct">3.9%</td><td>Forward-looking estimates of returns and inflation, 90% success rate</td></tr>
+<tr><td>Morningstar (2027 retirees)</td><td class="pct">4.1%</td><td>Forward-looking estimates of returns and inflation, 90% success rate</td></tr>
 </tbody></table>
-<p>These numbers aren't really in conflict. They answer slightly different questions. Bengen's figure comes from history with a more diversified portfolio. Morningstar's comes from projecting future returns. Both say you'll probably be safe starting somewhere around 4%.</p>
+<p>These numbers aren't really in conflict. They answer slightly different questions. Bengen's figure comes from history with a more diversified portfolio. Morningstar's comes from projecting future returns, and it rose from 3.9% for 2026 retirees. Both say you'll probably be safe starting somewhere around 4%.</p>
 
 <h2>What the rule doesn't account for</h2>
 <ul>
@@ -1451,7 +1460,7 @@ const ARTICLES = {
 
 <h2>The case for being flexible</h2>
 <p>The fixed-dollar approach is deliberately cautious. It was designed to survive the worst periods in history. In most periods, retirees following it ended up with more money than they started with. Bengen himself has noted that the average safe withdrawal rate across history was much higher than his worst-case figure.</p>
-<p>That's why many planners recommend <strong>guardrails</strong>: start near 4%, trim spending a little after a bad market year and give yourself a raise after strong years. Morningstar's research finds that retirees who are willing to adjust spending can start meaningfully higher than 3.9%.</p>
+<p>That's why many planners recommend <strong>guardrails</strong>: start near 4%, trim spending a little after a bad market year and give yourself a raise after strong years. Morningstar's research finds that retirees who are willing to adjust spending can start meaningfully higher than 4.1%.</p>
 
 <h2>How to use the 4% rule today</h2>
 <ol>
@@ -1471,9 +1480,9 @@ const ARTICLES = {
     cat:"financial-freedom",
     title:"12 side hustles you can start this weekend",
     dek:"No big investment, no business degree. Here are 12 realistic ways to earn extra money starting this weekend, plus the tax basics most people miss.",
-    date:"Nov 17, 2026", read:"7 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"7 min read",
     seo:"12 Side Hustles You Can Start This Weekend (and How They're Taxed)",
-    faq:[["Do I have to pay taxes on side hustle income?", "Yes. All side income is taxable, even if you don't receive a tax form. If you net $400 or more from self-employment in a year, you generally also owe self-employment tax of about 15.3%."], ["How much should I set aside for taxes on a side hustle?", "A common rule of thumb is 25% to 30% of what you earn. Keep it in a separate savings account so it's ready at tax time."], ["Will I get a 1099-K for my side hustle?", "For 2026, payment apps and marketplaces generally send a Form 1099-K only if you receive more than $20,000 and more than 200 transactions. You still have to report income below that."], ["What is the easiest side hustle to start?", "Ones that use skills or things you already have, like pet sitting, odd jobs, tutoring or selling items you no longer use. They cost little to start and can earn money the same week."]],
+    faq:[["Do I have to pay taxes on side hustle income?", "Yes. All side income is taxable, even if you don't receive a tax form. If you net $400 or more from self-employment in a year, you generally also owe self-employment tax of about 15.3%."], ["How much should I set aside for taxes on a side hustle?", "A common rule of thumb is 25% to 30% of what you earn. Keep it in a separate savings account so it's ready at tax time."], ["Will I get a 1099-K for my side hustle?", "For 2026 and 2027, payment apps and marketplaces generally send a Form 1099-K only if you receive more than $20,000 and more than 200 transactions. You still have to report income below that."], ["What is the easiest side hustle to start?", "Ones that use skills or things you already have, like pet sitting, odd jobs, tutoring or selling items you no longer use. They cost little to start and can earn money the same week."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
@@ -1532,7 +1541,7 @@ const ARTICLES = {
 <ul>
 <li><strong>All side income is taxable,</strong> whether or not you get a tax form for it.</li>
 <li><strong>Self-employment tax applies.</strong> If you net $400 or more from self-employment in a year, you generally owe self-employment tax (about 15.3% for Social Security and Medicare) on top of income tax.</li>
-<li><strong>Know the forms.</strong> For 2026, payment apps and marketplaces generally only send a Form 1099-K if you receive more than $20,000 <em>and</em> more than 200 transactions. Businesses that pay you directly send a 1099-NEC once they pay you $2,000 or more. Not getting a form doesn't mean the income is tax-free.</li>
+<li><strong>Know the forms.</strong> For 2026 and 2027, payment apps and marketplaces generally only send a Form 1099-K if you receive more than $20,000 <em>and</em> more than 200 transactions. Businesses that pay you directly send a 1099-NEC once they pay you $2,000 or more in 2026, or $2,100 or more in 2027. Not getting a form doesn't mean the income is tax-free.</li>
 <li><strong>Set money aside.</strong> Move 25% to 30% of every payment into a separate savings account for taxes.</li>
 <li><strong>Pay quarterly if you need to.</strong> If you'll owe $1,000 or more for the year, the IRS generally expects quarterly estimated payments.</li>
 <li><strong>Track your expenses.</strong> Supplies, a portion of your phone bill and business mileage may be deductible, which lowers what you owe.</li>
@@ -1552,7 +1561,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>The best side hustle is the one you'll actually start. Keep it simple, take care of the taxes and point every extra dollar at a goal. That's how a few weekend hours turn into real financial progress.</p>
 
-<p class="art-note">Platform rules, pay and availability vary by location. Tax rules summarized here are general and for 2026; check with a tax professional about your situation. This article is for education only and isn't financial or tax advice.</p>
+<p class="art-note">Platform rules, pay and availability vary by location. Tax rules summarized here are general and for 2026 and 2027; check with a tax professional about your situation. This article is for education only and isn't financial or tax advice.</p>
 `},
   "how-to-calculate-your-financial-independence-number": {
     cat:"financial-freedom",
@@ -1655,7 +1664,7 @@ const ARTICLES = {
     cat:"financial-freedom",
     title:"Passive income ideas that actually work",
     dek:"Most passive income takes money, work or both up front. Here's an honest look at what works, what it really requires and what to avoid.",
-    date:"Nov 17, 2026", read:"7 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"7 min read",
     seo:"Passive Income Investments and Ideas That Actually Work",
     faq:[["How do you invest for passive income?", "Start with an emergency fund in a high-yield savings account, then invest a fixed amount every month in low-cost, diversified index funds through a 401(k), IRA or brokerage account. Reinvest the dividends and interest until the portfolio is large enough to pay you."], ["What is the most passive form of income?", "Income from money you've already saved: interest from high-yield savings, Treasury bills and CDs, and dividends from index funds. They take almost no ongoing work but require capital first."], ["How much do you need invested to earn $1,000 a month?", "Roughly $300,000, using a 4% yearly withdrawal rate as a guide. That's why steady investing over time is the real engine of passive income."], ["Are passive income courses worth it?", "Be careful. Courses that promise to replace your salary in weeks, guaranteed returns or income from recruiting others are common red flags for scams."]],
     body:`
@@ -1671,7 +1680,7 @@ const ARTICLES = {
 <h2>Level 1: Truly passive (requires capital)</h2>
 
 <h3>High-yield savings and money market accounts</h3>
-<p><strong>What it is:</strong> Interest from FDIC- or NCUA-insured accounts. In late 2026, top high-yield savings accounts pay roughly 4% APY.</p>
+<p><strong>What it is:</strong> Interest from FDIC- or NCUA-insured accounts. As of January 2027, top high-yield savings accounts pay more than 4% APY.</p>
 <p><strong>Effort:</strong> Almost none. <strong>Risk:</strong> Very low, but rates are variable and may not always beat inflation.</p>
 <p><strong>Best for:</strong> Your emergency fund and short-term goals. It's not a long-term wealth builder on its own.</p>
 
@@ -1737,7 +1746,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>The most reliable passive income isn't a clever trick. It's a growing pile of invested money that pays you back. Every other idea on this list works best as a way to feed that pile faster.</p>
 
-<p class="art-note">Rates cited are approximate as of November 2026 and change often. Investments can lose value. Past performance doesn't guarantee future results. This article is for education only and isn't financial or investment advice.</p>
+<p class="art-note">Rates cited are approximate as of January 2027 and change often. Investments can lose value. Past performance doesn't guarantee future results. This article is for education only and isn't financial or investment advice.</p>
 `},
   "why-your-savings-rate-matters-more-than-returns": {
     cat:"financial-freedom",
@@ -1920,7 +1929,7 @@ const ARTICLES = {
     cat:"personal-finance",
     title:"How much should be in your emergency fund?",
     dek:"Three months? Six? A year? The right answer depends on how stable your income is and who depends on you. Here's how to find your number and build it.",
-    date:"Nov 17, 2026", read:"6 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"How Much Should I Have in My Emergency Fund? (3, 6 or 12 Months)",
     faq:[["How many months should an emergency fund cover?", "Three to six months of essential expenses for most people. Aim for six to 12 months if your income is irregular, you're self-employed or you're the only earner in your household."], ["Is $1,000 enough for an emergency fund?", "It's a good starter fund that covers most car repairs and surprise bills. Once you have it, keep building toward three to six months of essential expenses."], ["Where should I keep my emergency fund?", "In a high-yield savings or money market account at an FDIC- or NCUA-insured institution, ideally at a different bank from your checking account so it's easy to reach but not too easy to spend."], ["Should I invest my emergency fund?", "No. Emergencies like job losses often happen during market downturns, so your emergency money should sit somewhere safe and stable, not in stocks or crypto."]],
     body:`
@@ -1974,7 +1983,7 @@ const ARTICLES = {
 <h2>Where to keep it</h2>
 <p>Your emergency fund has two jobs: be <strong>safe</strong> and be <strong>available</strong>. Earning a return is a distant third.</p>
 <ul>
-<li><strong>Best:</strong> A high-yield savings account at an FDIC-insured bank or NCUA-insured credit union. The top accounts paid around 4% APY in late 2026, far above the national average.</li>
+<li><strong>Best:</strong> A high-yield savings account at an FDIC-insured bank or NCUA-insured credit union. As of January 2027, the top accounts pay more than 4% APY, far above the national average.</li>
 <li><strong>Also fine:</strong> A money market account. For a large fund, consider a mix, such as a "CD ladder" or Treasury bills for the portion you're unlikely to need right away.</li>
 <li><strong>Avoid:</strong> Stocks or crypto. Emergencies and market crashes often arrive together, such as when layoffs hit during a recession.</li>
 </ul>
@@ -2007,7 +2016,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>Start with $1,000, work toward 3 to 6 months of essential expenses and keep the money safe and separate. It won't make you rich, but it will protect everything else you're building.</p>
 
-<p class="art-note">Rates mentioned are approximate as of November 2026. This article is for education only and isn't financial advice.</p>
+<p class="art-note">Rates mentioned are approximate as of January 2027. This article is for education only and isn't financial advice.</p>
 `},
   "sinking-funds-the-stress-free-way-to-save": {
     cat:"personal-finance",
@@ -2099,7 +2108,7 @@ const ARTICLES = {
     cat:"personal-finance",
     title:"Tax refunds vs. adjusting your withholding",
     dek:"Your W-4 sets how much tax comes out of each paycheck, which sets your refund. See which W-4 lines change it and whether to keep the refund or take more pay.",
-    date:"Nov 17, 2026", read:"7 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"7 min read",
     seo:"How Your W-4 Affects Your Tax Refund (and How to Change It)",
     faq:[["How does the W-4 affect your tax refund?", "Your W-4 doesn't change how much tax you owe. It changes how much your employer withholds from each paycheck. More withholding means a bigger refund, and less withholding means bigger paychecks but a smaller refund or a balance due."], ["What should I put for extra withholding on my W-4?", "Step 4(c) asks for an extra dollar amount to withhold each pay period. Estimate how much more tax you'll owe for the year, then divide it by the paychecks you have left. For example, $1,200 spread over 24 paychecks is $50 each."], ["Is it better to get a big tax refund or owe?", "Aim for a small refund. A big refund means you overpaid all year without interest. Owing a lot can bring an underpayment penalty. A few hundred dollars back is a comfortable middle ground."], ["How do I avoid an underpayment penalty?", "Generally, you're safe if your withholding and estimated payments cover at least 90% of this year's tax or 100% of last year's tax (110% if your income is higher)."]],
     body:`
@@ -2123,13 +2132,13 @@ const ARTICLES = {
 <p>A refund isn't a gift. It's money you lent the government for free.</p>
 
 <h2>Which W-4 lines change your refund</h2>
-<p>The current Form W-4 doesn't use "allowances" anymore. Instead, a few steps move your withholding up or down. Here's how each one affects your refund, based on the <a href="https://www.irs.gov/pub/irs-pdf/fw4.pdf" target="_blank" rel="noopener">2026 Form W-4</a>:</p>
+<p>The current Form W-4 doesn't use "allowances" anymore. Instead, a few steps move your withholding up or down. Here's how each one affects your refund, based on the <a href="https://www.irs.gov/pub/irs-pdf/fw4.pdf" target="_blank" rel="noopener">2027 Form W-4</a>:</p>
 <table class="weights">
 <thead><tr><th>W-4 step</th><th>What it does</th><th>Effect on your refund</th></tr></thead>
 <tbody>
 <tr><td>Step 2: Multiple jobs or spouse works</td><td>Accounts for a second job or a working spouse</td><td>Raises withholding, so a bigger refund or a smaller bill</td></tr>
 <tr><td>Step 3: Dependents and other credits</td><td>Claims credits such as the child tax credit</td><td>Lowers withholding, so bigger paychecks and a smaller refund</td></tr>
-<tr><td>Step 4(a): Other income</td><td>Adds income that has no tax taken out, like interest or dividends</td><td>Raises withholding</td></tr>
+<tr><td>Step 4(a): Other income</td><td>Adds income that has no tax taken out, like interest, dividends or self-employment income</td><td>Raises withholding</td></tr>
 <tr><td>Step 4(b): Deductions</td><td>Claims deductions beyond the standard deduction</td><td>Lowers withholding</td></tr>
 <tr><td>Step 4(c): Extra withholding</td><td>Takes out an extra dollar amount every paycheck</td><td>Raises withholding, dollar for dollar</td></tr>
 </tbody></table>
@@ -2172,7 +2181,7 @@ const ARTICLES = {
 <ul>
 <li><strong>Two jobs, or both spouses work:</strong> These households are the most likely to <em>under</em>-withhold. Use the estimator or the "Multiple Jobs" step on the W-4.</li>
 <li><strong>Side income:</strong> If you have freelance or gig income, you can have extra tax withheld from your main job's paycheck instead of making separate quarterly payments.</li>
-<li><strong>Big deductions or credits:</strong> If you expect large deductions, the W-4 lets you account for them so less is withheld. The 2026 form's Step 4(b) worksheet includes the newer deductions for qualified tips, overtime, car loan interest and people 65 or older.</li>
+<li><strong>Big deductions or credits:</strong> If you expect large deductions, the W-4 lets you account for them so less is withheld. The 2027 form's Step 4(b) worksheet still includes the newer deductions for qualified tips, overtime, car loan interest and people 65 or older.</li>
 </ul>
 
 <h2>Don't overcorrect</h2>
@@ -2445,16 +2454,16 @@ const ARTICLES = {
   "roth-ira-vs-traditional-ira-simply-explained": {
     cat:"investing",
     title:"Roth IRA vs. traditional IRA, simply explained",
-    dek:"Both help you save for retirement with big tax advantages. The difference is when you pay the tax: now or later. Here's how to pick, with 2026 limits.",
-    date:"Nov 17, 2026", read:"6 min read",
-    seo:"Roth IRA vs. Traditional IRA: Which Is Better for You? (2026 Limits)",
-    faq:[["What is the Roth IRA contribution limit for 2026?", "$7,500 in total across all your IRAs, or $8,600 if you're 50 or older. The limit is shared between Roth and traditional IRAs."], ["What is the Roth IRA income limit for 2026?", "Eligibility phases out between $153,000 and $168,000 of income for single filers, and between $242,000 and $252,000 for married couples filing jointly."], ["Can I withdraw from a Roth IRA before 59 1/2?", "You can withdraw your contributions at any time, tax- and penalty-free. Earnings generally need you to be 59 1/2 and have had a Roth for five years to come out tax-free."], ["Can I have a 401(k) and a Roth IRA?", "Yes. You can contribute to both in the same year, as long as you meet the Roth IRA's income rules."]],
+    dek:"Both help you save for retirement with big tax advantages. The difference is when you pay the tax: now or later. Here's how to pick, with 2026 and 2027 limits.",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"6 min read",
+    seo:"Roth IRA vs. Traditional IRA: Which Is Better for You? (2027 Limits)",
+    faq:[["What is the Roth IRA contribution limit for 2027?", "$7,500 in total across all your IRAs, or $8,600 if you're 50 or older. The limit is the same as in 2026 and is shared between Roth and traditional IRAs."], ["What is the Roth IRA income limit for 2027?", "For 2027, eligibility phases out between $158,000 and $173,000 of income for single filers, and between $250,000 and $260,000 for married couples filing jointly. For 2026 contributions, the ranges are $153,000 to $168,000 and $242,000 to $252,000."], ["Can I withdraw from a Roth IRA before 59 1/2?", "You can withdraw your contributions at any time, tax- and penalty-free. Earnings generally need you to be 59 1/2 and have had a Roth for five years to come out tax-free."], ["Can I have a 401(k) and a Roth IRA?", "Yes. You can contribute to both in the same year, as long as you meet the Roth IRA's income rules."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li><strong>Traditional IRA:</strong> You may get a tax deduction now and pay tax when you withdraw in retirement.</li>
 <li><strong>Roth IRA:</strong> You pay tax now, and qualified withdrawals in retirement are tax-free.</li>
-<li>For 2026, you can contribute up to <strong>$7,500</strong> in total across your IRAs ($8,600 if you're 50 or older).</li>
+<li>For 2026 and 2027, you can contribute up to <strong>$7,500</strong> a year in total across your IRAs ($8,600 if you're 50 or older).</li>
 </ul></div>
 
 <p>An IRA (individual retirement account) is an account you open yourself, separate from any workplace plan, that gives your investments special tax treatment. The big question is which type to choose. It mostly comes down to one thing: <strong>do you expect your tax rate to be higher now or in retirement?</strong></p>
@@ -2466,8 +2475,8 @@ const ARTICLES = {
 <tr><td>Tax break</td><td>Contributions may be tax-deductible now</td><td>No deduction now</td></tr>
 <tr><td>Growth</td><td>Tax-deferred</td><td>Tax-free</td></tr>
 <tr><td>Withdrawals in retirement</td><td>Taxed as ordinary income</td><td>Tax-free if qualified</td></tr>
-<tr><td>2026 contribution limit</td><td colspan="2">$7,500 combined; $8,600 if 50+</td></tr>
-<tr><td>Income limits to contribute</td><td>None, but deductibility can phase out if you have a workplace plan</td><td>Yes. In 2026 it phases out at $153,000–$168,000 (single) and $242,000–$252,000 (married filing jointly)</td></tr>
+<tr><td>Contribution limit (2026 and 2027)</td><td colspan="2">$7,500 combined; $8,600 if 50+</td></tr>
+<tr><td>Income limits to contribute</td><td>None, but deductibility can phase out if you have a workplace plan</td><td>Yes. In 2027 it phases out at $158,000–$173,000 (single) and $250,000–$260,000 (married filing jointly). For 2026: $153,000–$168,000 and $242,000–$252,000</td></tr>
 <tr><td>Required minimum distributions</td><td>Yes, starting in your 70s</td><td>None for the original owner</td></tr>
 <tr><td>Early access to contributions</td><td>Generally taxed plus a 10% penalty before 59½</td><td>Contributions (not earnings) can be withdrawn any time, tax- and penalty-free</td></tr>
 </tbody></table>
@@ -2504,7 +2513,7 @@ const ARTICLES = {
 <h3>Can I have both a Roth and a traditional IRA?</h3>
 <p>Yes, but the $7,500 limit is shared between them. You could put $4,000 in one and $3,500 in the other.</p>
 <h3>What's the deadline?</h3>
-<p>You can generally make contributions for a tax year until that year's tax filing deadline, usually in mid-April of the following year.</p>
+<p>You can generally make contributions for a tax year until that year's tax filing deadline, usually in mid-April of the following year. That means early 2027 is still a window for 2026 contributions, under the 2026 income limits.</p>
 <h3>What does "qualified" mean for Roth withdrawals?</h3>
 <p>Generally, you must be at least 59½ and have had a Roth IRA for at least five years for earnings to come out tax-free.</p>
 <h3>Do I need earned income?</h3>
@@ -2521,7 +2530,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>Roth means pay tax now and none later. Traditional means a possible tax break now and pay tax later. If you're unsure and eligible, a Roth is a great default for many younger savers. Most importantly, open one, contribute regularly and invest the money.</p>
 
-<p class="art-note">Limits shown are for 2026 and change annually. Tax situations vary, so consider consulting a tax professional. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This article is for education only and isn't tax or investment advice.</p>
+<p class="art-note">Limits shown are for 2026 and 2027, from <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500" target="_blank" rel="noopener">the IRS</a>, and change over time. Tax situations vary, so consider consulting a tax professional. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This article is for education only and isn't tax or investment advice.</p>
 `},
   "how-to-start-investing-with-100": {
     cat:"investing",
@@ -3174,17 +3183,17 @@ const ARTICLES = {
   "hsa-vs-fsa-explained": {
     cat:"insurance",
     title:"HSA vs. FSA explained",
-    dek:"Both let you pay for health costs with pre-tax money. But one is yours forever and can be invested, while the other is mostly use-it-or-lose-it. Here's how they compare, with 2026 limits.",
-    metaDesc:"HSA vs. FSA: both pay health costs with pre-tax money, but an HSA is yours to keep and invest, while an FSA is mostly use-it-or-lose-it. With 2026 limits.",
-    date:"Nov 17, 2026", read:"6 min read",
-    seo:"HSA vs. FSA: Differences, 2026 Limits and Which to Choose",
-    faq:[["What are the HSA contribution limits for 2026?", "$4,400 for self-only coverage and $8,750 for family coverage, plus an extra $1,000 if you're 55 or older."], ["What is the FSA limit for 2026?", "$3,400 per employee for a health FSA. Plans that allow a carryover can let up to $680 roll into 2027."], ["Can I have an HSA and an FSA at the same time?", "Not a general-purpose health FSA. You can pair an HSA with a limited-purpose FSA that covers only dental and vision costs."], ["What happens to my HSA if I change jobs?", "It's yours to keep. The money stays in your account and you can keep using it or investing it."]],
+    dek:"Both let you pay for health costs with pre-tax money. But one is yours forever and can be invested, while the other is mostly use-it-or-lose-it. Here's how they compare, with 2027 limits.",
+    metaDesc:"HSA vs. FSA: both pay health costs with pre-tax money, but an HSA is yours to keep and invest, while an FSA is mostly use-it-or-lose-it. With 2027 limits.",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"6 min read",
+    seo:"HSA vs. FSA: Differences, 2027 Limits and Which to Choose",
+    faq:[["What are the HSA contribution limits for 2027?", "$4,500 for self-only coverage and $9,000 for family coverage, plus an extra $1,000 if you're 55 or older. For 2026, the limits are $4,400 and $8,750."], ["What is the FSA limit for 2027?", "$3,500 per employee for a health FSA, up from $3,400 in 2026. Plans that allow a carryover can let up to $700 of 2027 money roll into 2028."], ["Can I have an HSA and an FSA at the same time?", "Not a general-purpose health FSA. You can pair an HSA with a limited-purpose FSA that covers only dental and vision costs."], ["What happens to my HSA if I change jobs?", "It's yours to keep. The money stays in your account and you can keep using it or investing it."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li><strong>HSA (Health Savings Account):</strong> requires an HSA-eligible health plan, rolls over forever, can be invested and stays with you if you change jobs.</li>
 <li><strong>FSA (Flexible Spending Account):</strong> offered through your employer and mostly use-it-or-lose-it each year.</li>
-<li>2026 limits: HSA <strong>$4,400</strong> (self) or <strong>$8,750</strong> (family); health FSA <strong>$3,400</strong>.</li>
+<li>2027 limits: HSA <strong>$4,500</strong> (self) or <strong>$9,000</strong> (family); health FSA <strong>$3,500</strong>.</li>
 </ul></div>
 
 <p>Health costs are a big part of most budgets. HSAs and FSAs let you pay for many of them with money that's never taxed, which can save you hundreds or even thousands of dollars a year. But they work very differently.</p>
@@ -3194,8 +3203,9 @@ const ARTICLES = {
 <thead><tr><th></th><th>HSA</th><th>Health FSA</th></tr></thead>
 <tbody>
 <tr><td>Who can open one</td><td>People with an HSA-eligible health plan</td><td>Employees whose employer offers one</td></tr>
+<tr><td>2027 contribution limit</td><td>$4,500 self-only; $9,000 family; +$1,000 if 55+</td><td>$3,500 per employee</td></tr>
 <tr><td>2026 contribution limit</td><td>$4,400 self-only; $8,750 family; +$1,000 if 55+</td><td>$3,400 per employee</td></tr>
-<tr><td>Unused money</td><td>Rolls over every year, forever</td><td>Lost at year-end, unless the plan allows a carryover (up to $680 in 2026) or a grace period</td></tr>
+<tr><td>Unused money</td><td>Rolls over every year, forever</td><td>Lost at year-end, unless the plan allows a carryover (up to $680 from 2026, $700 from 2027) or a grace period</td></tr>
 <tr><td>Can you invest it?</td><td>Yes, at most providers</td><td>No</td></tr>
 <tr><td>If you change jobs</td><td>The account is yours</td><td>Usually forfeited</td></tr>
 <tr><td>Change contributions mid-year?</td><td>Yes</td><td>Generally only with a qualifying life event</td></tr>
@@ -3211,16 +3221,16 @@ const ARTICLES = {
 </ol>
 <p>After age 65, you can withdraw for any reason without penalty. Non-medical withdrawals are taxed as income, like a traditional IRA. That's why many people treat an HSA as a stealth retirement account: they pay current medical costs out of pocket, invest the HSA and save receipts so they can reimburse themselves tax-free years later.</p>
 
-<h3>Who qualifies for an HSA in 2026?</h3>
+<h3>Who qualifies for an HSA in 2027?</h3>
 <ul>
-<li>You must be enrolled in an HSA-eligible plan. Traditionally that's a high-deductible health plan, with a minimum deductible of $1,700 for self-only or $3,400 for family coverage in 2026.</li>
-<li><strong>New for 2026:</strong> Under the 2025 tax law, bronze and catastrophic plans on the ACA marketplace now count as HSA-eligible. Certain direct primary care arrangements no longer disqualify you either.</li>
+<li>You must be enrolled in an HSA-eligible plan. Traditionally that's a high-deductible health plan, with a minimum deductible of $1,750 for self-only or $3,500 for family coverage in 2027.</li>
+<li><strong>Since 2026:</strong> Under the 2025 tax law, bronze and catastrophic plans on the ACA marketplace now count as HSA-eligible. Certain direct primary care arrangements no longer disqualify you either.</li>
 <li>You can't be enrolled in Medicare or claimed as someone's dependent, and generally can't have other non-qualifying health coverage, including a general-purpose FSA.</li>
 </ul>
 
 <h2>The FSA: simple, but use it or lose it</h2>
 <p>An FSA lets you set aside pre-tax money from your paycheck for medical costs like copays, prescriptions, dental work and glasses. Two big perks: you can use your <em>whole</em> annual election on January 1, even before you've contributed it, and you don't need a high-deductible plan.</p>
-<p>The catch is the use-it-or-lose-it rule. Employers can offer either a carryover (up to $680 into 2027) or a grace period of up to two and a half months, but not both, or neither.</p>
+<p>The catch is the use-it-or-lose-it rule. Employers can offer either a carryover (up to $680 from 2026 into 2027, and $700 from 2027 into 2028) or a grace period of up to two and a half months, but not both, or neither.</p>
 <div class="callout"><strong>FSA tip:</strong> Estimate conservatively. Add up predictable costs like prescriptions, regular copays, planned dental work and glasses, and contribute about that much. Don't guess high.</div>
 
 <h2>What about a "limited-purpose" FSA?</h2>
@@ -3249,7 +3259,7 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>An FSA is a handy way to save on predictable health costs this year. An HSA does that too, plus it can grow into a powerful long-term account. If you're eligible for an HSA, it's one of the best deals in the tax code.</p>
 
-<p class="art-note">Limits shown are for 2026 and change yearly. Plan rules vary by employer. This article is for education only and isn't tax or insurance advice.</p>
+<p class="art-note">Limits shown are for 2026 and 2027 and change yearly (<a href="https://www.irs.gov/pub/irs-drop/rp-26-24.pdf" target="_blank" rel="noopener">HSA limits</a> and <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" target="_blank" rel="noopener">FSA limits</a> from the IRS). Plan rules vary by employer. This article is for education only and isn't tax or insurance advice.</p>
 `},
   "disability-insurance-the-coverage-most-people-skip": {
     cat:"insurance",
@@ -3333,14 +3343,14 @@ const ARTICLES = {
     title:"Nvidia brings back Jensen Huang: what it means for investors",
     dek:"Nvidia's board reinstated Jensen Huang as CEO less than two weeks after he resigned, and the stock jumped before the bell. Here's what happened, how markets reacted, and what key person risk means for your money.",
     metaDesc:"Nvidia reinstated Jensen Huang as CEO less than two weeks after he resigned. Here's what happened, how markets reacted and what key person risk means for you.",
-    date:"Nov 23, 2026", read:"5 min read",
+    date:"Nov 23, 2026", updated:"Jan 1, 2027", read:"5 min read",
     seo:"Nvidia Reinstates Jensen Huang: What It Means for Investors",
-    faq:[["Why did Jensen Huang resign from Nvidia?", "Nvidia's board accepted his resignation on November 11, 2026, and the company's announcement gave no reason. Reuters reported he resigned after revelations of extramarital affairs, including one with a businesswoman U.S. authorities suspect of spying for China, an allegation Beijing denies."], ["Is Jensen Huang back as Nvidia CEO?", "Yes. Nvidia's board unanimously reinstated him as president, CEO and board member, effective immediately, on November 22, 2026, and announced it on November 23. An independent board committee's investigation will continue."], ["Why is Nvidia stock up today?", "Investors welcomed Huang's return. Nvidia shares were up 27% at $159.48 in premarket trading as of 9 a.m. ET on November 23, according to 24/7 Wall St., after closing at $125.53 on November 20."], ["What is key person risk?", "Key person risk is the chance that a company loses value because it depends heavily on one person, such as a founder or CEO. Nvidia's stock fell about 28% between Huang's exit on November 11 and November 20, then jumped when he was reinstated."]],
+    faq:[["Why did Jensen Huang resign from Nvidia?", "Nvidia's board accepted his resignation on November 11, 2026, and the company's announcement gave no reason. Reuters reported he resigned after revelations of extramarital affairs, including one with a businesswoman U.S. authorities suspect of spying for China, an allegation Beijing denies."], ["Is Jensen Huang back as Nvidia CEO?", "Yes. Nvidia's board unanimously reinstated him as president, CEO and board member, effective immediately, on November 22, 2026, and announced it on November 23. An independent board committee's investigation will continue."], ["Why did Nvidia stock jump on November 23, 2026?", "Investors welcomed Huang's return. Nvidia shares were up 27% at $159.48 in premarket trading as of 9 a.m. ET on November 23, according to 24/7 Wall St., after closing at $125.53 on November 20. The stock later gave back much of the jump and closed 2026 at $134.85."], ["What is key person risk?", "Key person risk is the chance that a company loses value because it depends heavily on one person, such as a founder or CEO. Nvidia's stock fell about 28% between Huang's exit on November 11 and November 20, then jumped when he was reinstated."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li>Nvidia's board brought back Jensen Huang as president, CEO and board member, effective immediately, less than two weeks after accepting his resignation.</li>
-<li>Investors cheered. Nvidia shares were up about 27% before the market opened on Monday, November 23, and stock futures rose broadly.</li>
+<li>Investors cheered. Nvidia shares were up about 27% before the market opened on Monday, November 23, and stock futures rose broadly. Much of that jump later faded: the stock closed 2026 at $134.85.</li>
 <li>The episode is a real-world lesson in <strong>key person risk</strong>: how much a company's value can depend on one leader.</li>
 </ul></div>
 
@@ -3360,7 +3370,7 @@ const ARTICLES = {
 <li><strong>New guardrails.</strong> Nvidia is creating a National Security and Export Control Committee of independent directors and is searching for a chief compliance officer. Jones stays on as chair, and Kress continues as CFO.</li>
 </ul>
 
-<h2>Why is Nvidia stock up today?</h2>
+<h2>Why did Nvidia stock jump on November 23?</h2>
 <p>Because investors are betting the company is better off with its founder in charge. Before the bell, Nvidia was up 27% at $159.48 as of 9 a.m. ET, <a href="https://247wallst.com/investing/2026/11/23/nvidia-stock-soars-27-before-the-bell-after-its-board-reinstated-jensen-huang-as-ceo-it-still-needs-50-to-get-back-to-its-record/" target="_blank" rel="noopener">24/7 Wall St. reported</a>. Premarket prices can change sharply once regular trading starts.</p>
 <p>That bounce follows a steep slide. According to <a href="https://finance.yahoo.com/quote/NVDA/history" target="_blank" rel="noopener">Yahoo Finance price data</a>:</p>
 <ul>
@@ -3374,6 +3384,8 @@ const ARTICLES = {
 <p>The relief spread. By 7:29 a.m. ET, Nasdaq 100 futures were up 3.1%, S&P 500 futures 2.5% and Dow futures 1.8%, <a href="https://za.investing.com/news/stock-market-news/tsx-futures-rise-as-wall-street-bounces-following-ai-selloff-4592158" target="_blank" rel="noopener">Investing.com reported</a>. That came after a brutal Friday, when the S&P 500 fell 3.7% to 6,910.39 and the Nasdaq Composite fell 5.3% to 22,617.73. Deutsche Bank strategists wrote that "a lot of bad news is already being priced."</p>
 <p>One morning doesn't make a trend. The AI selloff had several causes, and the <a href="/investing/what-does-circular-financing-mean/">worries about AI financing</a> haven't gone away.</p>
 
+<p><strong>Update, January 1:</strong> Nvidia <a href="https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/" target="_blank" rel="noopener">closed 2026 at $134.85</a>, down <a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html" target="_blank" rel="noopener">roughly 28% for the year</a> and below its November 23 premarket price, amid regulatory scrutiny and worries about AI spending.</p>
+
 <h2>What is key person risk?</h2>
 <p>Key person risk is the danger that a company loses value because it depends heavily on one person, often a founder or CEO. When that person leaves suddenly, investors have to guess how the business will run without them. Nvidia's two weeks show both sides: the stock fell after Huang left and jumped when he came back.</p>
 
@@ -3386,16 +3398,16 @@ const ARTICLES = {
 </ul>
 
 <h2>The bottom line</h2>
-<p>Nvidia's board reversed course and brought Jensen Huang back, and the stock surged before Monday's open. But the investigation continues, the AI trade is still shaky, and the stock remains far below its October level. For most people, the lesson is the one markets keep teaching: diversify, think long term, and don't let one company's drama run your plan.</p>
+<p>Nvidia's board reversed course and brought Jensen Huang back, and the stock surged before the open on November 23. But it gave back much of that jump and ended 2026 far below its October level. For most people, the lesson is the one markets keep teaching: diversify, think long term, and don't let one company's drama run your plan.</p>
 
-<p class="art-note">Figures are from Nvidia's SEC filings, Yahoo Finance price data and news reports as of the morning of November 23, 2026, before the market opened, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+<p class="art-note">Figures are from Nvidia's SEC filings, Yahoo Finance price data and news reports as of the morning of November 23, 2026, unless marked as updated, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "what-does-vix-mean": {
     cat:"investing",
     title:"What does 'VIX' mean?",
-    dek:"Wall Street's 'fear gauge' jumped this week as stocks slid. Here's what the VIX measures, how it works, what history says about high readings, and what it means for your money.",
+    dek:"Wall Street's 'fear gauge' jumped in November 2026 as stocks slid. Here's what the VIX measures, how it works, what history says about high readings, and what it means for your money.",
     metaDesc:"What is the VIX? Wall Street's 'fear gauge' jumped as stocks slid. Here's what the VIX measures, how it works and what history says about high readings.",
-    date:"Nov 22, 2026", read:"6 min read",
+    date:"Nov 22, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is the VIX Index? The Stock Market Fear Gauge Explained",
     faq:[["What is the VIX index?", "The VIX, or Cboe Volatility Index, measures the 30-day expected volatility of the S&P 500, calculated from the prices of S&P 500 index put and call options. Cboe introduced it in 1993 and updated the method in 2003."], ["What is a normal VIX level?", "There is no official normal level. The VIX averaged 15.39 in calm 2019 and 32.69 in crisis-year 2008, according to SIFMA, and Cboe explains that a reading of 16 means an expected move of about 1% a day."], ["What is the highest the VIX has ever been?", "The VIX closed at a record 82.69 on March 16, 2020, as the pandemic hit markets. Its highest intraday reading was 89.53 on October 24, 2008, according to Cboe."], ["Can you invest in the VIX?", "Not directly. FINRA notes the VIX itself is not investible, and products linked to VIX futures generally aren't designed to be buy-and-hold investments and can lose value quickly."]],
     body:`
@@ -3406,7 +3418,7 @@ const ARTICLES = {
 <li>A high VIX signals uncertainty, not a forecast of where stocks go next. For most long-term investors, it's a reason to check your plan, not to panic.</li>
 </ul></div>
 
-<p>If you heard the words "fear gauge" a lot this week, you were hearing about the VIX. Stocks had a rough week: on Friday, November 20, the S&amp;P 500 fell 3.70% and closed in correction territory, while the Nasdaq Composite dropped 5.28%, <a href="https://www.schwab.com/learn/story/market-volatility" target="_blank" rel="noopener">Charles Schwab reported</a>. Here's what the VIX means and what it does and doesn't tell you.</p>
+<p>When you hear the words "fear gauge," you're hearing about the VIX. It made headlines in November 2026, when stocks had a rough week: on Friday, November 20, the S&amp;P 500 fell 3.70% and closed in correction territory, while the Nasdaq Composite dropped 5.28%, <a href="https://www.schwab.com/learn/story/market-volatility" target="_blank" rel="noopener">Charles Schwab reported</a>. Here's what the VIX means and what it does and doesn't tell you.</p>
 
 <h2>What is the VIX index?</h2>
 <p>The VIX is an index run by Cboe Global Markets, the options exchange company. According to <a href="https://cdn.cboe.com/resources/vix/VIX_Methodology.pdf" target="_blank" rel="noopener">Cboe's methodology</a>, "The VIX Index measures 30-day expected volatility of the S&amp;P 500 Index." In plain English, it's the market's best guess about how bumpy the next month will be for large U.S. stocks.</p>
@@ -3422,7 +3434,7 @@ const ARTICLES = {
 </ul>
 <p>A quick rule of thumb follows from Cboe's example: divide the VIX by 16 to estimate the expected daily move. A VIX of 32 suggests traders expect the S&amp;P 500 to move about 2% a day, up or down.</p>
 
-<h2>Why it's in the news this week</h2>
+<h2>Why the VIX jumped in November 2026</h2>
 <p>The VIX climbed steadily as the week's selloff in AI and chip stocks deepened. Official Cboe closing values published by the <a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener">St. Louis Fed's FRED database</a> show:</p>
 <ul>
 <li><strong>Friday, November 13:</strong> 19.30</li>
@@ -3459,7 +3471,7 @@ const ARTICLES = {
 </ul>
 
 <h2>The bottom line</h2>
-<p>The VIX turns options prices into one number that shows how nervous traders are about the next 30 days. This week it rose sharply as stocks fell, which is exactly what the "fear gauge" is built to do. A high reading is a cue to review your plan and timeline, not a prediction of tomorrow.</p>
+<p>The VIX turns options prices into one number that shows how nervous traders are about the next 30 days. In November 2026 it rose sharply as stocks fell, which is exactly what the "fear gauge" is built to do. A high reading is a cue to review your plan and timeline, not a prediction of tomorrow.</p>
 
 <p class="art-note">VIX readings change every trading day; figures cited are as of November 20, 2026, from Cboe, FRED, SIFMA, FINRA and news reports. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
@@ -3513,9 +3525,9 @@ const ARTICLES = {
   "what-does-post-quantum-cryptography-mean": {
     cat:"investing",
     title:"What does 'post-quantum cryptography' mean?",
-    dek:"Bitcoin tumbled this week after the NSA told national security systems to speed up their move to 'post-quantum cryptography.' Here's what the term means, why quantum computers worry security experts, and what it means for your money.",
+    dek:"Bitcoin tumbled in December 2026 after the NSA told national security systems to speed up their move to 'post-quantum cryptography.' Here's what the term means, why quantum computers worry security experts, and what it means for your money.",
     metaDesc:"What is post-quantum cryptography? Bitcoin tumbled after the NSA pushed a faster move to it. Here's what it means and why quantum computers worry experts.",
-    date:"Dec 4, 2026", read:"6 min read",
+    date:"Dec 4, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is Post-Quantum Cryptography? Why It Shook Bitcoin",
     faq:[["What is post-quantum cryptography?","Post-quantum cryptography is a set of encryption methods built on math problems that are meant to be hard for both regular computers and future quantum computers to solve. NIST finalized its first three post-quantum standards on August 13, 2024."],["When will quantum computers break encryption?","No one knows. NIST says experts' estimates range from a few years to a few decades, which is why it urges organizations to start switching to post-quantum standards now."],["What is 'harvest now, decrypt later'?","It's when attackers collect encrypted data today and store it, hoping to unlock it once quantum computers are powerful enough. The NSA said on December 2, 2026, that adversaries are already collecting encrypted information for this purpose."],["Can quantum computers break Bitcoin?","No practical attack on Bitcoin's cryptography has been publicly shown. But Bitcoin relies on elliptic curve digital signatures (ECDSA), which NIST lists as vulnerable to a large enough quantum computer, so it will eventually need an upgrade."]],
     body:`
@@ -3542,7 +3554,7 @@ const ARTICLES = {
 <h2>What is "harvest now, decrypt later"?</h2>
 <p>This is why experts want to move now, before quantum computers are ready. Attackers can copy encrypted data today and store it, betting they can unlock it later. In its <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener">December 2 release</a>, the NSA warned: "Adversaries are already collecting encrypted information to decrypt once the capabilities become available."</p>
 
-<h2>Why it's in the news this week</h2>
+<h2>Why it made news in December 2026</h2>
 <p>On December 1, Anthropic published research showing an unreleased version of its Claude model found a new way to tackle some of the math behind two widely adopted lattice-based post-quantum standards, <a href="https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades" target="_blank" rel="noopener">Fortune reported</a>. A 21-member review panel called the attack's scale "galactic," requiring large-scale quantum computers, according to <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener">MIT Technology Review</a>. The two standards are ML-KEM and ML-DSA, and both Anthropic and the panel said the move to post-quantum cryptography should continue.</p>
 <p>The next day, the NSA said companies had disclosed recent discoveries that affect "the security of some cryptographic systems currently in use." It told owners, operators and vendors of national security systems to accelerate their transition. A <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" target="_blank" rel="noopener">joint statement</a> from the NSA, CISA and the Office of the National Cyber Director added that recent advances "do not present an immediate and widespread threat" to today's cryptography.</p>
 <p>Also on December 2, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle released a <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">joint statement</a> saying they "strongly support" the government's guidance to adopt NIST's post-quantum algorithms.</p>
@@ -3556,7 +3568,7 @@ const ARTICLES = {
 <ul>
 <li><strong>Your bank account isn't suddenly unsafe.</strong> Officials say there's no immediate, widespread threat. Banks, browsers and tech companies are the ones doing the upgrading, so keep your apps and devices updated.</li>
 <li><strong>Crypto carries extra risk here.</strong> No single company can patch Bitcoin, and Butterfill called governance and migration the hard part. That's one more reason to size any crypto holding so a big drop wouldn't derail your plans.</li>
-<li><strong>Headlines move prices.</strong> Bitcoin dropped as much as 14% in one day this week. Read up on <a href="/investing/what-does-vix-mean/">what the VIX says about market fear</a> and <a href="/trending/what-is-a-stock-market-correction-and-should-you-worry/">what a correction is</a> before selling in a panic.</li>
+<li><strong>Headlines move prices.</strong> Bitcoin dropped as much as 14% in one day in December 2026. Read up on <a href="/investing/what-does-vix-mean/">what the VIX says about market fear</a> and <a href="/trending/what-is-a-stock-market-correction-and-should-you-worry/">what a correction is</a> before selling in a panic.</li>
 <li><strong>Diversification still helps.</strong> A broad, low-cost mix like a <a href="/investing/how-to-build-a-three-fund-portfolio/">three-fund portfolio</a> keeps one scary story from dominating your results.</li>
 </ul>
 
@@ -3575,9 +3587,9 @@ const ARTICLES = {
   "what-does-circular-financing-mean": {
     cat:"investing",
     title:"What does 'circular financing' mean?",
-    dek:"AI stocks just had a brutal week, and 'circular financing' is the phrase behind a lot of the worry. Here's what it means, how the money loops, what the Fed and IMF are saying, and what it means for your money.",
+    dek:"'Circular financing' is the phrase behind a lot of the worry about AI stocks. Here's what it means, how the money loops, what the Fed and IMF are saying, and what it means for your money.",
     metaDesc:"What is circular financing? It's behind much of the worry about AI stocks. Here's how the money loops, what the Fed and IMF say and what it means for you.",
-    date:"Nov 21, 2026", read:"6 min read",
+    date:"Nov 21, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is Circular Financing? AI Deals Explained Simply",
     faq:[["What is circular financing?","Circular financing is when a company invests in or lends to a customer, and that customer uses the money to buy the investor's own products or services. The cash ends up looping back to where it started."],["Is circular financing illegal?","Not by itself. Investing in or lending to a customer is a common business practice. The concern raised by the IMF and the Federal Reserve is risk: the deals tie companies together, so trouble at one can spread to the others."],["Why are AI companies accused of circular financing?","Chipmakers and cloud providers have invested in AI labs that then buy their computing power. Fed Governor Michael Barr said in November 2026 that these firms have over $100 billion in cumulative equity investments in AI labs and cloud-computing start-ups, which he called a form of circular financing."],["How big are AI circular financing deals?","An IMF review of 14 such deals since 2023 found about $300 billion in equity investments and $650 billion in debt, in exchange for $1.4 trillion in future revenue commitments, according to an October 2026 IMF blog post."]],
     body:`
@@ -3588,7 +3600,7 @@ const ARTICLES = {
 <li>The deals aren't automatically bad, but they can make demand look stronger than it is and tie companies' fortunes together.</li>
 </ul></div>
 
-<p>If "circular financing" kept showing up in the headlines this week, there's a reason. AI stocks tumbled, and on Friday the Dow and S&P 500 fell into correction territory while the Nasdaq had its worst week since March 2020, <a href="https://www.marketscreener.com/news/nasdaq-has-its-worst-week-since-2020-dow-s-p-500-in-correction-ce785ed3dc80f620" target="_blank" rel="noopener">Reuters reported</a>. Here's what the term means and why it matters to you.</p>
+<p>"Circular financing" jumped into the headlines in November 2026. AI stocks tumbled, and on Friday, November 20, the Dow and S&P 500 fell into correction territory while the Nasdaq had its worst week since March 2020, <a href="https://www.marketscreener.com/news/nasdaq-has-its-worst-week-since-2020-dow-s-p-500-in-correction-ce785ed3dc80f620" target="_blank" rel="noopener">Reuters reported</a>. Here's what the term means and why it matters to you.</p>
 
 <h2>What is circular financing?</h2>
 <p>Circular financing describes a loop. Company A invests in, lends to or guarantees debt for Company B. Company B then uses that money to buy products or services from Company A. Company A reports the sale as revenue, and its stake in Company B may rise in value too.</p>
@@ -3603,7 +3615,7 @@ const ARTICLES = {
 </ul>
 <p>This works as long as the businesses and people actually paying for AI keep growing. The <a href="https://www.imf.org/en/blogs/articles/2026/10/12/global-financial-markets-face-rising-risks-from-ai-bond-yields-and-cyberattacks" target="_blank" rel="noopener">IMF warned in October</a> that with these arrangements, "stress at key companies receiving investment would lower revenue forecasts and investment valuations" for the companies on the other side of the deals.</p>
 
-<h2>Why it's in the news this week</h2>
+<h2>Why it's in the news</h2>
 <p>Anthropic <a href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering" target="_blank" rel="noopener">priced its IPO at $83 per share</a> on November 18. Its underwriters later bought extra shares through their greenshoe option, lifting total proceeds to about $93.5 billion, <a href="https://finance.yahoo.com/markets/stocks/articles/anthropic-ipo-haul-rises-93-125302553.html" target="_blank" rel="noopener">Reuters reported</a>.</p>
 <p>Anthropic's <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm" target="_blank" rel="noopener">SEC filing</a> describes a $26.0 billion private placement at the IPO price from AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC Partners. It says the holders of those shares "are primarily strategic business partners." It also lists about $900.9 billion in committed spending, "substantially all of which is related to compute and infrastructure." <a href="https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/" target="_blank" rel="noopener">TechCrunch reported</a> that, apart from TSMC, Anthropic has announced partnerships to buy products from these investors.</p>
 <p>Days before the IPO priced, Fed Governor Michael Barr said in a <a href="https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm" target="_blank" rel="noopener">speech on AI and financial stability</a> that big cloud companies and chipmakers "have over $100 billion in cumulative equity investments" in AI labs and cloud-computing start-ups, calling it "a form of 'circular financing.'"</p>
@@ -3640,20 +3652,20 @@ const ARTICLES = {
   "what-is-a-stock-market-correction-and-should-you-worry": {
     cat:"trending",
     title:"What is a stock market correction, and should you worry?",
-    dek:"The S&P 500 and the Dow are now officially in a correction after the S&P's longest losing streak since February 2020. Here's what a correction is, why markets have them, what history says, and what it means for your money.",
-    metaDesc:"What is a stock market correction? The S&P 500 and the Dow are now in one. Here's what a correction means, why markets have them and what history says.",
-    date:"Nov 20, 2026", updated:"Nov 22, 2026", read:"5 min read",
+    dek:"The S&P 500 and the Dow both fell into a correction in November 2026. Here's what a correction is, why markets have them, what history says, and what it means for your money.",
+    metaDesc:"What is a stock market correction? The S&P 500 and the Dow entered one in November 2026. Here's what it means, why markets have them and what history says.",
+    date:"Nov 20, 2026", updated:"Jan 1, 2027", read:"5 min read",
     seo:"What Is a Stock Market Correction? Meaning and What to Do",
     faq:[["What is a stock market correction?","A correction is a drop of roughly 10% to 20% from a recent high in a major index like the S&P 500 or the Dow. There's no official definition, and a decline of 20% or more is called a bear market."],["How long do stock market corrections usually last?","Corrections have lasted about 115 days on average, according to Yardeni Research data cited by Fidelity. A 2022 Forbes Advisor analysis published by Nasdaq counted 27 S&P 500 corrections since World War II, taking about four months on average to get back to the old high."],["How often do market corrections happen?","Often. Nearly half of calendar years since 1980 included a correction, yet the S&P 500's average annual return over that period was more than 13%, according to Fidelity."],["What should I do during a market correction?","Many experts suggest sticking with a long-term plan instead of selling in a panic, which can lock in losses. Keep an emergency fund in cash, stay diversified and keep investing on a regular schedule."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li>A <strong>correction</strong> is a drop of roughly 10% to 20% from a recent market high. A fall of 20% or more is called a bear market.</li>
-<li>Stocks slid for days this week as AI stocks tumbled and rate-hike fears grew. The Dow fell about 1,100 points on November 19 and was nearing correction territory, and the S&P 500 had already dropped as much as 7.1% from its October high. On November 20, the S&P 500 and the Dow both closed more than 10% below their record closing highs, confirming a correction, <a href="https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-anthropic-104746137.html" target="_blank" rel="noopener">Reuters reported</a>.</li>
+<li>On November 20, 2026, as AI stocks tumbled and rate-hike fears grew, the S&P 500 and the Dow both closed more than 10% below their record closing highs, confirming a correction, <a href="https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-anthropic-104746137.html" target="_blank" rel="noopener">Reuters reported</a>.</li>
 <li>Corrections are common and usually short. For long-term investors, the bigger risk is often selling in a panic.</li>
 </ul></div>
 
-<p>If "correction" keeps popping up in market headlines this week, there's a reason. The S&P 500 fell seven days in a row, and on Friday, November 20, it and the Dow officially entered a correction. Here's what a correction is, why markets have them, what history says, and what it means for your money.</p>
+<p>In November 2026, the S&P 500 fell seven days in a row, and on Friday, November 20, it and the Dow officially entered a correction. Here's what a correction is, why markets have them, what history says, and what it means for your money.</p>
 
 <h2>What is a correction?</h2>
 <p>There's no official rule, but <a href="https://www.fidelity.com/learning-center/smart-money/stock-market-correction" target="_blank" rel="noopener">Fidelity</a> describes a stock market correction as a drop of at least 10% from recent highs. <a href="https://www.schwab.com/learn/story/market-correction-what-does-it-mean" target="_blank" rel="noopener">Charles Schwab</a> puts it as a decline of more than 10% but less than 20% from a major index's most recent peak, such as the S&P 500 or the Dow. A drop of 20% or more is a bear market.</p>
@@ -3668,10 +3680,11 @@ const ARTICLES = {
 <li><strong>Selling feeds on itself.</strong> As prices drop, some investors sell to limit losses or to raise cash, which pushes prices down further.</li>
 </ul>
 
-<h2>Why it's in the news this week</h2>
-<p>All of those forces showed up at once. The S&P 500 fell as much as 7.1% from its October 6 high and on November 17 closed at its lowest level since late July, after four straight losses, <a href="https://www.mitrade.com/insights/news/live-news/article-3-2262467-20261118" target="_blank" rel="noopener">according to figures from Creative Planning's Charlie Bilello</a>. A fifth straight drop on November 18 gave the index its longest losing streak since June, <a href="https://www.ajc.com/news/2026/11/wall-street-zigzags-as-nvidia-and-other-ai-stocks-keep-swinging/" target="_blank" rel="noopener">the AP reported</a>.</p>
-<p>The <a href="https://www.wfsb.com/2026/11/17/another-wipeout-hits-wall-street-nvidia-other-jittery-ai-stocks-swing-lower/" target="_blank" rel="noopener">AP</a> pointed to worries that AI stocks had grown too expensive, high interest rates and the risk of tougher rules on data centers, with the 10-year Treasury yield near 5.10%. Inflation added pressure: producer prices rose 6.5% over the past year, the largest 12-month rise since November 2022, <a href="https://www.bls.gov/news.release/ppi.nr0.htm" target="_blank" rel="noopener">the Bureau of Labor Statistics reported</a>, and markets expect the Federal Reserve to raise rates in December, <a href="https://www.ajc.com/news/2026/11/wall-street-zigzags-as-nvidia-and-other-ai-stocks-keep-swinging/" target="_blank" rel="noopener">according to the AP</a>. Then on November 19, the Dow fell about 2.2% to roughly 49,097, and <a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html" target="_blank" rel="noopener">Yahoo Finance</a> noted it was nearing a correction.</p>
-<p><strong>Update, November 22:</strong> On Friday, November 20, the S&P 500 and the Dow both closed more than 10% below their record closing highs, confirming that both are in a correction, <a href="https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-anthropic-104746137.html" target="_blank" rel="noopener">Reuters reported</a>. The S&P 500's seventh straight drop was its longest losing streak since February 2020.</p>
+<h2>What happened in November 2026</h2>
+<p>All of those forces showed up at once in mid-November. The S&P 500 fell as much as 7.1% from its October 6 high and on November 17 closed at its lowest level since late July, after four straight losses, <a href="https://www.mitrade.com/insights/news/live-news/article-3-2262467-20261118" target="_blank" rel="noopener">according to figures from Creative Planning's Charlie Bilello</a>. A fifth straight drop on November 18 gave the index its longest losing streak since June, <a href="https://www.ajc.com/news/2026/11/wall-street-zigzags-as-nvidia-and-other-ai-stocks-keep-swinging/" target="_blank" rel="noopener">the AP reported</a>.</p>
+<p>The <a href="https://www.wfsb.com/2026/11/17/another-wipeout-hits-wall-street-nvidia-other-jittery-ai-stocks-swing-lower/" target="_blank" rel="noopener">AP</a> pointed to worries that AI stocks had grown too expensive, high interest rates and the risk of tougher rules on data centers, with the 10-year Treasury yield near 5.10%. Inflation added pressure: producer prices rose 6.5% over the past year, the largest 12-month rise since November 2022, <a href="https://www.bls.gov/news.release/ppi.nr0.htm" target="_blank" rel="noopener">the Bureau of Labor Statistics reported</a>, and markets expected the Federal Reserve to raise rates in December, which it did, <a href="https://www.ajc.com/news/2026/11/wall-street-zigzags-as-nvidia-and-other-ai-stocks-keep-swinging/" target="_blank" rel="noopener">according to the AP</a>. Then on November 19, the Dow fell about 2.2% to roughly 49,097, and <a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html" target="_blank" rel="noopener">Yahoo Finance</a> noted it was nearing a correction.</p>
+<p><strong>Update, November 22:</strong> On Friday, November 20, the S&P 500 and the Dow both closed more than 10% below their record closing highs, confirming that both were in a correction, <a href="https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-anthropic-104746137.html" target="_blank" rel="noopener">Reuters reported</a>. The S&P 500's seventh straight drop was its longest losing streak since February 2020.</p>
+<p><strong>Update, January 1:</strong> The S&P 500 has recovered part of that drop. It closed 2026 at 7,265.61, <a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">up about 6% for the year</a>. That's above its November 20 close of 6,910.39, but still about 7% below its October 6 record of 7,818.93.</p>
 
 <h2>What history says</h2>
 <p>Corrections feel scary, but they're a normal part of investing:</p>
@@ -3681,7 +3694,7 @@ const ARTICLES = {
 <li><strong>Most don't become bear markets.</strong> Schwab counts 27 corrections since November 1974, and only a handful turned into bear markets.</li>
 <li><strong>Smaller drops usually stop short of 10%.</strong> Bilello counts 34 pullbacks of more than 5% since March 2009. Only 10 went past 10%, and the median drop was 7.6%. As he put it, they "all seemed like the end of the world at the time."</li>
 </ul>
-<p>None of this predicts what happens next. This drop could stop where it is or turn into something deeper. That uncertainty is exactly why a plan matters more than a prediction.</p>
+<p>None of this predicts what happens next. Stocks could climb back to new highs or turn lower again. That uncertainty is exactly why a plan matters more than a prediction.</p>
 
 <h2>What it means for everyday investors</h2>
 <ul>
@@ -3701,24 +3714,24 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>A correction is a 10% to 20% drop from a recent high, and on November 20 the S&P 500 and the Dow both fell into one as AI worries, high interest rates and hot inflation data piled up. Corrections are common, usually short and rarely the end of the story. The best defense is a plan you set before the headlines turn scary: an emergency fund, a diversified mix and steady investing over time.</p>
 
-<p class="art-note">Figures cited are from Fidelity, Charles Schwab, the SEC, Nasdaq (a 2022 Forbes Advisor analysis), Charlie Bilello's data and news reports as of November 22, 2026, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+<p class="art-note">Figures cited are from Fidelity, Charles Schwab, the SEC, Nasdaq (a 2022 Forbes Advisor analysis), Charlie Bilello's data and news reports as of January 1, 2027, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "how-does-an-ipo-work-and-can-you-buy-at-the-ipo-price": {
     cat:"trending",
     title:"How does an IPO work, and can you buy at the IPO price?",
     dek:"IPO stands for initial public offering, a company's first sale of shares to the public. Here's how an IPO works and what history says about buying new stocks.",
-    date:"Nov 19, 2026", read:"6 min read",
+    date:"Nov 19, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Is an IPO? How It Works and What It Means for You",
     faq:[["What does IPO stand for?","IPO stands for initial public offering. It's the first time a private company offers its shares for sale to the public."],["How can you find out when a company went public?","Check the investor relations section of the company's website, or search for the company in the SEC's EDGAR database. Its IPO prospectus and the date its shares started trading show when it went public."],["Can regular investors buy shares at the IPO price?","Usually not. The SEC notes that underwriters typically direct most IPO shares to institutional investors and wealthy clients, so most everyday investors buy after trading starts, when prices can swing hard in both directions."],["Do IPO stocks go up on the first day?","Often. From 1980 to 2025, U.S. IPOs closed their first day an average of about 19% above the IPO price, according to Professor Jay Ritter's data, but that gain mostly goes to investors who got shares at the IPO price."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li><strong>IPO stands for initial public offering.</strong> It's the first time a private company sells its shares to the public, so anyone can buy and sell them on a stock exchange.</li>
-<li>Anthropic priced the largest IPO on record this week: 980 million shares at $83 each, raising $81.3 billion. Its stock is set to start trading on the Nasdaq on November 19 under the ticker ANT.</li>
+<li>Anthropic priced the largest IPO on record in November 2026: 980 million shares at $83 each, raising $81.3 billion. Its stock opened at $111.50 on November 19 and closed that first day at $97.17, 17% above the IPO price.</li>
 <li>Most everyday investors can't buy at the IPO price. They buy after trading starts, when prices can swing hard in both directions.</li>
 </ul></div>
 
-<p>If you've seen "IPO" in every money headline this week, there's a reason. Anthropic, the AI company, just set a record for the biggest stock market debut ever. Here's what an IPO is, how one actually works, what history says about buying new stocks, and what it means for your money.</p>
+<p>IPOs were one of the biggest money stories of 2026. In November, Anthropic, the AI company, set a record for the biggest stock market debut ever. Here's what an IPO is, how one actually works, what history says about buying new stocks, and what it means for your money.</p>
 
 <h2>What is an IPO?</h2>
 <p>An initial public offering is, in the words of the <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17" target="_blank" rel="noopener">SEC's investor bulletin</a>, the first time a company offers its shares "to the general public." Before an IPO, a company is owned by its founders, employees and private investors such as venture capital funds. After it, its shares trade on an exchange like the Nasdaq or the New York Stock Exchange, and the company has to publish regular financial reports.</p>
@@ -3735,6 +3748,7 @@ const ARTICLES = {
 
 <h2>The Anthropic deal, by the numbers</h2>
 <p>Anthropic first planned to sell 825 million shares at $70 to $78 each. Demand was strong enough that it priced at $83 and sold 980 million shares, raising $81.3 billion, <a href="https://www.forbes.com/sites/fionariley/2026/11/18/anthropic-ipo-live-updates-81-billion-raised-breaking-spacexs-record/" target="_blank" rel="noopener">Forbes reported</a>. That values the company at about $1.5 trillion and tops SpaceX's $75 billion IPO in June, the previous record. A separate private placement brought the total amount raised to $107.3 billion, <a href="https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time" target="_blank" rel="noopener">according to Al Jazeera</a>.</p>
+<p>The first day showed the gap between the IPO price and the price most people could get. Shares sold at $83 opened at $111.50 and <a href="https://finance.yahoo.com/technology/live/anthropic-ipo-live-company-said-to-price-stock-at-83-begin-trading-thursday-212656452.html" target="_blank" rel="noopener">closed at $97.17</a>. Anyone who bought at the open was down about 13% by the closing bell, while buyers at the IPO price were up 17%.</p>
 <p>Not everyone is convinced. One wealth manager told <a href="https://www.newsweek.com/anthropic-ipo-price-expectations-markets-ahead-debut-12738498" target="_blank" rel="noopener">Newsweek</a> the opening valuation was "too rich" for his firm, and investor Ken Fisher advised people to think twice before buying right after the debut.</p>
 
 <h2>What history says about buying IPOs</h2>
@@ -3743,7 +3757,7 @@ const ARTICLES = {
 <li><strong>The first-day pop:</strong> From 1980 to 2025, U.S. IPOs closed their first day an average of about 19% above the IPO price. That gain mostly goes to the investors who got shares at the IPO price.</li>
 <li><strong>The long-run lag:</strong> For IPOs from 2012 to 2024, the average three-year return was 7.6%, which trailed the overall stock market by 25.5 percentage points.</li>
 </ul>
-<p>Big, hyped debuts are no exception. <a href="https://finance.yahoo.com/technology/live/anthropic-ipo-live-company-said-to-price-stock-at-83-begin-trading-thursday-212656452.html" target="_blank" rel="noopener">Yahoo Finance noted</a> that Meta and Rivian, both heavily oversubscribed IPOs, were down roughly 40% to 70% a year after their first-day open. Some traders are already <a href="https://www.aol.com/articles/pre-ipo-trading-anthropic-already-112002000.html" target="_blank" rel="noopener">betting on a first-day jump</a> for Anthropic, but the SEC warns that the offering price "may bear little relationship" to where a stock trades later.</p>
+<p>Big, hyped debuts are no exception. <a href="https://finance.yahoo.com/technology/live/anthropic-ipo-live-company-said-to-price-stock-at-83-begin-trading-thursday-212656452.html" target="_blank" rel="noopener">Yahoo Finance noted</a> that Meta and Rivian, both heavily oversubscribed IPOs, were down roughly 40% to 70% a year after their first-day open. The SEC warns that the offering price "may bear little relationship" to where a stock trades later.</p>
 
 <h2>What it means for everyday investors</h2>
 <ul>
@@ -3763,52 +3777,51 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>An IPO is how a private company becomes a public one, and Anthropic's deal is the biggest IPO on record. The excitement is real, but so is the data: first-day gains mostly go to big investors who got in at the IPO price, and new stocks have often lagged the market over the next few years. For most people, a diversified, low-cost portfolio is still the simplest way to own the companies shaping the economy.</p>
 
-<p class="art-note">Figures cited are from the SEC, Professor Jay Ritter's IPO data and news reports as of November 19, 2026, before Anthropic's shares began trading, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+<p class="art-note">Figures cited are from the SEC, Professor Jay Ritter's IPO data and news reports as of January 1, 2027, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "what-happens-when-the-fed-raises-interest-rates": {
     cat:"trending",
     title:"What happens when the Fed raises interest rates?",
-    dek:"With inflation heating up again, the Fed is widely expected to raise rates in December. Here's what a 'rate hike' is, how it reaches your credit card and savings account, and what to do about it.",
+    dek:"The Fed raised rates in December 2026 for the second time in four months. Here's what a 'rate hike' is, how it reaches your credit card and savings account, and what to do about it.",
     metaDesc:"What happens when the Fed raises interest rates? Learn what a rate hike is, how it reaches your credit card and savings account, and what to do about it.",
-    date:"Nov 17, 2026", read:"6 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"What Happens When the Fed Raises Interest Rates?",
-    faq:[["What does a rate hike mean?", "The Federal Reserve raises its benchmark interest rate, the federal funds rate, to cool the economy and bring inflation down. Borrowing gets more expensive and saving pays more."], ["How does a Fed rate hike affect credit cards?", "Most cards have variable rates tied to the prime rate, so a quarter-point hike usually raises your card's APR by about a quarter point within a billing cycle or two."], ["Do rate hikes raise mortgage rates?", "Not directly. Fixed mortgage rates follow longer-term bond yields like the 10-year Treasury more than the Fed's overnight rate, though both often move in the same direction."], ["When is the next Fed meeting?", "The Fed's next policy meeting is December 8 and 9, 2026, with the decision announced on December 9."]],
+    faq:[["What does a rate hike mean?", "The Federal Reserve raises its benchmark interest rate, the federal funds rate, to cool the economy and bring inflation down. Borrowing gets more expensive and saving pays more."], ["How does a Fed rate hike affect credit cards?", "Most cards have variable rates tied to the prime rate, so a quarter-point hike usually raises your card's APR by about a quarter point within a billing cycle or two."], ["Do rate hikes raise mortgage rates?", "Not directly. Fixed mortgage rates follow longer-term bond yields like the 10-year Treasury more than the Fed's overnight rate, though both often move in the same direction."], ["When is the next Fed meeting?", "The Fed holds eight scheduled policy meetings a year and posts the dates on its website. Its last one was December 8 and 9, 2026, when it raised rates to a range of 4% to 4.25%."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
 <li>A <strong>rate hike</strong> is when the Federal Reserve raises its benchmark interest rate, the federal funds rate, to cool the economy and bring inflation down.</li>
 <li>Higher rates make borrowing more expensive (credit cards, car loans, home equity lines) and saving more rewarding.</li>
-<li>Markets now expect the Fed to raise rates again at its December 8 and 9 meeting, its second hike of 2026, because inflation has picked back up.</li>
+<li>On December 9, 2026, the Fed raised its range by a quarter point to <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" target="_blank" rel="noopener"><strong>4% to 4.25%</strong></a>, its second hike of 2026, because inflation is still well above its 2% goal.</li>
 </ul></div>
 
-<p>For most of the last two years, money headlines were about rate <em>cuts</em>. That has flipped. After a hot October inflation report, "rate hike" is back at the top of the financial news. Here's what it means, how it works and what it could mean for your budget.</p>
+<p>For most of the last two years, money headlines were about rate <em>cuts</em>. That has flipped. The Fed raised rates in September and again in December 2026. Here's what it means, how it works and what it could mean for your budget.</p>
 
 <h2>What is a rate hike?</h2>
 <p>A rate hike is a decision by the Federal Reserve's policy committee, the Federal Open Market Committee (FOMC), to raise the target range for the <strong>federal funds rate</strong>. That's the interest rate banks charge each other for overnight loans. The Fed doesn't set your credit card rate or your mortgage rate directly, but the federal funds rate is the starting point that many other rates are built on.</p>
 <p>Hikes are usually announced in "basis points." One basis point is one-hundredth of a percentage point, so a 25-basis-point hike is a quarter of a percentage point (0.25%).</p>
 
 <h2>How the mechanism works</h2>
-<p>The Fed steers the federal funds rate mostly through the interest it pays banks on the money they keep at the Fed. In its <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261028a1.pdf" target="_blank" rel="noopener">October 28 statement</a>, for example, the Fed set that "interest on reserve balances" rate at 3.90%, inside its 3.75% to 4% target range. Banks won't lend to each other for much less than they can earn risk-free at the Fed, so moving that rate moves the whole range.</p>
+<p>The Fed steers the federal funds rate mostly through the interest it pays banks on the money they keep at the Fed. In its <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" target="_blank" rel="noopener">December 9 statement</a>, for example, the Fed set that "interest on reserve balances" rate at 4.15%, inside its 4% to 4.25% target range. Banks won't lend to each other for much less than they can earn risk-free at the Fed, so moving that rate moves the whole range.</p>
 <p>From there, the change ripples outward:</p>
 <ul>
 <li><strong>The prime rate:</strong> By long-standing convention, banks set their prime rate about 3 percentage points above the federal funds rate, and they usually adjust it right after a Fed move.</li>
 <li><strong>Credit cards:</strong> Most cards have variable rates set at prime plus a margin, so a quarter-point Fed hike typically pushes your card's APR up by about a quarter point within a billing cycle or two, as <a href="https://www.cnbc.com/select/how-credit-apr-is-affected-when-fed-raises-interest-rates" target="_blank" rel="noopener">CNBC Select explains</a>.</li>
 <li><strong>Savings:</strong> Banks tend to raise yields on high-yield savings accounts and CDs when rates rise, though often more slowly than they raise loan rates.</li>
-<li><strong>Mortgages:</strong> Fixed mortgage rates track longer-term bond yields, like the 10-year Treasury, more than the Fed's overnight rate. Those yields have been rising too: the 10-year yield touched about 5.17% on November 13, <a href="https://www.cnbc.com/2026/11/13/treasury-yields-fed-rates.html" target="_blank" rel="noopener">according to CNBC</a>.</li>
+<li><strong>Mortgages:</strong> Fixed mortgage rates track longer-term bond yields, like the 10-year Treasury, more than the Fed's overnight rate. Those yields rose in the fall too: the 10-year yield touched about 5.17% on November 13, <a href="https://www.cnbc.com/2026/11/13/treasury-yields-fed-rates.html" target="_blank" rel="noopener">according to CNBC</a>.</li>
 </ul>
 <p>The goal is to make borrowing and spending less attractive, so demand cools and price increases slow. Rate changes take months to work through the economy, so the Fed often moves before inflation is fully under control.</p>
 
 <h2>A quick history</h2>
 <p>Rate hikes come in cycles. In 1994, the Fed surprised markets with a series of increases, including a 75-basis-point move that stayed the largest single hike until <a href="https://www.nbcnewyork.com/news/business/money-report/fed-hikes-its-benchmark-interest-rate-by-three-quarters-of-a-point-the-biggest-increase-since-1994/" target="_blank" rel="noopener">June 2022</a>. In 2022, facing the highest inflation in about 40 years, the Fed raised rates at the <a href="https://www.chicagofed.org/publications/chicago-fed-letter/2023/476" target="_blank" rel="noopener">fastest pace since the 1980s</a>, including several 75-basis-point hikes, and kept going into 2023.</p>
-<p>After cutting rates in 2024 and 2025, the Fed reversed course this fall. On September 16, 2026, it raised its target range by a quarter point to 3.75% to 4%, its first hike since 2023, <a href="https://www.npr.org/2026/09/16/nx-s1-5968724/federal-reserve-interest-rates-inflation-economy" target="_blank" rel="noopener">NPR reported</a>. At the October meeting it held steady, but two officials, Governors Lisa Cook and Beth Hammack, voted for another increase right away.</p>
+<p>After cutting rates in 2024 and 2025, the Fed reversed course in the fall of 2026. On September 16, 2026, it raised its target range by a quarter point to 3.75% to 4%, its first hike since 2023, <a href="https://www.npr.org/2026/09/16/nx-s1-5968724/federal-reserve-interest-rates-inflation-economy" target="_blank" rel="noopener">NPR reported</a>. At the October meeting it held steady, but two officials, Lisa Cook and Beth Hammack, voted for another increase right away. On December 9, the Fed raised the range again, to 4% to 4.25%, in a <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" target="_blank" rel="noopener">unanimous 12-0 vote</a>.</p>
 
-<h2>Why it's in the news this week</h2>
+<h2>Where rates stand now</h2>
 <ul>
-<li><strong>Inflation picked up:</strong> The <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">Bureau of Labor Statistics</a> reported that consumer prices rose 0.4% in October, and core prices (excluding food and energy) rose 0.3%.</li>
-<li><strong>Forecasters agree:</strong> All 101 economists in a <a href="https://www.fxstreet.com/news/25-basis-points-is-the-unanimous-call-for-december-fed-hike-reuters-poll-202611101326" target="_blank" rel="noopener">Reuters poll</a> taken November 6 to 10 expect a quarter-point hike in December, which would lift the range to 4% to 4.25%. They split on what comes next: 56 said December would be the last hike of this cycle, while 45 expect at least two more.</li>
-<li><strong>Bigger move on the table:</strong> Fed Governor Christopher Waller said a half-point hike should be considered in December, <a href="https://www.forbes.com/sites/simonmoore/2026/11/13/waller-floats-prospect-of-larger-december-interest-rate-hike/" target="_blank" rel="noopener">Forbes reported</a>, though he leans toward a quarter point.</li>
+<li><strong>Inflation is still high:</strong> The <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">Bureau of Labor Statistics</a> reported that consumer prices rose 3.7% over the year through November 2026. Prices dipped 0.1% in November as gas got cheaper, but core prices (excluding food and energy) still rose 0.2%.</li>
+<li><strong>More hikes are possible:</strong> The median Fed projection for the end of 2027 rose to 4.6% from 4.1% in September, which suggests two more quarter-point hikes, <a href="https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points" target="_blank" rel="noopener">according to Chase</a>.</li>
 </ul>
-<p>Nothing is final until the Fed announces its decision on December 9.</p>
+<p>Projections aren't promises, and officials change them as new data comes in. The <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Fed's calendar</a> lists the next meeting.</p>
 
 <h2>What it means for your wallet</h2>
 <ul>
@@ -3822,20 +3835,20 @@ const ARTICLES = {
 <ul>
 <li><strong>Basis point:</strong> one-hundredth of a percentage point. 25 basis points = 0.25%.</li>
 <li><strong>Hawkish:</strong> leaning toward higher rates to fight inflation. "Dovish" is the opposite.</li>
-<li><strong>Tightening cycle:</strong> a stretch of repeated hikes, like the one that may be underway now.</li>
+<li><strong>Tightening cycle:</strong> a stretch of repeated hikes, like the one that began in September 2026.</li>
 </ul>
 
 <h2>The bottom line</h2>
-<p>A rate hike is the Fed's way of tapping the brakes on inflation by making money more expensive to borrow. You can't control what the Fed does on December 9, but you can control your exposure: shrink variable-rate debt, keep your savings in an account that pays a real yield, and stick to your long-term investing plan.</p>
+<p>A rate hike is the Fed's way of tapping the brakes on inflation by making money more expensive to borrow. You can't control what the Fed does next, but you can control your exposure: shrink variable-rate debt, keep your savings in an account that pays a real yield, and stick to your long-term investing plan.</p>
 
-<p class="art-note">Rates and economic data cited are from the Federal Reserve, the Bureau of Labor Statistics and news reports as of November 17, 2026, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
+<p class="art-note">Rates and economic data cited are from the Federal Reserve, the Bureau of Labor Statistics and news reports as of January 1, 2027, and will change. Investing involves risk, including possible loss of principal. Past performance doesn't guarantee future results. This post is for education only and is not investment advice.</p>
 `},
   "what-is-a-soft-landing-in-economics": {
     cat:"trending",
     title:"What is a soft landing in economics?",
-    dek:"You'll hear it on the news whenever the Fed meets. Here's what a 'soft landing' is, why it's so hard to pull off, and where the U.S. economy stands in late 2026.",
-    metaDesc:"What is a soft landing? You'll hear it whenever the Fed meets. Here's what it means, why it's hard to pull off and where the U.S. economy stands in late 2026.",
-    date:"Nov 17, 2026", read:"5 min read",
+    dek:"You'll hear it on the news whenever the Fed meets. Here's what a 'soft landing' is, why it's so hard to pull off, and where the U.S. economy stands at the start of 2027.",
+    metaDesc:"What is a soft landing? You'll hear it whenever the Fed meets. Here's what it means, why it's hard to pull off and where the U.S. economy stands now.",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"5 min read",
     seo:"What Is a Soft Landing in Economics? Simply Explained",
     faq:[["What is a soft landing?", "When the Federal Reserve slows inflation without pushing the economy into a recession. A hard landing is when the fight against inflation causes a recession and big job losses."], ["Has the U.S. ever had a soft landing?", "Economists usually point to the mid-1990s, when the Fed raised rates and inflation stayed in check without a recession. True soft landings are historically rare."], ["What is a no-landing scenario?", "When the economy keeps growing strongly and inflation stays stubbornly high, so the Fed has to keep rates high for longer or raise them again."]],
     body:`
@@ -3843,7 +3856,7 @@ const ARTICLES = {
 <ul>
 <li>A <strong>soft landing</strong> is when the Federal Reserve slows inflation without pushing the economy into a recession.</li>
 <li>A <strong>hard landing</strong> is when the fight against inflation tips the economy into a recession with big job losses.</li>
-<li>In late 2026, hiring is holding up but inflation has picked back up, so the Fed is trying to land the plane a second time.</li>
+<li>At the start of 2027, unemployment is low but hiring has stalled and inflation is still high, so the Fed is trying to land the plane a second time.</li>
 </ul></div>
 
 <p>"Soft landing" is a pilot's metaphor. Imagine the economy is a plane flying too fast. That's inflation. The Federal Reserve is the pilot trying to slow it down. Slow down gently and you touch down smoothly. Slow down too hard and you crash into a recession. Slow down too little and prices keep climbing.</p>
@@ -3866,19 +3879,19 @@ const ARTICLES = {
 </tbody></table>
 <p>Historically, soft landings are rare. The mid-1990s is the classic example economists point to.</p>
 
-<h2>Where things stand in November 2026</h2>
+<h2>Where things stand at the start of 2027</h2>
 <ul>
-<li><strong>Interest rates:</strong> After a series of cuts, the Fed raised rates in September 2026, its first hike since 2023, and held them at 3.75% to 4% at its October 28 meeting. Two officials voted for another increase. The next meeting is December 8 and 9.</li>
-<li><strong>Inflation:</strong> Consumer prices rose 3.7% over the year through September, well above the Fed's 2% goal, and rose another 0.4% in October.</li>
-<li><strong>Jobs:</strong> Employers added 165,000 jobs in October and the unemployment rate dipped to 4.1%, a stronger report than economists expected.</li>
+<li><strong>Interest rates:</strong> After a series of cuts, the Fed raised rates in September 2026, its first hike since 2023, and raised them again on December 9 to <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" target="_blank" rel="noopener">4% to 4.25%</a>. All 12 voters backed the December move.</li>
+<li><strong>Inflation:</strong> Consumer prices rose <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">3.7% over the year through November</a>, well above the Fed's 2% goal, though they slipped 0.1% in November itself.</li>
+<li><strong>Jobs:</strong> Payrolls were <a href="https://www.bls.gov/news.release/empsit.nr0.htm" target="_blank" rel="noopener">essentially flat in November</a> (down 6,000), after gains averaging 67,000 a month over the prior year. The unemployment rate was 4.0%.</li>
 </ul>
-<p>So the economy hasn't crashed, which is the "soft" part. But inflation has moved back up, so the landing isn't finished. Economists are debating whether the Fed can bring prices down again without causing a downturn.</p>
+<p>So the economy hasn't crashed, which is the "soft" part. But inflation is still high and hiring has slowed, so the landing isn't finished. Economists are debating whether the Fed can bring prices down again without causing a downturn.</p>
 
 <h2>What it means for your wallet</h2>
 <ul>
 <li><strong>Borrowing costs:</strong> Credit card rates, car loans and mortgages tend to stay high while the Fed holds or raises rates. Paying down variable-rate debt is especially valuable now.</li>
-<li><strong>Savings:</strong> The upside of higher rates is that high-yield savings accounts and CDs still pay around 4% at the top banks. Make sure your cash isn't sitting at 0.4%.</li>
-<li><strong>Jobs:</strong> A solid job market is good news, but have an emergency fund in case the landing gets bumpier.</li>
+<li><strong>Savings:</strong> The upside of higher rates is that high-yield savings accounts and CDs pay more than 4% at the top banks. Make sure your cash isn't sitting at 0.4%.</li>
+<li><strong>Jobs:</strong> Low unemployment is good news, but hiring has cooled, so have an emergency fund in case the landing gets bumpier.</li>
 <li><strong>Investing:</strong> Headlines about the Fed can move markets day to day. Long-term investors are usually best served by sticking to their plan.</li>
 </ul>
 
@@ -3892,13 +3905,13 @@ const ARTICLES = {
 <h2>The bottom line</h2>
 <p>A soft landing means taming inflation without a recession. It's the outcome everyone wants and history says it's hard to achieve. You can't control the Fed, but you can prepare: keep an emergency fund, pay down high-interest debt and earn a real return on your cash.</p>
 
-<p class="art-note">Economic data cited is from the Federal Reserve and Bureau of Labor Statistics as of mid-November 2026 and will change. This article is for education only and isn't financial advice.</p>
+<p class="art-note">Economic data cited is from the Federal Reserve and Bureau of Labor Statistics as of January 1, 2027, and will change. This article is for education only and isn't financial advice.</p>
 `},
   "the-3-account-system-that-makes-saving-automatic": {
     cat:"trending",
     title:"The 3-account system that makes saving automatic",
     dek:"Split your paycheck into spend, save and grow, and stop relying on willpower to build wealth. Here's how to set up the system in about 30 minutes.",
-    date:"Nov 17, 2026", read:"5 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"5 min read",
     seo:"The 3-Account System: How to Make Saving Money Automatic",
     faq:[["What are the three bank accounts everyone should have?", "A checking account for bills and spending, a high-yield savings account for emergencies and short-term goals, and an investment account such as a 401(k) or IRA for long-term growth."], ["How much of my paycheck should go to savings?", "A common starting point is 10% to investing and 5% to 10% to savings. Start with whatever you can, even 1%, and raise it with every raise."], ["Should my savings account be at a different bank?", "It helps. Keeping savings at a separate bank adds a day or two of transfer time, which is just enough friction to stop impulse spending."]],
     body:`
@@ -3924,7 +3937,7 @@ const ARTICLES = {
 <p>Your paycheck lands here. It covers rent, utilities, groceries, subscriptions and fun money. Choose a checking account with no monthly fee and no overdraft fees.</p>
 
 <h3>Account 2: Save</h3>
-<p>This is your safety net and short-term goal fund: emergencies, car repairs, travel and holidays. Keep it at a <strong>different bank</strong> from your checking account. That small bit of friction stops impulse transfers. Choose a high-yield account; top rates were around 4% in late 2026, compared with a national average under 0.5%.</p>
+<p>This is your safety net and short-term goal fund: emergencies, car repairs, travel and holidays. Keep it at a <strong>different bank</strong> from your checking account. That small bit of friction stops impulse transfers. Choose a high-yield account; top rates are above 4% as of January 2027, compared with a national average under 0.5%.</p>
 
 <h3>Account 3: Grow</h3>
 <p>This is where money goes to compound for decades. Start with your workplace 401(k), especially if there's a match, then add a Roth or traditional IRA and, eventually, a taxable brokerage account. Invest in broad, low-cost index funds.</p>
@@ -3971,38 +3984,38 @@ That's $8,400 a year saved and invested without a single decision.</div>
   "are-high-yield-savings-rates-still-worth-it": {
     cat:"trending",
     title:"Are high-yield savings rates still worth it?",
-    dek:"Top savings accounts still pay around 4%, while the average bank pays under 0.5%. But with inflation running higher in 2026, is a savings account still worth it? Here's the honest math.",
-    metaDesc:"Are high-yield savings accounts still worth it? Top accounts pay around 4% vs. under 0.5% at the average bank. Here's the honest math with 2026 inflation.",
-    date:"Nov 17, 2026", read:"5 min read",
-    seo:"Are High-Yield Savings Accounts Still Worth It in 2026?",
-    faq:[["Are high-yield savings accounts worth it right now?", "Yes, for emergency funds and short-term goals. Top accounts pay about 4% to 4.4% APY, while the national average is under 0.5%."], ["Will high-yield savings rates go down?", "They're variable and tend to follow the Federal Reserve. If the Fed raises rates, savings rates could rise. If it cuts later, they'll fall."], ["Is a high-yield savings account better than a CD?", "A high-yield savings account lets you withdraw any time but its rate can change. A CD locks in a rate for a set term, which helps if you think rates will fall and you won't need the money."]],
+    dek:"Top savings accounts now pay more than 4%, while the average bank pays under 0.5%. But with inflation at 3.7%, is a savings account still worth it? Here's the honest math.",
+    metaDesc:"Are high-yield savings accounts still worth it? Top accounts pay over 4% vs. under 0.5% at the average bank. Here's the honest math after inflation.",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"5 min read",
+    seo:"Are High-Yield Savings Accounts Still Worth It in 2027?",
+    faq:[["Are high-yield savings accounts worth it right now?", "Yes, for emergency funds and short-term goals. As of January 2027, top accounts pay about 4.25% to 4.6% APY, while the national average is under 0.5%."], ["Will high-yield savings rates go down?", "They're variable and tend to follow the Federal Reserve. If the Fed raises rates, savings rates could rise. If it cuts later, they'll fall."], ["Is a high-yield savings account better than a CD?", "A high-yield savings account lets you withdraw any time but its rate can change. A CD locks in a rate for a set term, which helps if you think rates will fall and you won't need the money."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
-<li>In November 2026, top high-yield savings accounts pay about 4% to 4.4% APY, compared with a national average around 0.38%.</li>
+<li>In January 2027, top high-yield savings accounts pay about 4.25% to 4.6% APY, compared with a national average of 0.43%.</li>
 <li>With inflation recently running around 3.7%, the best accounts are roughly keeping pace. Average accounts are losing ground.</li>
 <li>For emergency funds and short-term goals, a high-yield savings account is still the right home. For long-term growth, look elsewhere.</li>
 </ul></div>
 
-<p>High-yield savings accounts became popular when rates jumped in 2023. Rates eased during the Fed's cuts in 2024 and 2025, and in 2026 the Fed reversed course with a rate hike in September. So where do savings rates stand, and are they still worth it?</p>
+<p>High-yield savings accounts became popular when rates jumped in 2023. Rates eased during the Fed's cuts in 2024 and 2025, and in 2026 the Fed reversed course with rate hikes in September and December. So where do savings rates stand, and are they still worth it?</p>
 
 <h2>The rate gap is still huge</h2>
 <p>The difference between a high-yield account and a typical bank account is the main story:</p>
 <table class="weights">
 <thead><tr><th>Account</th><th>Approx. APY</th><th>Interest on $10,000 for a year</th></tr></thead>
 <tbody>
-<tr><td>National average savings</td><td class="pct">0.38%</td><td>~$38</td></tr>
-<tr><td>Typical online high-yield account</td><td class="pct">~3.65%</td><td>~$365</td></tr>
-<tr><td>Top high-yield accounts</td><td class="pct">~4.4%</td><td>~$440</td></tr>
+<tr><td>National average savings</td><td class="pct">0.43%</td><td>~$43</td></tr>
+<tr><td>Typical online high-yield account</td><td class="pct">~3.5%</td><td>~$350</td></tr>
+<tr><td>Top high-yield accounts</td><td class="pct">~4.6%</td><td>~$460</td></tr>
 </tbody></table>
 <p>Moving $10,000 from a typical big-bank savings account to a top online account could earn you around $400 more a year for about 15 minutes of work.</p>
 
 <h2>What about inflation?</h2>
-<p>This is the honest catch. Consumer prices rose 3.7% over the year through September 2026, and prices rose another 0.4% in October. That means:</p>
+<p>This is the honest catch. Consumer prices rose 3.7% over the year through November 2026, <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">the Bureau of Labor Statistics reported</a>, even though they dipped 0.1% in November itself. That means:</p>
 <ul>
-<li>At ~4.4%, the best accounts are <strong>slightly ahead</strong> of inflation before taxes.</li>
+<li>At ~4.6%, the best accounts are <strong>slightly ahead</strong> of inflation before taxes.</li>
 <li>After taxes on the interest, they're roughly <strong>breaking even</strong> in real terms.</li>
-<li>At 0.38%, average accounts are <strong>losing</strong> more than 3% of their buying power each year.</li>
+<li>At 0.43%, average accounts are <strong>losing</strong> more than 3% of their buying power each year.</li>
 </ul>
 <p>So a high-yield account isn't a way to grow wealth right now. It's a way to <em>protect</em> your cash, which is exactly what an emergency fund needs.</p>
 
@@ -4023,7 +4036,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
 </ul>
 
 <h2>Will rates go up or down from here?</h2>
-<p>Savings rates usually follow the Fed. The Fed raised its benchmark rate in September 2026 and held it in October, with two officials voting for another hike. If the Fed raises rates again, savings rates could tick up. If it later cuts, they'll fall. Since high-yield rates are variable, it's worth checking yours every few months and moving if your bank falls behind.</p>
+<p>Savings rates usually follow the Fed. The Fed raised its benchmark rate in September 2026 and again on December 9, to a range of <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" target="_blank" rel="noopener">4% to 4.25%</a>. Its December projections pointed to two more quarter-point hikes in 2027, <a href="https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points" target="_blank" rel="noopener">according to Chase</a>, though forecasts can change. If the Fed raises rates again, savings rates could tick up. If it later cuts, they'll fall. Since high-yield rates are variable, it's worth checking yours every few months and moving if your bank falls behind.</p>
 
 <h2>Quick checklist</h2>
 <ol>
@@ -4037,47 +4050,47 @@ That's $8,400 a year saved and invested without a single decision.</div>
 <h2>The bottom line</h2>
 <p>Yes, high-yield savings accounts are still worth it, as long as you use them for the right job. They're the best home for your emergency fund and short-term goals, and they beat the average bank account by a mile. Just don't expect them to build long-term wealth.</p>
 
-<p class="art-note">Rates and inflation data are approximate as of mid-November 2026 and change often. This article is for education only and isn't financial advice.</p>
+<p class="art-note">Top rates are approximate as of January 1, 2027, and may be promotional or come with conditions. The national average is <a href="https://www.fdic.gov/national-rates-and-rate-caps" target="_blank" rel="noopener">the FDIC's December 2026 figure</a>. Rates change often. This article is for education only and isn't financial advice.</p>
 `},
   "what-the-latest-jobs-report-means-for-your-wallet": {
     cat:"trending",
     title:"What the latest jobs report means for your wallet",
-    dek:"The October 2026 jobs report beat expectations: 165,000 new jobs and a 4.1% unemployment rate. Here's what the numbers mean for your paycheck, your job security and your money.",
-    metaDesc:"The October 2026 jobs report beat expectations with 165,000 new jobs and 4.1% unemployment. Here's what it means for your paycheck, job security and money.",
-    date:"Nov 17, 2026", read:"5 min read",
-    seo:"What the October 2026 Jobs Report Means for Your Wallet",
-    faq:[["When is the jobs report released?", "The Bureau of Labor Statistics usually releases it at 8:30 a.m. Eastern on the first Friday of the month. The next report, for November 2026, is scheduled for Friday, December 4."], ["What does nonfarm payrolls mean?", "The number of jobs added or lost by U.S. employers in a month, excluding farm workers, private household employees and a few other groups. It's the headline number in the jobs report."], ["Why do stocks sometimes fall on a strong jobs report?", "A strong report can mean the Fed is less likely to cut rates, or more likely to raise them, and higher rates can weigh on stock prices."]],
+    dek:"Hiring stalled in the November 2026 jobs report: payrolls slipped by 6,000, but unemployment was just 4.0%. Here's what the numbers mean for your paycheck, your job security and your money.",
+    metaDesc:"The November 2026 jobs report showed payrolls down 6,000 and unemployment at 4.0%. Here's what it means for your paycheck, job security and money.",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"5 min read",
+    seo:"November 2026 Jobs Report: What It Means for Your Wallet",
+    faq:[["When is the jobs report released?", "The Bureau of Labor Statistics usually releases it at 8:30 a.m. Eastern on a Friday early in the month. The next report, for December 2026, is scheduled for Friday, January 8, 2027."], ["What does nonfarm payrolls mean?", "The number of jobs added or lost by U.S. employers in a month, excluding farm workers, private household employees and a few other groups. It's the headline number in the jobs report."], ["Why do stocks sometimes fall on a strong jobs report?", "A strong report can mean the Fed is less likely to cut rates, or more likely to raise them, and higher rates can weigh on stock prices."]],
     body:`
 <div class="tldr"><b>The short version</b>
 <ul>
-<li>Employers added <strong>165,000 jobs</strong> in October 2026, far more than economists expected, and the unemployment rate fell to <strong>4.1%</strong>.</li>
-<li>Average hourly pay rose 3.1% from a year earlier, less than recent inflation, so many workers are still losing buying power.</li>
-<li>Strong job numbers may keep the Fed cautious on rates, which affects borrowing and savings costs.</li>
+<li>Payrolls were essentially flat in November 2026, <strong>down 6,000</strong>, and the unemployment rate was <strong>4.0%</strong>.</li>
+<li>Average hourly pay rose 3.0% from a year earlier, less than recent inflation, so many workers are still losing buying power.</li>
+<li>The Fed raised rates five days after the report anyway, because inflation is still high. That affects what you pay to borrow and earn on savings.</li>
 </ul></div>
 
-<p>Every month, the Bureau of Labor Statistics releases the "Employment Situation" report, better known as the jobs report. It moves markets and shapes Federal Reserve decisions. Here's a plain-English look at the latest one, released November 6, 2026, and what it means for you.</p>
+<p>Every month, the Bureau of Labor Statistics releases the "Employment Situation" report, better known as the jobs report. It moves markets and shapes Federal Reserve decisions. Here's a plain-English look at the <a href="https://www.bls.gov/news.release/empsit.nr0.htm" target="_blank" rel="noopener">latest one</a>, released December 4, 2026, and what it means for you.</p>
 
 <h2>The headline numbers</h2>
 <table class="weights">
-<thead><tr><th>Measure</th><th>October 2026</th><th>What it tells you</th></tr></thead>
+<thead><tr><th>Measure</th><th>November 2026</th><th>What it tells you</th></tr></thead>
 <tbody>
-<tr><td>Jobs added</td><td class="pct">+165,000</td><td>Hiring picked up sharply; the prior 12-month average was 48,000</td></tr>
-<tr><td>Unemployment rate</td><td class="pct">4.1%</td><td>Down from 4.2% in September and still low by historical standards</td></tr>
-<tr><td>Average hourly earnings</td><td class="pct">$38.00</td><td>Up 0.4% for the month and 3.1% over the year</td></tr>
-<tr><td>Revisions</td><td class="pct">+84,000</td><td>August and September were stronger than first reported</td></tr>
+<tr><td>Jobs added</td><td class="pct">-6,000</td><td>Hiring stalled; the prior 12-month average was a gain of 67,000</td></tr>
+<tr><td>Unemployment rate</td><td class="pct">4.0%</td><td>Little changed from October, down from 4.5% a year earlier</td></tr>
+<tr><td>Average hourly earnings</td><td class="pct">$38.10</td><td>Up 0.2% for the month and 3.0% over the year</td></tr>
+<tr><td>Revisions</td><td class="pct">-78,000</td><td>September and October were weaker than first reported</td></tr>
 </tbody></table>
-<p>Professional and business services and health care led the gains. Economists had expected only around 60,000 new jobs, so this was a clear upside surprise.</p>
+<p>Health care added 17,000 jobs and manufacturing added 13,000, while couriers and messengers lost 22,000. Economists surveyed by FactSet had expected a gain of 90,000, <a href="https://www.stocktitan.net/articles/november-2026-jobs-report" target="_blank" rel="noopener">StockTitan reported</a>, so this was a clear miss. October's gain was also cut to 144,000 from the 165,000 first reported.</p>
 
 <h2>What it means for your paycheck</h2>
-<p>Pay is rising, but not as fast as prices. Wages grew 3.1% over the past year, while consumer prices rose 3.7% over the year through September. In other words, the typical worker's raise hasn't fully kept up with the cost of living.</p>
-<p><strong>What to do:</strong> A strong job market gives workers more bargaining power. If you haven't had a raise that matches inflation, now may be a good time to ask, or to explore what your skills are worth elsewhere.</p>
+<p>Pay is rising, but not as fast as prices. Wages grew 3.0% over the past year, while consumer prices rose <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">3.7% over the year through November</a>. In other words, the typical worker's raise hasn't fully kept up with the cost of living.</p>
+<p><strong>What to do:</strong> If you haven't had a raise that matches inflation, it's still worth asking, and worth checking what your skills would earn elsewhere. With hiring slow, have an offer in hand before you leave a job.</p>
 
 <h2>What it means for job security</h2>
-<p>Broad-based hiring and low unemployment are good signs. But not every measure was rosy: a broader measure of underemployment, which includes people working part-time who want full-time work, rose to 7.9%. Monthly job growth has also been uneven this year.</p>
-<p><strong>What to do:</strong> Keep building your emergency fund toward 3 to 6 months of essential expenses. Good times are the best time to prepare for bad ones.</p>
+<p>The picture is mixed. Unemployment is low, and the number of people stuck in part-time work who want full-time hours fell by 384,000 to 4.5 million. But employers have nearly stopped adding jobs, so finding a new one could take longer.</p>
+<p><strong>What to do:</strong> Keep building your emergency fund toward 3 to 6 months of essential expenses. If your income is uneven or your industry is cutting jobs, aim for the higher end.</p>
 
 <h2>What it means for interest rates</h2>
-<p>The Federal Reserve watches the jobs report closely. A strong labor market plus elevated inflation makes the Fed less likely to cut rates soon. The Fed raised rates in September and held them at 3.75% to 4% in October, and its next meeting is December 8 and 9.</p>
+<p>The Federal Reserve watches the jobs report closely. Weak hiring would normally argue for lower rates, but inflation is the bigger worry right now. On December 9, the Fed raised its benchmark range to <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" target="_blank" rel="noopener">4% to 4.25%</a>, its second hike of 2026.</p>
 <ul>
 <li><strong>Borrowers:</strong> Credit card, auto loan and mortgage rates are likely to stay elevated. Paying down variable-rate debt saves real money.</li>
 <li><strong>Savers:</strong> The upside is that high-yield savings and CD rates should stay attractive for now.</li>
@@ -4104,9 +4117,9 @@ That's $8,400 a year saved and invested without a single decision.</div>
 </ol>
 
 <h2>The bottom line</h2>
-<p>The October jobs report shows a resilient labor market, which is good news for job seekers. But with wages trailing inflation and rates likely to stay high, it's a good moment to negotiate your pay, pay down expensive debt and keep your cash working.</p>
+<p>The November jobs report shows low unemployment but very little hiring. With wages trailing inflation and rates still rising, it's a good moment to build your emergency fund, pay down expensive debt and keep your cash working.</p>
 
-<p class="art-note">Figures are from the Bureau of Labor Statistics' October 2026 Employment Situation report and the Federal Reserve. The next jobs report will update these numbers. This article is for education only and isn't financial advice.</p>
+<p class="art-note">Figures are from the Bureau of Labor Statistics' November 2026 Employment Situation report and the Federal Reserve. The next jobs report, due January 8, 2027, will update these numbers. This article is for education only and isn't financial advice.</p>
 `},
   "loud-budgeting-explained": {
     cat:"trending",
@@ -4187,7 +4200,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
     title:"Reader Q: Should I pay off debt or invest first?",
     dek:"It's one of the most common money questions we get. The answer depends mostly on one number, your interest rate, plus a few rules that come first. Here's the framework.",
     metaDesc:"Should you pay off debt or invest first? It depends mostly on one number, your interest rate, plus a few rules that come first. Here's a simple framework.",
-    date:"Nov 17, 2026", read:"6 min read",
+    date:"Nov 17, 2026", updated:"Jan 1, 2027", read:"6 min read",
     seo:"Should I Pay Off Debt or Invest First? A Simple Framework",
     faq:[["Should I pay off debt or invest?", "Grab any employer 401(k) match first, then pay off high-interest debt, roughly 8% and up. For low-interest debt under about 5%, investing usually makes more sense."], ["Should I pay off my car loan early or invest?", "It depends on the rate. At 6% to 8%, splitting extra money between the loan and investing is reasonable. Under about 5%, investing usually wins over time."], ["Should I pay off student loans or invest?", "For low-rate student loans, paying the minimum and investing often comes out ahead. Federal loans may also offer income-driven repayment or forgiveness options worth checking first."]],
     body:`
@@ -4236,7 +4249,7 @@ That's $8,400 a year saved and invested without a single decision.</div>
 <li><strong>Your timeline:</strong> Investing is for money you won't need for at least five years.</li>
 <li><strong>Peace of mind:</strong> Some people sleep better debt-free even when the math slightly favors investing. That's a valid choice, especially for medium-rate debt.</li>
 <li><strong>Federal student loans:</strong> They may offer income-driven repayment or forgiveness options worth considering before you pay them off early.</li>
-<li><strong>Today's rates:</strong> With top savings accounts paying around 4% and Treasury yields elevated in late 2026, paying off debt below about 4% to 5% is less compelling than it would be if rates were near zero.</li>
+<li><strong>Today's rates:</strong> With top savings accounts paying more than 4% as of January 2027, paying off debt below about 4% to 5% is less compelling than it would be if rates were near zero.</li>
 </ul>
 
 <div class="callout"><strong>Quick rule of thumb:</strong> If the interest rate on a debt is higher than the return you could reasonably expect from investing after taxes, pay the debt. If it's lower, invest. If it's close, do some of both.</div>
@@ -4770,6 +4783,9 @@ window.addEventListener("resize", fitSticky);
 window.addEventListener("load", fitSticky);
 
 function renderCat(c){
+  const top = (c.top||[]).filter(t=>c.posts.includes(t)).slice(0,3);
+  for(const p of c.posts){ if(top.length>=3) break; if(!top.includes(p)) top.push(p); }
+  const rest = c.posts.filter(p=>!top.includes(p));
   const others = CATS.filter(o=>o.slug!==c.slug);
   $("#page-cat").innerHTML = `
   <div class="cat-hero" style="background:linear-gradient(135deg,${c.color},${c.color}dd)">
@@ -4792,11 +4808,11 @@ function renderCat(c){
 
         <div class="eyebrow" style="color:${c.color}">Featured</div>
         <h2 style="margin:6px 0 20px">Popular ${c.name.toLowerCase()} guides</h2>
-        <div class="grid-3" style="margin-bottom:44px">${c.posts.slice(0,3).map((p,i)=>card(c,p,i)).join("")}</div>
+        <div class="grid-3" style="margin-bottom:44px">${top.map((p,i)=>card(c,p,i)).join("")}</div>
 
         <div class="eyebrow" style="color:${c.color}">Latest</div>
         <h2 style="margin:6px 0 20px">Recently published</h2>
-        <div class="rows">${c.posts.slice(3).map((p,i)=>{const [d,r]=artMeta(p,i,3); return `<a class="row card" href="${artUrl(c,p)}"><div class="thumb" style="background:${c.tint};color:${c.color}">${c.ico}${photoImg(slugify(p),300,240)}</div><div class="card-body"><h3>${p}</h3><p>Everything you need to know, with real examples and a simple next step.</p><div class="meta"><span>${d}</span><span>${r}</span></div></div></a>`}).join("")}</div>
+        <div class="rows">${rest.map((p,i)=>{const [d,r]=artMeta(p,i,3); return `<a class="row card" href="${artUrl(c,p)}"><div class="thumb" style="background:${c.tint};color:${c.color}">${c.ico}${photoImg(slugify(p),300,240)}</div><div class="card-body"><h3>${p}</h3><p>Everything you need to know, with real examples and a simple next step.</p><div class="meta"><span>${d}</span><span>${r}</span></div></div></a>`}).join("")}</div>
       </div>
       <aside>
         <div class="box side-nl">

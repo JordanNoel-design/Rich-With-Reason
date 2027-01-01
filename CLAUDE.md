@@ -21,6 +21,8 @@ from the project copy alone.
 Site notes:
 - Clean URLs only: links are `/topic/` and `/topic/article-slug/`. Never add `#/` links.
 - Articles live in `ARTICLES` and topics in `CATS` inside `assets/site.js`.
+- Each topic in `CATS` has `top`: the three guides shown first on its page, chosen by Search Console clicks,
+  then impressions. `posts` stays newest first; add new articles there, not to `top`.
 - Layout, head tags and home page sections live in `tools/shell.html`. `index.html`, topic/article
   folders, `404.html`, `sitemap.xml` and `robots.txt` are generated; don't hand-edit them.
 - Never name the owner's employer (current or past) anywhere: site pages, articles, About, legal pages,
