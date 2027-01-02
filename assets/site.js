@@ -3,16 +3,16 @@
    `node tools/set-buzzword.mjs <file.json>`. Don't hand-edit between the markers. */
 /* BUZZWORD:START */
 const BUZZWORD = {
-  "date": "2027-01-01",
-  "term": "Minimum wage",
-  "def": "The lowest hourly pay employers can legally give most workers. The federal minimum is $7.25 an hour, and when a state or city sets a higher rate, that higher rate applies.",
-  "why": "Sixteen states raise their minimum wages on Jan. 1, and an Economic Policy Institute analysis cited by FOX 29 says about 6.6 million workers will get a raise.",
+  "date": "2027-01-02",
+  "term": "Annual return",
+  "def": "How much an investment gained or lost over one year, shown as a percentage of its value at the start. A total return also counts any dividends or interest paid.",
+  "why": "The S&P 500 gained 6.1% in 2026, its weakest annual increase since 2022, the AP reported after the year's last trading day on Dec. 31.",
   "source": {
-    "name": "FOX 29",
-    "url": "https://fox29.com/news/16-states-boosting-minimum-wage"
+    "name": "AP via ABC News",
+    "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
   },
-  "link": "/trending/",
-  "linkText": "More trending money news"
+  "link": "/financial-freedom/why-your-savings-rate-matters-more-than-returns/",
+  "linkText": "Related: Why your savings rate matters more than returns"
 };
 /* BUZZWORD:END */
 
